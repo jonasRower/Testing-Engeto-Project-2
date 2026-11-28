@@ -243,7 +243,7 @@ Smoke testy POST
 [smoke POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md)
 
 ### Navigátor
-
+[data](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/data.md)
 
 
 
