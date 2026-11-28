@@ -255,6 +255,30 @@ Odezva:
 | numberOfFailedStudies  | 0  | 0  | Passed  |
 
 
+## Testování konzistence request / DBeaver - obecné hodnoty
+
+Vyhledáme v DBeveru záznam s id = 513
+```SQL
+SELECT * FROM students WHERE id = 513
+```
+
+DBever vrací data:
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 513   | ""      | [NULL]    | ""  | False   |  0              |
+
+Vyhodnocení testu zobrazíme v tabulce:
+
+| klíč  | hodnota request  | hodnota DB  |  Výsledek testu | 
+| ----------  | ---------  | ----------------  | --------------  |
+| firstName  | ""  | ""  | Passed  |
+| lastName  | ""  | [NULL]  | Failed  |
+| email  | ""  | ""  | Passed  |
+| isEuCitizen  | false  | false  | Passed  |
+| numberOfFailedStudies  | 0  | 0  | Passed  |
+
+Výsledek testu vychází stejně jako při vyhodnocení testu konzistence request / response.
+
 
 
 ## Testování speciálních znaků
