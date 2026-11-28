@@ -51,6 +51,45 @@ DBeaver vrací:
 Záznam byl změněn úspěšně
 <br><br>
 
+## Testování změny velikosti písmen
+
+V Metodě POST byl nalezen defekt, kde se písmena u atributu "lastName" měnila na velká. Test provedeme i zde. <br>
+
+Tělo requestu je:
+
+```json
+{
+  "firstName": "ocekavam ze zmenim hodnotu na mala pismena",
+  "lastName":  "u metody post se zmenili pismena na velka",
+  "email":  "ocekavam ze zmenim hodnotu na mala pismena",
+  "isEuCitizen": true,
+  "numberOfFailedStudies": 0
+}
+```
+
+Postman vypíše odezvu:
+
+```json
+{
+    "id": 428,
+    "firstName": "ocekavam ze zmenim hodnotu na mala pismena",
+    "lastName": "u metody post se zmenili pismena na velka",
+    "email": "ocekavam ze zmenim hodnotu na mala pismena",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+Status Code : <br>
+200 OK
+Request successful. The server has responded as required
+<br><br>
+
+Po zadání dotazu v DB.
+```SQL
+SELECT * FROM students WHERE id = 428
+```
+DB vrací data celého záznamu malými písmeny.
+
 
 ## Testování změny na prázdné hodnoty
 
