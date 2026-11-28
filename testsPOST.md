@@ -843,7 +843,33 @@ Záznam byl tedy vytvořen. Neměl by být.
 <br><br>
 
 
+Testujeme "numberOfFailedStudies" na vstup typu String. Prázdný vstup ("")
 
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": ""
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "body -> numberOfFailedStudies: Input should be a valid integer, unable to parse string as an integer",
+    "code": "VALIDATION_ERROR"
+}
+```
+
+Status Code:
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
+The request was well-formed but had semantic errors
+<br><br>
+
+Stejný výsledek obdržíme i po zadání např. speciálního znaku.
+<br><br>
 
 ## Testování rozsahu hodnot
 
@@ -872,7 +898,7 @@ Odezva:
 Status Code:
 500 Internal Server Error <br>
 The server has encountered a situation it does not know how to handle.
-<br><br><br>
+<br><br>
 
 Testujeme záporné hodnoty
 ```json
@@ -897,4 +923,43 @@ Status Code:
 422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
 The request was well-formed but had semantic errors.
 <br><br>
+
+Testujeme předpokládanou maximální kladnou hodnotu v rámci rozmezí signed long
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 2147483647
+}
+```
+
+Odezva:
+```json
+{
+    "id": 527,
+    "firstName": "",
+    "lastName": null,
+    "email": "",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 2147483647
+}
+```
+
+Ověříme zda záznam je zapsán do DB
+```SQL
+SELECT * FROM students WHERE id = 527
+```
+
+DBever vrací data:
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 526   | ""      | [NULL]    | ""  | false   |  2,147,483,647              |
+
+Záznam byl tedy úspěšně přidán.
+<br><br>
+
+
+Rozsah hodnot je tedy v rozmezí 0 - 2147483647   ( 2 147 483 647 )
 
