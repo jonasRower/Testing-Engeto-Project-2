@@ -190,4 +190,107 @@ Status Code 200
 <br><br>
 
 
+Testování změny na tabulátor
+```json
+{
+  "firstName": "    ",
+  "lastName": " ",
+  "email": "    ",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 428,
+    "firstName": "    ",
+    "lastName": " ",
+    "email": "    ",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 200
+<br><br>
+
+
+Testování změny na znak ASCII 9: [ASCII 9](https://www.ascii-code.com/9)
+```json
+{
+  "firstName": "	",
+  "lastName":  "	",
+  "email":  "	",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "body -> 19: JSON decode error",
+    "code": "VALIDATION_ERROR"
+}
+```
+
+Status Code: 
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
+The request was well-formed but had semantic errors.
+<br><br>
+
+
+## Testování nevalidních datových typů
+
+Nevalidní datový typ u "firstName"
+```json
+{
+  "firstName": 0,
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": true,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "body -> firstName: Input should be a valid string",
+    "code": "VALIDATION_ERROR"
+}
+```
+
+Status Code:
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
+The request was well-formed but had semantic errors.
+<br><br>
+
+
+Nevalidní datový typ u "lastName"
+```json
+{
+  "firstName": "",
+  "lastName":  0,
+  "email":  "",
+  "isEuCitizen": true,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "body -> lastName: Input should be a valid string",
+    "code": "VALIDATION_ERROR"
+}
+```
+
+Status Code:
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
+The request was well-formed but had semantic errors.
+<br><br>
+
 
