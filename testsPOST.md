@@ -626,7 +626,7 @@ The request was well-formed but had semantic errors.
 <br><br>
 
 
-Nevalidní datový typ u "isEuCitizen"
+Nevalidní datový typ u "isEuCitizen = 0"
 ```json
 {
   "firstName": "",
@@ -662,31 +662,31 @@ SELECT * FROM students WHERE id = 516
 DBever vrací data:
 | id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
-| 516   | ""      | [NULL]    | ""  | ""   |  false              |
+| 516   | ""      | [NULL]    | ""  | false   |  0              |
 
 Závěr: záznam by neměl být přidán
 
 
-Nevalidní datový typ u "isEuCitizen = true"
+Nevalidní datový typ u "isEuCitizen = 1"
 ```json
 {
   "firstName": "",
   "lastName":  "",
   "email":  "",
-  "isEuCitizen": false,
-  "numberOfFailedStudies": true
+  "isEuCitizen": 1,
+  "numberOfFailedStudies": 0
 }
 ```
 
 Odezva:
 ```json
 {
-    "id": 518,
+    "id": 521,
     "firstName": "",
     "lastName": null,
     "email": "",
-    "isEuCitizen": false,
-    "numberOfFailedStudies": 1
+    "isEuCitizen": true,
+    "numberOfFailedStudies": 0
 }
 ```
 
@@ -695,15 +695,15 @@ Status Code 201
 
 Očekávám však Status Code = 422. Jedná se o nevalidní vstup. Ověříme zda záznam, byl skutečně přidán:
 
-Vyhledáme v DBeveru záznam s id = 518
+Vyhledáme v DBeveru záznam s id = 521
 ```SQL
-SELECT * FROM students WHERE id = 518
+SELECT * FROM students WHERE id = 521
 ```
 
 DBever vrací data:
 | id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
-| 518   | ""      | [NULL]    | ""  | false   |  1              |
+| 518   | ""      | [NULL]    | ""  | true   |  0              |
 
 
 Nevalidní datový typ u "isEuCitizen = false"
