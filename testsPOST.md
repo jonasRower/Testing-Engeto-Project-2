@@ -667,7 +667,7 @@ DBever vrací data:
 Závěr: záznam by neměl být přidán
 
 
-Nevalidní datový typ u "isEuCitizen"
+Nevalidní datový typ u "isEuCitizen = true"
 ```json
 {
   "firstName": "",
@@ -697,13 +697,52 @@ Očekávám však Status Code bude 422. Jedná se o nevalidní vstup. Ověříme
 
 Vyhledáme v DBeveru záznam s id = 518
 ```SQL
-SELECT * FROM students WHERE id = 516
+SELECT * FROM students WHERE id = 518
 ```
 
 DBever vrací data:
 | id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
 | 518   | ""      | [NULL]    | ""  | false   |  1              |
+
+
+Nevalidní datový typ u "isEuCitizen = false"
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": false
+}
+```
+
+Odezva:
+```json
+{
+    "id": 520,
+    "firstName": "",
+    "lastName": null,
+    "email": "",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 201
+<br><br>
+
+Očekávám však Status Code bude 422. Jedná se o nevalidní vstup. Ověříme zda záznam, byl skutečně přidán:
+
+Vyhledáme v DBeveru záznam s id = 520
+```SQL
+SELECT * FROM students WHERE id = 520
+```
+
+DBever vrací data:
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 520   | ""      | [NULL]    | ""  | false   |  0              |
 
 
 
