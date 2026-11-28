@@ -422,7 +422,7 @@ Odezva:
 }
 ```
 
-Status Code 201
+Status Code 200
 <br><br>
 
 Očekávám však Status Code, jako u předchozích requestů, tedy 422. Ověříme zda záznam, byl skutečně změněm:
@@ -435,7 +435,7 @@ SELECT * FROM students WHERE id = 428
 DBever vrací data:
 | id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
-| 516   | ""      | [NULL]    | ""  | true   |  0              |
+| 428   | ""      | [NULL]    | ""  | true   |  0              |
 
 Závěr: s každým nevalidním vstupem (hodnotou 0 nebo 1) u atributu "isEuCitizen" se mění jeho hodnota, bez ohledu zda se jedná o 1 nebo 0.
 
@@ -463,3 +463,46 @@ Status Code:
 422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
 The request was well-formed but had semantic errors.
 <br><br>
+
+Nevalidní datový typ u "numberOfFailedStudies = true"
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": true
+}
+```
+
+Odezva:
+```json
+{
+    "id": 428,
+    "firstName": "",
+    "lastName": "",
+    "email": "",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 1
+}
+```
+
+Status Code 200
+<br><br>
+
+
+Očekávám však Status Code, jako u předchozích requestů, tedy 422. Ověříme zda záznam, byl skutečně změněm:
+
+Vyhledáme v DBeveru záznam s id = 428
+```SQL
+SELECT * FROM students WHERE id = 428
+```
+
+DBever vrací data:
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 428   | ""      | ""    | ""  | false   |  1              |
+
+Závěr: záznam by neměl být měněm.
+<br><br>
+
