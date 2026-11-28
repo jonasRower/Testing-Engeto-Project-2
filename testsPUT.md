@@ -333,3 +333,109 @@ The request was well-formed but had semantic errors.
 <br><br>
 
 
+Nevalidní datový typ u "email"
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  0,
+  "isEuCitizen": true,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "body -> email: Input should be a valid string",
+    "code": "VALIDATION_ERROR"
+}
+```
+
+Status Code:
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
+The request was well-formed but had semantic errors.
+<br><br>
+
+
+Nevalidní datový typ u "isEuCitizen = 0"
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": 0,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 428,
+    "firstName": "",
+    "lastName": null,
+    "email": "",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 201
+<br><br>
+
+Očekávám však Status Code, jako u předchozích requestů, tedy 422. Ověříme zda záznam, byl skutečně změněm:
+
+Vyhledáme v DBeveru záznam s id = 428
+```SQL
+SELECT * FROM students WHERE id = 428
+```
+
+DBever vrací data:
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 516   | ""      | [NULL]    | ""  | false   |  0              |
+
+Závěr: záznam by neměl být měněm.
+
+
+Opětovné nevalidní zadání datového typu u "isEuCitizen = 0"
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": 0,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 428,
+    "firstName": "",
+    "lastName": null,
+    "email": "",
+    "isEuCitizen": true,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 201
+<br><br>
+
+Očekávám však Status Code, jako u předchozích requestů, tedy 422. Ověříme zda záznam, byl skutečně změněm:
+
+Vyhledáme v DBeveru záznam s id = 428
+```SQL
+SELECT * FROM students WHERE id = 428
+```
+
+DBever vrací data:
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 516   | ""      | [NULL]    | ""  | true   |  0              |
+
+Závěr: záznam by neměl být měněm.
+
