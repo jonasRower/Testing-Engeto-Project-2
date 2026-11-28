@@ -397,7 +397,7 @@ DBever vrací data:
 | 516   | ""      | [NULL]    | ""  | false   |  0              |
 
 Závěr: záznam by neměl být měněm.
-
+<br><br>
 
 Opětovné nevalidní zadání datového typu u "isEuCitizen = 0"
 ```json
