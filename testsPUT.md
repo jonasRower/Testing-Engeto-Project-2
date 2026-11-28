@@ -104,3 +104,90 @@ Záznam byl změněn úspěšně
 <br><br>
 
 
+## Testování změny na speciální znaky
+
+Url Requestu je:
+https://test-app.engeto.cz/students/428
+
+Testování závorek. Tělo requestu:
+```json
+{
+  "firstName": "(){}",
+  "lastName": "(){}",
+  "email": "(){}",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 428,
+    "firstName": "(){}",
+    "lastName": "(){}",
+    "email": "(){}",
+    "isEuCitizen": true,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 200
+<br><br>
+
+
+Testování speciálních znaků. Tělo requestu:
+```json
+{
+  "firstName": "?:_!/(",
+  "lastName": "?:_!/(",
+  "email": "?:_!/(",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 428,
+    "firstName": "?:_!/(",
+    "lastName": "?:_!/(",
+    "email": "?:_!/(",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 200
+<br><br>
+
+
+Testování speciálních znaků. Tělo requestu:
+```json
+{
+  "firstName": ">$ß¤×÷¨¸>$ß¤×÷¨¸@seznam.",
+  "lastName": ">$ß¤×÷¨¸>$ß¤×÷¨¸@seznam.",
+  "email": "muze byt cokoliv",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 428,
+    "firstName": ">$ß¤×÷¨¸>$ß¤×÷¨¸@seznam.",
+    "lastName": ">$ß¤×÷¨¸>$ß¤×÷¨¸@seznam.",
+    "email": "muze byt cokoliv",
+    "isEuCitizen": true,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 200
+<br><br>
+
+
+
