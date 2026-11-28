@@ -506,3 +506,46 @@ DBever vrací data:
 Závěr: záznam by neměl být měněm.
 <br><br>
 
+
+Nevalidní datový typ u "numberOfFailedStudies = false"
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": false
+}
+```
+
+Odezva:
+```json
+{
+    "id": 428,
+    "firstName": "",
+    "lastName": "",
+    "email": "",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 200
+<br><br>
+
+
+Očekávám však Status Code, jako u předchozích requestů, tedy 422. Ověříme zda záznam, byl skutečně změněm:
+
+Vyhledáme v DBeveru záznam s id = 428
+```SQL
+SELECT * FROM students WHERE id = 428
+```
+
+DBever vrací data:
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 428   | ""      | ""    | ""  | false   |  0              |
+
+Závěr: záznam by neměl být měněm.
+<br><br>
+
