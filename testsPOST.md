@@ -549,5 +549,167 @@ Status Code 201
 <br><br>
 
 
+# Testování nevalidních datových typů
+
+Nevalidní datový typ u "firstName"
+```json
+{
+  "firstName": 0,
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": true,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "body -> firstName: Input should be a valid string",
+    "code": "VALIDATION_ERROR"
+}
+```
+
+Status Code:
+422 Unprocessable Entity (WebDAV) (RFC 4918)
+The request was well-formed but had semantic errors.
+<br><br>
+
+
+Nevalidní datový typ u "lastName"
+```json
+{
+  "firstName": "",
+  "lastName":  0,
+  "email":  "",
+  "isEuCitizen": true,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "body -> lastName: Input should be a valid string",
+    "code": "VALIDATION_ERROR"
+}
+```
+
+Status Code:
+422 Unprocessable Entity (WebDAV) (RFC 4918)
+The request was well-formed but had semantic errors.
+<br><br>
+
+
+Nevalidní datový typ u "email"
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  0,
+  "isEuCitizen": true,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "body -> email: Input should be a valid string",
+    "code": "VALIDATION_ERROR"
+}
+```
+
+Status Code:
+422 Unprocessable Entity (WebDAV) (RFC 4918)
+The request was well-formed but had semantic errors.
+<br><br>
+
+
+Nevalidní datový typ u "isEuCitizen"
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": 0,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 516,
+    "firstName": "",
+    "lastName": null,
+    "email": "",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 201
+<br><br>
+
+Očekávám však Status Code, jako u předchozích requestů, tedy 422. Ověříme zda záznam, byl skutečně přidán:
+
+Vyhledáme v DBeveru záznam s id = 516
+```SQL
+SELECT * FROM students WHERE id = 516
+```
+
+DBever vrací data:
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 516   | ""      | [NULL]    | ""  | ""   |  false              |
+
+Závěr: záznam by neměl být přidán
+
+
+Nevalidní datový typ u "isEuCitizen"
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": true
+}
+```
+
+Odezva:
+```json
+{
+    "id": 518,
+    "firstName": "",
+    "lastName": null,
+    "email": "",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 1
+}
+```
+
+Status Code 201
+<br><br>
+
+Očekávám však Status Code bude 422. Jedná se o nevalidní vstup. Ověříme zda záznam, byl skutečně přidán:
+
+Vyhledáme v DBeveru záznam s id = 518
+```SQL
+SELECT * FROM students WHERE id = 516
+```
+
+DBever vrací data:
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 518   | ""      | [NULL]    | ""  | ""   |  false              |
+
+
+
+
+
+
+
 
 
