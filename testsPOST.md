@@ -703,7 +703,7 @@ SELECT * FROM students WHERE id = 516
 DBever vrací data:
 | id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
-| 518   | ""      | [NULL]    | ""  | ""   |  false              |
+| 518   | ""      | [NULL]    | ""  | false   |  1              |
 
 
 
