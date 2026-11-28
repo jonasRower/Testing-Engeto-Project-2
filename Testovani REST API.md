@@ -230,7 +230,7 @@ Pro testy metod GET + POST je postup generování testovacího scénáře stejn�
 5. Výsledky generovaných testů POST
 [vysledky testu POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/vysledky_Testu_GET.md)
 
-### Snmoke testy
+### Smoke testy
 
 Existenci dat v DBeveru ověřujeme zde:
 [databáze](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md)
