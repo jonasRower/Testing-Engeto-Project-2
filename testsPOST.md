@@ -711,5 +711,3 @@ DBever vrací data:
 
 
 
-
-
