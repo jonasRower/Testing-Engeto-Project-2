@@ -39,13 +39,13 @@ Request successful. The server has responded as required
 
 Ověříme data v DB.
 ```SQL
-SELECT * FROM students WHERE id = 472
+SELECT * FROM students WHERE id = 428
 ```
 DBeaver vrací:
 
 | id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
-| 472   | jonasRB      | SOBOTARB    | jb.jb@sob2.jbRB  | True   |  1                         |
+| 428   | jonasRB      | SOBOTARB    | jb.jb@sob2.jbRB  | True   |  1                         |
 
 
 Záznam byl změněn úspěšně
