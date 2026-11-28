@@ -705,6 +705,9 @@ DBever vrací data:
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
 | 521   | ""      | [NULL]    | ""  | true   |  0              |
 
+Záznam byl tedy vytvořen. Neměl by být.
+
+<br><br>
 
 Nevalidní datový typ u "isEuCitizen = 2"
 ```json
