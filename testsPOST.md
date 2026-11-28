@@ -703,46 +703,32 @@ SELECT * FROM students WHERE id = 521
 DBever vrací data:
 | id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
-| 518   | ""      | [NULL]    | ""  | true   |  0              |
+| 521   | ""      | [NULL]    | ""  | true   |  0              |
 
 
-Nevalidní datový typ u "isEuCitizen = false"
+Nevalidní datový typ u "isEuCitizen = 2"
 ```json
 {
   "firstName": "",
   "lastName":  "",
   "email":  "",
-  "isEuCitizen": false,
-  "numberOfFailedStudies": false
+  "isEuCitizen": 2,
+  "numberOfFailedStudies": 0
 }
 ```
 
 Odezva:
 ```json
 {
-    "id": 520,
-    "firstName": "",
-    "lastName": null,
-    "email": "",
-    "isEuCitizen": false,
-    "numberOfFailedStudies": 0
+    "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input",
+    "code": "VALIDATION_ERROR"
 }
 ```
 
-Status Code 201
+Status Code:
+422 Unprocessable Entity (WebDAV) (RFC 4918)
+The request was well-formed but had semantic errors.
 <br><br>
-
-Očekávám však Status Code = 422. Jedná se o nevalidní vstup. Ověříme zda záznam, byl skutečně přidán:
-
-Vyhledáme v DBeveru záznam s id = 520
-```SQL
-SELECT * FROM students WHERE id = 520
-```
-
-DBever vrací data:
-| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
-| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
-| 520   | ""      | [NULL]    | ""  | false   |  0              |
 
 
 
