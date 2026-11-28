@@ -406,3 +406,87 @@ Odezva:
 Status Code 201
 <br><br>
 
+
+Testování znaku ASCII 32 [ASCII 32](https://www.ascii-code.com/32)
+```json
+{
+  "firstName": "     toto je znak pro Ascii = 32",
+  "lastName":  "     toto je znak pro Ascii = 32",
+  "email":  "     toto je znak pro Ascii = 32",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 507,
+    "firstName": "     toto je znak pro Ascii = 32",
+    "lastName": "     TOTO JE ZNAK PRO ASCII = 32",
+    "email": "     toto je znak pro Ascii = 32",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 201
+<br><br>
+
+
+Další speciální znaky ASCII 33 - 39
+```json
+{
+  "firstName": "! % $ & ' #  ASCII 33 - 39",
+  "lastName":  "! % $ & ' #  ASCII 33 - 39",
+  "email":  "! % $ & ' #  ASCII 33 - 39",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 508,
+    "firstName": "! % $ & ' #  ASCII 33 - 39",
+    "lastName": "! % $ & ' #  ASCII 33 - 39",
+    "email": "! % $ & ' #  ASCII 33 - 39",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 201
+<br><br>
+
+
+
+Další speciální znaky ASCII 94 - 96
+```json
+{
+  "firstName": "^ _ `  ASCII 94 - 96",
+  "lastName":  "^ _ `  ASCII 94 - 96",
+  "email":  "^ _ `  ASCII 94 - 96",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 509,
+    "firstName": "^ _ `  ASCII 94 - 96",
+    "lastName": "^ _ `  ASCII 94 - 96",
+    "email": "^ _ `  ASCII 94 - 96",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 201
+<br><br>
+
+
+
