@@ -6,7 +6,7 @@
 3. Textový editor - editace šablony pro projekt
 
 ## Přehled nástrojů - vytvořené zpracovatelem
-1. Vygenerování jsonu, který se naimportuje do Postmanu. Tím se vytvoří všechny testy automaticky <br>[manuál pdf](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Gen%20Request/Generov%C3%A1n%C3%AD%20request%C5%AF%20do%20Postmanu.pdf) <br> [Stáhnout VBA program zde](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Gen%20Request/gen_requests_Postman.xlsm)
+1. Vygenerování jsonu, který se naimportuje do Postmanu. Tím se vytvoří všechny testy automaticky <br>[manuál pdf](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Gen%20Request/Generov%C3%A1n%C3%AD%20request%C5%AF%20do%20Postmanu.pdf) <br> [Stáhnout VBA program zde](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Gen%20Request/gen_requests_Postman.xlsm), poté odblokuj makra [Jak odblokovat makra](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/odblok_Makro_VBA.md) 
 2. [Porovnávání tabulek](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Compare%20csv%20%26%20json/Porovn%C3%A1v%C3%A1n%C3%AD%20tabulek.pdf) <br> [Nástroj je zde](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Compare%20csv%20%26%20json/jsons_Csv_Comparator.xlsm)
 3. Pomocí vyhledání id vytvořeného requestu se testuje, zda test skutečně proběhl.<br> [manuál Md](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/vyhledejId_postup.md) <br>
 
