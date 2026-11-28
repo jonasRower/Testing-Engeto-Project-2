@@ -255,7 +255,7 @@ Odezva:
 | numberOfFailedStudies  | 0  | 0  | Passed  |
 
 
-## Testování konzistence request / DBeaver - obecné hodnoty
+## Testování konzistence request / DBeaver - prázdné hodnoty
 
 Vyhledáme v DBeveru záznam s id = 513
 ```SQL
