@@ -137,7 +137,7 @@ Níže uvádíme tabulku vyhodnocení testů:
 | jonasR101      | SOBOTAR101    | jb.jb@sob2.jbR601 |  pouze hodnota email je unikátní, ostatní jsou duplicitní | 201 |  Passed  |
 
 
-## Testování konzistence request / response
+## Testování konzistence request / response - obecné hodnoty
 
 V Postmanu vložíme request s tělem:
 ```json
@@ -197,7 +197,7 @@ Odezva requestu je následující:
 Skutečně, všechna písmena základní abecedy se převádí na velká písmena
 
 
-## Testování konzistence request / DBeaver
+## Testování konzistence request / DBeaver - obecné hodnoty
 
 Vyhledáme v DBeveru záznam s id = 474
 ```SQL
@@ -220,6 +220,34 @@ Vyhodnocení testu zobrazíme v tabulce:
 | numberOfFailedStudies  | 0  | 0  | Passed  |
 
 Výsledek testu vychází stejně jako při vyhodnocení testu konzistence request / response.
+
+## Testování konzistence request / response - prázdné hodnoty
+
+V Postmanu vložíme request s tělem:
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 513,
+    "firstName": "",
+    "lastName": null,
+    "email": "",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+
+
 
 ## Testování speciálních znaků
 
