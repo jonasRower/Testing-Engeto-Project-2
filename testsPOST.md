@@ -489,4 +489,34 @@ Status Code 201
 <br><br>
 
 
+## Testování prázdných vstupů
+
+Prázdné hodnoty
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 513,
+    "firstName": "",
+    "lastName": null,
+    "email": "",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 201
+<br><br>
+
+Ačkoliv byl zadán lastName jako prázdný vstup, Response vrací hodnotu "null"
+
 
