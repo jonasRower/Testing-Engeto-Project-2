@@ -437,5 +437,29 @@ DBever vrací data:
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
 | 516   | ""      | [NULL]    | ""  | true   |  0              |
 
-Závěr: záznam by neměl být měněm.
+Závěr: s každým nevalidním vstupem (hodnotou 0 nebo 1) u atributu "isEuCitizen" se mění jeho hodnota, bez ohledu zda se jedná o 1 nebo 0.
 
+
+Nevalidní datový typ u "isEuCitizen = 2"
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": 2,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input",
+    "code": "VALIDATION_ERROR"
+}
+```
+
+Status Code:
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
+The request was well-formed but had semantic errors.
+<br><br>
