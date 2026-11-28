@@ -238,5 +238,8 @@ Existenci dat v DBeveru ověřujeme zde:
 Smoke testy GET
 [smoke GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md)
 
+Smoke testy POST
+[smoke POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md)
+
 
 
