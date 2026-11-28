@@ -48,5 +48,5 @@ DBeaver vrací:
 | 472   | jonasRB      | SOBOTARB    | jb.jb@sob2.jbRB  | True   |  1                         |
 
 
-Záznam byla změněna úspěšně
+Záznam byl změněn úspěšně
 <br><br>
