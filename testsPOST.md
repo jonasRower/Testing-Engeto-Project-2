@@ -409,7 +409,7 @@ Odezva:
 ```
 
 Status Code: 
-422 Unprocessable Entity (WebDAV) (RFC 4918)
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
 The request was well-formed but had semantic errors.
 <br><br>
 
@@ -549,7 +549,7 @@ Status Code 201
 <br><br>
 
 
-# Testování nevalidních datových typů
+## Testování nevalidních datových typů
 
 Nevalidní datový typ u "firstName"
 ```json
@@ -571,7 +571,7 @@ Odezva:
 ```
 
 Status Code:
-422 Unprocessable Entity (WebDAV) (RFC 4918)
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
 The request was well-formed but had semantic errors.
 <br><br>
 
@@ -596,7 +596,7 @@ Odezva:
 ```
 
 Status Code:
-422 Unprocessable Entity (WebDAV) (RFC 4918)
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
 The request was well-formed but had semantic errors.
 <br><br>
 
@@ -621,7 +621,7 @@ Odezva:
 ```
 
 Status Code:
-422 Unprocessable Entity (WebDAV) (RFC 4918)
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
 The request was well-formed but had semantic errors.
 <br><br>
 
@@ -729,13 +729,63 @@ Odezva:
 ```
 
 Status Code:
-422 Unprocessable Entity (WebDAV) (RFC 4918)
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
+The request was well-formed but had semantic errors.
+<br><br>
+
+Vstup "numberOfFailedStudies" očekává celočíselnou hodnotu typu Integer, jako vstup. Testujeme zda velice malá hodnota, datového typu Double je akceptovatelná.
+
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0.0000000000000000000000000000000000000001
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "body -> numberOfFailedStudies: Input should be a valid integer, got a number with a fractional part",
+    "code": "VALIDATION_ERROR"
+}
+```
+
+Status Code:
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
 The request was well-formed but had semantic errors.
 <br><br>
 
 
+## Testování rozsahu hodnot
 
+Testujeme rozsah celočíselných hodnot "numberOfFailedStudies". <br>
+Rozsah hodnot typu Integer je dle [Microsoft Learn](https://learn.microsoft.com/cs-cz/cpp/c-language/range-of-integer-values?view=msvc-170) v rozmezí -2147483648 - 2147483647 pro signed long. <br>
+testujeme tedy hodnotu 2147483648, tedy o 1 větší než maximální rozsah.
 
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 2147483648
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "Internal server error",
+    "code": "INTERNAL_SERVER_ERROR"
+}
+```
+
+Status Code:
+500 Internal Server Error <br>
+The server has encountered a situation it does not know how to handle.
 
 
 
