@@ -246,6 +246,14 @@ Odezva:
 }
 ```
 
+| klíč  | hodnota request  | hodnota response  |  Výsledek testu | 
+| ----------  | ---------  | ----------------  | --------------  |
+| firstName  | ""  | ""  | Passed  |
+| lastName  | ""  | null  | Failed  |
+| email  | ""  | ""  | Passed  |
+| isEuCitizen  | false  | false  | Passed  |
+| numberOfFailedStudies  | 0  | 0  | Passed  |
+
 
 
 
