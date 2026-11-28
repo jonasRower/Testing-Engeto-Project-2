@@ -1,28 +1,246 @@
-# Testing-Engeto-Project-2
-Testování API
 
-Nástroje: <br>
-[Tools](https://github.com/jonasRower/Testing-Engeto-Project-2/tree/main/Tools)
+# Projekt: Testování REST API
+## Přehled nástrojů - dle zadání
+1. DBeaver- přístup do databáze
+2. Postman - zasílaní požadavků na REST API
+3. Textový editor - editace šablony pro projekt
 
-Manuály:  <br>
-[Popis nástroje pro vytváření requestů](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Gen%20Request/Generov%C3%A1n%C3%AD%20request%C5%AF%20do%20Postmanu.pdf) <br>
-[Popis nástroje pro porovnávání výsledků testů](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Compare%20csv%20%26%20json/Porovn%C3%A1v%C3%A1n%C3%AD%20tabulek.pdf)
+## Přehled nástrojů - vytvořené zpracovatelem
+1. Vygenerování jsonu, který se naimportuje do Postmanu. Tím se vytvoří všechny testy automaticky. <br>[manuál md](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/generuj%20GET_POST.md)<br> [manuál pdf](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Gen%20Request/Generov%C3%A1n%C3%AD%20request%C5%AF%20do%20Postmanu.pdf) <br> [Stáhnout VBA program zde](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Gen%20Request/gen_requests_Postman.xlsm), poté odblokuj makra [Jak odblokovat makra](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/odblok_Makro_VBA.md) 
+2. Porovnání dat před a po testu. Program barevně zvýrazní odlišné (příp. přidané hodnoty).<br>[manuál md](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/porovnaniVysledkuGet.md)<br>[manuál pdf](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Compare%20csv%20%26%20json/Porovn%C3%A1v%C3%A1n%C3%AD%20tabulek.pdf) <br> [Stáhnout VBA program zde](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Compare%20csv%20%26%20json/jsons_Csv_Comparator.xlsm), poté odblokuj makra [Jak odblokovat makra](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/odblok_Makro_VBA.md) 
+3. Pomocí vyhledání id vytvořeného requestu se testuje, zda test skutečně proběhl.<br> [manuál Md](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/vyhledejId_postup.md) <br> [Stáhnout VBA program zde](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/vyhledejId/vyhledejId.xlsm), poté odblokuj makra [Jak odblokovat makra](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/odblok_Makro_VBA.md) 
 
-Příslušné soubory: <br>
-[Generování requestů - VBA](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Gen%20Request/gen_requests_Postman.xlsm) <br>
-[Porovnávání výsledků testů - VBA](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Tools/Compare%20csv%20%26%20json/jsons_Csv_Comparator.xlsm)
+## Zadání
+Cílem projektu je otestování REST rozhraní běžící na adrese https://test-app.engeto.cz/students.<br>
+Rozhraní slouží pro manipulaci dat studentů. Otestuj metody GET, POST, PUT a DELETE. Tvým úkolem je ověřit, zda API rozhraní správně reaguje na chyby, úspěch, ale i to, jestli je konzistentní s databází. Nezapomeň aplikovat znalosti z lekcí 1 až 4 (testovací scénáře, defekt, status kódy, SQL dotazy,...).
 
-Requesty lze importovat do Postmanu, jsou uložené zde: <br>
-[import GET + POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Requests%20Postman/GET_POST.json) <br>
-[import UPDATE](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Requests%20Postman/UPDATE.json)
+Platí, že: <br>
+1. metoda GET zobrazí data o existujícim studentovi
+2. metoda POST založí záznam o studentovi
+3. metoda PUT upraví záznam o studentovi
+4. metoda DELETE smaže data o studentovi
 
-Exportované responses z API testů v Postman testu GET jsou ve složce zde. Je zde i přiložen soubor csv obsahující data z DB: <br>
-[Test data GET](https://github.com/jonasRower/Testing-Engeto-Project-2/tree/main/results_tests/GET) <br>
-[Porovnání testu GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/results_tests/GET/GET.xlsx) <br>
 
-Obdobně jsou i uložena data pro test POST. Avšak zde byla data pouze exportována z DB a to před a po testu. Tomu odpovídá dvojice csv. <br>
-[Test data POST](https://github.com/jonasRower/Testing-Engeto-Project-2/tree/main/results_tests/POST)
+## Podrobná dokumentace
 
+<details>
+
+<summary>GET</summary>
+
+<br>
+url: https://test-app.engeto.cz/students/{student_id}
+<br>
+Returns a single student identified by numeric ID.
+
+### Parameters
+| Name     | Description |
+| -------- | ------- |
+| student_id * (required) [integer]  | student_id    |
+
+### Responses
+| Code     | Description |
+| -------- | ------- |
+| 200  | Student found and returned.  |
+
+Schema:
+```json
+  {
+  "id": 0,
+  "firstName": "string",
+  "lastName": "string",
+  "email": "string",
+  "isEuCitizen": true,
+  "numberOfFailedStudies": 0
+}
+```
+
+| Code     | Description |
+| -------- | ------- |
+| 401  | Missing or invalid bearer token.  |
+| 404  | Student with the given ID was not found.|
+| 422  | Validation Error.|
+
+</details>
+
+<details>
+
+<summary>POST</summary>
+<br>
+url: https://test-app.engeto.cz/students/
+<br>
+Creates a new student using the provided payload.
+
+### Parameters
+No parameters
+
+### Request body
+```json
+  {
+  "firstName": "string",
+  "lastName": "string",
+  "email": "string",
+  "isEuCitizen": true,
+  "zipCode": "string",
+  "numberOfFailedStudies": 0
+}
+```
+
+### Responses
+| Code     | Description |
+| -------- | ------- |
+| 200  | Student updated successfully.  |
+
+Schema:
+```json
+  {
+  "id": 0,
+  "firstName": "string",
+  "lastName": "string",
+  "email": "string",
+  "isEuCitizen": true,
+  "numberOfFailedStudies": 0
+}
+```
+
+
+
+| Code     | Description |
+| -------- | ------- |
+| 400  | Student with the same e-mail already exists.  |
+| 401  | Missing or invalid bearer token.|
+| 422  | Payload failed validation. |
+
+</details>
+
+<details>
+
+<summary>PUT</summary>
+<br>
+url: https://test-app.engeto.cz/students/{student_id}
+<br>
+Updates an existing student using the supplied partial payload.
+
+### Parameters
+| Name     | Description |
+| -------- | ------- |
+| student_id * (required) [integer]  | student_id    |
+
+
+### Request body
+```json
+  {
+  "firstName": "string",
+  "lastName": "string",
+  "email": "string",
+  "isEuCitizen": true,
+  "zipCode": "string",
+  "numberOfFailedStudies": 0
+}
+```
+
+### Responses
+| Code     | Description |
+| -------- | ------- |
+| 200  | Student updated successfully.  |
+
+Schema:
+```json
+  {
+  "id": 0,
+  "firstName": "string",
+  "lastName": "string",
+  "email": "string",
+  "isEuCitizen": true,
+  "numberOfFailedStudies": 0
+}
+```
+
+
+
+| Code     | Description |
+| -------- | ------- |
+| 401  | Missing or invalid bearer token.  |
+| 404  | Student with the given ID was not found.|
+| 422  | Validation Error.|
+
+</details>
+
+
+<details>
+
+<summary>DELETE</summary>
+<br>
+url: https://test-app.engeto.cz/students/{student_id}
+<br>
+Deletes the student identified by the provided ID.
+
+### Parameters
+| Name     | Description |
+| -------- | ------- |
+| student_id * (required) [integer]  | student_id    |
+
+
+### Responses
+| Code     | Description |
+| -------- | ------- |
+| 200  | Delete operation completed (but data may not be deleted - bug for testing). |
+
+Schema:
+```json
+  "string"
+```
+
+| Code     | Description |
+| -------- | ------- |
+| 400  | Student with the same e-mail already exists.  |
+| 404  | Student with the given ID was not found.|
+| 422  | Validation Error.|
+
+
+</details>
+
+## Testovací scénáře a vyhodnocení testů
+
+
+
+### Generované sady testů
+
+Pro testy metod GET + POST je postup generování testovacího scénáře stejný: <br>
+
+1. Před započetím testu si vyexportujeme tabulku z DB, dle manuálu [export z DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/export_DB.md)
+
+2. Příprava testovacích dat, pro metody GET a POST je stejná, [postup](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/pripravaDatGETPOST.md) .
+
+3. Postup, jakým jsme spustili testy v Postmanu je zde:
+[Jak spustit Postman hromadne](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/jak_Spustit_Postman_Hromadne.md)
+
+### Generované sady testů GET
+
+4. Samotné porovnání výsledků testu provedeme dle manuálu
+[porovnani vysledku GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/porovnaniVysledkuGet.md)
+
+5. Výsledky generovaných testů GET
+[vysledky testu GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/vysledky_Testu_GET.md)
+
+
+### Generované sady testů POST
+
+4. Samotné porovnání výsledků testu provedeme dle manuálu
+[porovnani vysledku POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/porovnaniVysledkuPost.md)
+
+5. Výsledky generovaných testů POST
+[vysledky testu POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/vysledky_Testu_GET.md)
+
+### Smoke testy
+
+Existenci dat v DBeveru ověřujeme zde:
+[databáze](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md)
+
+Smoke testy GET
+[smoke GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md)
+
+Smoke testy POST
+[smoke POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md)
 
 
 
