@@ -693,7 +693,7 @@ Odezva:
 Status Code 201
 <br><br>
 
-Očekávám však Status Code bude 422. Jedná se o nevalidní vstup. Ověříme zda záznam, byl skutečně přidán:
+Očekávám však Status Code = 422. Jedná se o nevalidní vstup. Ověříme zda záznam, byl skutečně přidán:
 
 Vyhledáme v DBeveru záznam s id = 518
 ```SQL
@@ -732,7 +732,7 @@ Odezva:
 Status Code 201
 <br><br>
 
-Očekávám však Status Code bude 422. Jedná se o nevalidní vstup. Ověříme zda záznam, byl skutečně přidán:
+Očekávám však Status Code = 422. Jedná se o nevalidní vstup. Ověříme zda záznam, byl skutečně přidán:
 
 Vyhledáme v DBeveru záznam s id = 520
 ```SQL
