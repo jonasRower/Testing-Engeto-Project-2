@@ -108,6 +108,9 @@ V tabulce níže porovnáme výsledky obou testů:
 | is_eu_citizen    | False  | True  | Failed |
 | number_of_failed_studies    | 1  | 1  | Passed |
 
+Se změnou záznamu, v případě, se mění "is_eu_citizen" na False, -> při dalším testu na, True -> při dalším testu na False -> True -> False -> ...
+<br><br>
+
 
 ## Testování změny velikosti písmen
 
