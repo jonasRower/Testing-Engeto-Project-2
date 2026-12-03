@@ -27,7 +27,7 @@ Postman vypíše odezvu:
     "firstName": "jonasRB",
     "lastName": "SOBOTARB",
     "email": "jb.jb@sob2.jbRB",
-    "isEuCitizen": true,
+    "isEuCitizen": false,
     "numberOfFailedStudies": 1
 }
 ```
