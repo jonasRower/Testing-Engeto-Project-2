@@ -47,7 +47,7 @@ DBeaver vrací:
 Záznam byl přidán úspěšně
 <br><br>
 
-## Neúspěšně přidaný záznam do DB
+## Neúspěšně (opakovaně) přidaný záznam do DB
 
 Opakujeme request znovu, Tělo requestu je stejné:
 
