@@ -30,6 +30,6 @@
 | datový typ u "firstName" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | |   | Passed  |
 | datový typ u "lastName" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | |   | Passed  |
 | datový typ u "email" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | |   | Passed  |
-| "isEuCitizen" zadat jako 2 a vyšší  |  |   | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input",<br>"code": "VALIDATION_ERROR" |  |   | Passed  |
+| "isEuCitizen" zadat jako 2 a vyšší, nebo -1 a nižší |  |   | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input",<br>"code": "VALIDATION_ERROR" |  |   | Passed  |
 | "isEuCitizen" zadat jako 1 nebo 0  |  |   | Měl by vracet stejnou zprávu, jako když zadám 2 |  |   | Failed  |
 
