@@ -116,7 +116,7 @@ DBeaver vrací:
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
 | 428   | jonasR      | SOBOTAR    | jb.jb@sob2.jbR | True   |  0                         |
 
-Dle dokumentace k testům [zde](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Testovani%20REST%20API.md), vložíme tělo requestu :
+Dle dokumentace k testům [doc](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/README.md#doc), vložíme tělo requestu :
 
 ```json
 {
