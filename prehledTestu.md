@@ -2,42 +2,42 @@
 
 ještš chybí False->True
 
-| Předmět testování     | DB  | GET  | POST  | PUT  | DELETE  |  Výsledek testu  | 
-| -------- | ------- | --------  | --------  | --------  | --------  | --------  |
-| Rozdílné názvy atributu | id | id  | id  | id  |   | Passed  |
-| Rozdílné názvy atributu | first_name | firstName  | firstName  | firstName  |   | Failed  |
-| Rozdílné názvy atributu | last_name | lastName  | lastName  | lastName  |   | Failed  |
-| Rozdílné názvy atributu | email | email  | email  | email  |   | Passed  |
-| Rozdílné názvy atributu | is_eu_citizen | isEuCitizen  | isEuCitizen  | isEuCitizen  |   | Failed  |
-| Rozdílné názvy atributu | zip_code | {chybí}  | {chybí}   | {chybí}   |   | Failed  |
-| Rozdílné názvy atributu | number_of_failed_studies | numberOfFailedStudies  | numberOfFailedStudies   | numberOfFailedStudies   |   | Failed  |
-| Prázdná hodnota (NULL) | (NULL) | (NULL)  |    |   |   | Passed  |
-| Nevyplněná hodnota ('') | ('') | ('')  |    | ('')  |   | Passed  |
-| Nevyplněná hodnota ('') |      |       | U Atributu lastName se zapisuje jako (Null)   |       |   | Failed |
-| Musí email obsahovat @? | Nemusí | Nemusí  |    |   |   | Passed  |
-| Může email začínat @? | Může | Může  |    |   |   | Passed  |
-| Může email končit @? | Může | Může  |    |   |   | Passed  |
-| Lze email přidat/změnit na ('') |  |   | Lze, ale neměl by, jelikož se může duplikovat | Lze, ale neměl by, jelikož se může duplikovat |   | Failed  |
-| Speciální znaky ?;(){}\?:_!/>$ß¤×÷¨+-¸ {tabulátor} {ASCII 32-39} {ASCII 94-96}| V Pořádku | V Pořádku  |  V Pořádku  | V Pořádku  |   | Passed  |
-| Speciální znaky {ASCII 9}|   |    |      "detail": "body -> 19: JSON decode error",<br>"code": "VALIDATION_ERROR" |     "detail": "body -> 19: JSON decode error",<br>"code": "VALIDATION_ERROR"  |   | Passed  |
-| Přehlasovaná písmena " ä, ö, ü Ä, Ö, Ü, ë, ï, ÿ" | V Pořádku | V Pořádku | V Pořádku   | V Pořádku  |   | Passed  |
-| Konzistence dat | V Pořádku | V Pořádku  | lastName převádí na velká písmena   |  V Pořádku |   | Failed  |
-| Atribut numberOfFailedStudies lze zadat jako integer |  |   | Neakceptuje velmi malé hodnoty typu Float (Double)  |  |   | Passed  |
-| Atribut numberOfFailedStudies lze zadat jako Boolean |  |   | Lze zadat True nebo False  |  |   | Failed  |
-| Rozsah numberOfFailedStudies lze zadat (změnit) v rozmezí |  |   | 0 - 2147483647  | 0 - 2147483647  |   | Passed  |
-| pouze hodnota email je duplicitní, ostatní jsou unikátní |  |   | nejde přidat  |  |   | Passed  |
-| pouze hodnota email je duplicitní, ostatní jsou unikátní |  |   |  | Je možno změnit na duplicitní hodnotu |   | Failed  |
-| hodnoty všech atributů jsou unikátní |  |   | Jde přidat | Jde změnit |   | Passed  |
-| pouze hodnota email je unikátní, ostatní jsou duplicitní |  |   | Jde přidat | Jde změnit |   | Passed  |
-| testování zpětného lomítka "\\" |  \\  |   | Je potřeba zadat "\\\\" | Je potřeba zadat "\\\\" |   | Passed  |
-| datový typ u "firstName" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" |   | Passed  |
-| datový typ u "lastName" typu Integer |   |   | "detail": "body -> lastName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" |   | Passed  |
-| datový typ u "email" typu Integer |   |   | "detail": "body -> email: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | "detail": "body -> email: Input should be a valid string",<br>"code": "VALIDATION_ERROR" |   | Passed  |
-| "isEuCitizen" zadat jako 2 a vyšší, nebo -1 a nižší |  |   | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input",<br>"code": "VALIDATION_ERROR" | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input",<br>"code": "VALIDATION_ERROR" |   | Passed  |
-| "isEuCitizen" zadat jako 1 nebo 0  |  |   | Měl by vracet stejnou zprávu, jako když zadám 2 | Měl by vracet stejnou zprávu, jako když zadám 2  |   | Failed  |
-| zadám   "numberOfFailedStudies": 0.0000000000000000000000000000000000000001  |  |   | "detail": "body -> numberOfFailedStudies: Input should be a valid integer, got a number with a fractional part",<br>"code": "VALIDATION_ERROR" | "detail": "body -> numberOfFailedStudies: Input should be a valid integer, got a number with a fractional part",<br>"code": "VALIDATION_ERROR" |   | Passed  |
-| zadám   "numberOfFailedStudies": false  | 0 |   | zapíše "numberOfFailedStudies": 0 | změní "numberOfFailedStudies": 0 |   | Failed  |
-| zadám   "numberOfFailedStudies": true  | 1 |   | zapíše "numberOfFailedStudies": 1 | změní "numberOfFailedStudies": 1 |   | Failed  |
-| zadám   "numberOfFailedStudies": ""  |  |   | "detail": "body -> numberOfFailedStudies: Input should be a valid integer, unable to parse string as an integer",<br>"code": "VALIDATION_ERROR" |  "detail": "body -> numberOfFailedStudies: Input should be a valid integer, unable to parse string as an integer",<br>"code": "VALIDATION_ERROR" |   | Passed  |
-| zadám   "numberOfFailedStudies": 2147483648  |  |   | "detail": "Internal server error",<br>"code": "INTERNAL_SERVER_ERROR" |  "detail": "Internal server error",<br>"code": "INTERNAL_SERVER_ERROR" |   | Passed  |
-| zadám   "numberOfFailedStudies": -1  |  |   | "detail": "Internal server error",<br>"code": "INTERNAL_SERVER_ERROR" |  "detail": "Internal server error",<br>"code": "INTERNAL_SERVER_ERROR" |   | Passed  |
+| Předmět testování     | DB  | GET  | POST  | PUT  | DELETE  |  Výsledek testu  | odkaz na bug ID |
+| -------- | ------- | --------  | --------  | --------  | --------  | --------  | --------  |
+| Rozdílné názvy atributu | id | id  | id  | id  |   | Passed  |  |
+| Rozdílné názvy atributu | first_name | firstName  | firstName  | firstName  |   | Failed  |  |
+| Rozdílné názvy atributu | last_name | lastName  | lastName  | lastName  |   | Failed  |  |
+| Rozdílné názvy atributu | email | email  | email  | email  |   | Passed  |  |
+| Rozdílné názvy atributu | is_eu_citizen | isEuCitizen  | isEuCitizen  | isEuCitizen  |   | Failed  |  |
+| Rozdílné názvy atributu | zip_code | {chybí}  | {chybí}   | {chybí}   |   | Failed  |  |
+| Rozdílné názvy atributu | number_of_failed_studies | numberOfFailedStudies  | numberOfFailedStudies   | numberOfFailedStudies   |   | Failed  |  |
+| Prázdná hodnota (NULL) | (NULL) | (NULL)  |    |   |   | Passed  |  |
+| Nevyplněná hodnota ('') | ('') | ('')  |    | ('')  |   | Passed  |  |
+| Nevyplněná hodnota ('') |      |       | U Atributu lastName se zapisuje jako (Null)   |       |   | Failed |  |
+| Musí email obsahovat @? | Nemusí | Nemusí  |    |   |   | Passed  |  |
+| Může email začínat @? | Může | Může  |    |   |   | Passed  |  |
+| Může email končit @? | Může | Může  |    |   |   | Passed  |  |
+| Lze email přidat/změnit na ('') |  |   | Lze, ale neměl by, jelikož se může duplikovat | Lze, ale neměl by, jelikož se může duplikovat |   | Failed  |  |
+| Speciální znaky ?;(){}\?:_!/>$ß¤×÷¨+-¸ {tabulátor} {ASCII 32-39} {ASCII 94-96}| V Pořádku | V Pořádku  |  V Pořádku  | V Pořádku  |   | Passed  |  |
+| Speciální znaky {ASCII 9}|   |    |      "detail": "body -> 19: JSON decode error",<br>"code": "VALIDATION_ERROR" |     "detail": "body -> 19: JSON decode error",<br>"code": "VALIDATION_ERROR"  |   | Passed  |  |
+| Přehlasovaná písmena " ä, ö, ü Ä, Ö, Ü, ë, ï, ÿ" | V Pořádku | V Pořádku | V Pořádku   | V Pořádku  |   | Passed  |  |
+| Konzistence dat | V Pořádku | V Pořádku  | lastName převádí na velká písmena   |  V Pořádku |   | Failed  |  |
+| Atribut numberOfFailedStudies lze zadat jako integer |  |   | Neakceptuje velmi malé hodnoty typu Float (Double)  |  |   | Passed  |  |
+| Atribut numberOfFailedStudies lze zadat jako Boolean |  |   | Lze zadat True nebo False  |  |   | Failed  |  |
+| Rozsah numberOfFailedStudies lze zadat (změnit) v rozmezí |  |   | 0 - 2147483647  | 0 - 2147483647  |   | Passed  |  |
+| pouze hodnota email je duplicitní, ostatní jsou unikátní |  |   | nejde přidat  |  |   | Passed  |  |
+| pouze hodnota email je duplicitní, ostatní jsou unikátní |  |   |  | Je možno změnit na duplicitní hodnotu |   | Failed  |  |
+| hodnoty všech atributů jsou unikátní |  |   | Jde přidat | Jde změnit |   | Passed  |  |
+| pouze hodnota email je unikátní, ostatní jsou duplicitní |  |   | Jde přidat | Jde změnit |   | Passed  |  |
+| testování zpětného lomítka "\\" |  \\  |   | Je potřeba zadat "\\\\" | Je potřeba zadat "\\\\" |   | Passed  |  |
+| datový typ u "firstName" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" |   | Passed  |  |
+| datový typ u "lastName" typu Integer |   |   | "detail": "body -> lastName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" |   | Passed  |  |
+| datový typ u "email" typu Integer |   |   | "detail": "body -> email: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | "detail": "body -> email: Input should be a valid string",<br>"code": "VALIDATION_ERROR" |   | Passed  |  |
+| "isEuCitizen" zadat jako 2 a vyšší, nebo -1 a nižší |  |   | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input",<br>"code": "VALIDATION_ERROR" | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input",<br>"code": "VALIDATION_ERROR" |   | Passed  |  |
+| "isEuCitizen" zadat jako 1 nebo 0  |  |   | Měl by vracet stejnou zprávu, jako když zadám 2 | Měl by vracet stejnou zprávu, jako když zadám 2  |   | Failed  |  |
+| zadám   "numberOfFailedStudies": 0.0000000000000000000000000000000000000001  |  |   | "detail": "body -> numberOfFailedStudies: Input should be a valid integer, got a number with a fractional part",<br>"code": "VALIDATION_ERROR" | "detail": "body -> numberOfFailedStudies: Input should be a valid integer, got a number with a fractional part",<br>"code": "VALIDATION_ERROR" |   | Passed  |  |
+| zadám   "numberOfFailedStudies": false  | 0 |   | zapíše "numberOfFailedStudies": 0 | změní "numberOfFailedStudies": 0 |   | Failed  |  |
+| zadám   "numberOfFailedStudies": true  | 1 |   | zapíše "numberOfFailedStudies": 1 | změní "numberOfFailedStudies": 1 |   | Failed  |  |
+| zadám   "numberOfFailedStudies": ""  |  |   | "detail": "body -> numberOfFailedStudies: Input should be a valid integer, unable to parse string as an integer",<br>"code": "VALIDATION_ERROR" |  "detail": "body -> numberOfFailedStudies: Input should be a valid integer, unable to parse string as an integer",<br>"code": "VALIDATION_ERROR" |   | Passed  |  |
+| zadám   "numberOfFailedStudies": 2147483648  |  |   | "detail": "Internal server error",<br>"code": "INTERNAL_SERVER_ERROR" |  "detail": "Internal server error",<br>"code": "INTERNAL_SERVER_ERROR" |   | Passed  |  |
+| zadám   "numberOfFailedStudies": -1  |  |   | "detail": "Internal server error",<br>"code": "INTERNAL_SERVER_ERROR" |  "detail": "Internal server error",<br>"code": "INTERNAL_SERVER_ERROR" |   | Passed  |  |
