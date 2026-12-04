@@ -32,4 +32,5 @@
 | datový typ u "email" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | |   | Passed  |
 | "isEuCitizen" zadat jako 2 a vyšší, nebo -1 a nižší |  |   | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input",<br>"code": "VALIDATION_ERROR" |  |   | Passed  |
 | "isEuCitizen" zadat jako 1 nebo 0  |  |   | Měl by vracet stejnou zprávu, jako když zadám 2 |  |   | Failed  |
+| zadám   "numberOfFailedStudies": 0.0000000000000000000000000000000000000001  |  |   |"detail": "body -> numberOfFailedStudies: Input should be a valid integer, got a number with a fractional part",<br>"code": "VALIDATION_ERROR"|  |   | Passed  |
 
