@@ -7,4 +7,5 @@
 | Jiný atribut v DB, než v Těle Requestu (is_eu_citizen) | | |  v DB je is_eu_citizen | v DB by mělo být isEuCitizen  |  |  |
 | Jiný atribut v DB, než v Těle Requestu (number_of_failed_studies) | | |  v DB je number_of_failed_studies | v DB by mělo být numberOfFailedStudies  |  |  |
 | Přebytečný atribut v DB (zip_code) | | |  V DB je atribut zip_code navíc |  Odebrat sloupec zip_code z tabulky 'students' |  |  |
-| U atributu lastName se zapisuje Null | POST | Zapíši do těla requestu:<br> "lastName":  "" | NULL |  Měla by být prázdná hodnota ("") |  |  |
+| U atributu lastName se zapisuje Null | POST | Zapíši do těla requestu:<br> "lastName":  "" | NULL |  Měla by být prázdná hodnota ("") | 201 | 201 |
+| U atributu email nezapisovat '' | POST | Zapíši do těla requestu:<br> "email":  "" | "" |  Vrátit:<br>"detail": "Student with the same e-mail already exists",<br>"STUDENT_EMAIL_EXISTS" | 201 | 400 |
