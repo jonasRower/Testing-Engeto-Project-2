@@ -5,12 +5,12 @@ ještš chybí False->True
 | Předmět testování     | DB  | GET  | POST  | PUT  | DELETE  |  Výsledek testu  | odkaz na bug ID | odkaz na dokumentaci |
 | -------- | ------- | --------  | --------  | --------  | --------  | --------  | --------  | --------  |
 | Rozdílné názvy atributu | id | id  | id  | id  |   | Passed  |  | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist) |
-| Rozdílné názvy atributu | first_name | firstName  | firstName  | firstName  |   | Failed  | 1  |
-| Rozdílné názvy atributu | last_name | lastName  | lastName  | lastName  |   | Failed  | 2  |
-| Rozdílné názvy atributu | email | email  | email  | email  |   | Passed  |  |
-| Rozdílné názvy atributu | is_eu_citizen | isEuCitizen  | isEuCitizen  | isEuCitizen  |   | Failed  | 3 |
-| Rozdílné názvy atributu | zip_code | {chybí}  | {chybí}   | {chybí}   |   | Failed  | 5  |
-| Rozdílné názvy atributu | number_of_failed_studies | numberOfFailedStudies  | numberOfFailedStudies   | numberOfFailedStudies   |   | Failed  | 4  |
+| Rozdílné názvy atributu | first_name | firstName  | firstName  | firstName  |   | Failed  | 1  | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist) |
+| Rozdílné názvy atributu | last_name | lastName  | lastName  | lastName  |   | Failed  | 2  | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist) |
+| Rozdílné názvy atributu | email | email  | email  | email  |   | Passed  |  | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist) |
+| Rozdílné názvy atributu | is_eu_citizen | isEuCitizen  | isEuCitizen  | isEuCitizen  |   | Failed  | 3 | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist) |
+| Rozdílné názvy atributu | zip_code | {chybí}  | {chybí}   | {chybí}   |   | Failed  | 5  | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist) |
+| Rozdílné názvy atributu | number_of_failed_studies | numberOfFailedStudies  | numberOfFailedStudies   | numberOfFailedStudies   |   | Failed  | 4  | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist) |
 | Prázdná hodnota (NULL) | (NULL) | (NULL)  |    |   |   | Passed  |  |
 | Nevyplněná hodnota ('') | ('') | ('')  |    | ('')  |   | Passed  |  |
 | Nevyplněná hodnota ('') |      |       | U Atributu lastName se zapisuje jako (Null)   |       |   | Failed | 6 |
