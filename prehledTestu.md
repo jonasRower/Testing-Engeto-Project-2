@@ -18,3 +18,5 @@
 | Přehlasovaná písmena " ä, ö, ü Ä, Ö, Ü, ë, ï, ÿ" | V Pořádku | V Pořádku | V Pořádku   | V Pořádku  |   | Passed  |
 | Konzistence dat | V Pořádku | V Pořádku  | lastName převádí na velká písmena   |  V Pořádku |   | Failed  |
 | Nevalidní datové tepy |  |   | "isEuCitizen" je možné zadat jako 1 nebo 0  |  |   | Failed  |
+| Atribut numberOfFailedStudies lze zadat jako integer |  |   | Neakceptuje velmi malé hodnoty typu Float (Double)  |  |   | Passed  |
+
