@@ -19,4 +19,5 @@
 | Konzistence dat | V Pořádku | V Pořádku  | lastName převádí na velká písmena   |  V Pořádku |   | Failed  |
 | Nevalidní datové tepy |  |   | "isEuCitizen" je možné zadat jako 1 nebo 0  |  |   | Failed  |
 | Atribut numberOfFailedStudies lze zadat jako integer |  |   | Neakceptuje velmi malé hodnoty typu Float (Double)  |  |   | Passed  |
+| Atribut numberOfFailedStudies lze zadat jako Boolean |  |   | Lze zadat True nebo False  |  |   | Failed  |
 
