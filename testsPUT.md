@@ -214,7 +214,7 @@ DBeaver vrací:
 
 
 
-
+<br><br>
 
 ## <a name="fontput"></a>Testování změny velikosti písmen
 
@@ -254,7 +254,7 @@ Po zadání dotazu v DB.
 SELECT * FROM students WHERE id = 428
 ```
 DB vrací data celého záznamu malými písmeny.
-
+<br><br>
 
 ##  <a name="emptput"></a>Testování změny na prázdné hodnoty
 
@@ -308,7 +308,7 @@ Záznam byl změněn úspěšně
 <br><br>
 
 Hodnotu atributu lze tedy změnit na prázdnou hodnotu, tedy i na prázdnou, duplicitní hodnotu 
-
+<br><br>
 
 ## <a name="speccharput"></a>Testování změny na speciální znaky
 
