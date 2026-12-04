@@ -4,7 +4,7 @@
 
 [Testování prázdné hodnoty (NULL)](#emptyVal)
 
-## Testování prázdné hodnoty (NULL){#emptyVal}
+## Testování prázdné hodnoty (NULL) {#emptyVal}
 
 id záznamu v DBeveru, který budeme testovat, zjistíme následujícím dotazem:
 ```SQL
