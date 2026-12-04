@@ -4,7 +4,7 @@
 
 [Testování prázdné hodnoty (NULL)](#emptyVal)
 
-## Testování prázdné hodnoty (NULL) {#emptyVal}
+## Testování prázdné hodnoty (NULL)
 
 id záznamu v DBeveru, který budeme testovat, zjistíme následujícím dotazem:
 ```SQL
@@ -42,7 +42,7 @@ Data ověříme provedením SQL dotazů:
 | Název sloupce tabulky "number_Of_Failed_Studies"  pro "id" = 20  | GET : https://test-app.engeto.cz/students/39  | SELECT number_Of_Failed_Studies FROM students WHERE id = 20  | 0  | 200 | Passed |
 
 
-## Testování nevyplněné hodnoty ('')
+## Testování nevyplněné hodnoty ('') {#emptyVal}
 
 id záznamu v DBeveru, který budeme testovat, zjistíme následujícím dotazem:
 ```SQL
