@@ -11,7 +11,7 @@ ještš chybí False->True
 | Rozdílné názvy atributu | is_eu_citizen | isEuCitizen  | isEuCitizen  | isEuCitizen  |   | Failed  | 3 | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist) |
 | Rozdílné názvy atributu | zip_code | {chybí}  | {chybí}   | {chybí}   |   | Failed  | 5  | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist) |
 | Rozdílné názvy atributu | number_of_failed_studies | numberOfFailedStudies  | numberOfFailedStudies   | numberOfFailedStudies   |   | Failed  | 4  | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist) |
-| Prázdná hodnota (NULL) | (NULL) | (NULL)  |    |   |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqresempt)<br>[GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqdbempt) |
+| Prázdná hodnota (NULL) | (NULL) | (NULL)  |    |   |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md#emptyval) |
 | Nevyplněná hodnota ('') | ('') | ('')  |    | ('')  |   | Passed  |  |
 | Nevyplněná hodnota ('') |      |       | U Atributu lastName se zapisuje jako (Null)   |       |   | Failed | 6 | [POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqresempt)<br>[POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqdbempt)
 | Musí email obsahovat @? | Nemusí | Nemusí  |    |   |   | Passed  |  |
