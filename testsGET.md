@@ -194,6 +194,8 @@ Pomocí SQL dotazů zjistíme existující záznamy v DB obsahující speciáln�
 | (  | SELECT min(id) FROM students WHERE email LIKE '%(%' or first_name LIKE '%(%' or last_name LIKE '%(%' | 200 | GET : https://test-app.engeto.cz/students/200  | firstname  | ?:_!/(  | SELECT first_name FROM students WHERE id = 200 | ?:_!/( | 200 | Passed |
 | -------- | ------- | --------  | --------  | --------  | --------  | --------  | --------  | --------  | --------  |
 | )  | SELECT min(id) FROM students WHERE email LIKE '%)%' or first_name LIKE '%)%' or last_name LIKE '%)%' | 476 | GET : https://test-app.engeto.cz/students/476  | firstname  | (){}  | SELECT first_name FROM students WHERE id = 476 | (){} | 200 | Passed |
+| {  | SELECT min(id) FROM students WHERE email LIKE '%{%' or first_name LIKE '%{%' or last_name LIKE '%{%' | 476 | GET : https://test-app.engeto.cz/students/476  | firstname  | (){}  | SELECT first_name FROM students WHERE id = 476 | (){} | 200 | Passed |
+
 | {  | SELECT min(id) FROM students WHERE email LIKE '%{%' or first_name LIKE '%{%' or last_name LIKE '%{%' | 476 | GET : https://test-app.engeto.cz/students/476 | firstname  | SELECT email FROM students WHERE id = 476   | Klíč Response  | (){} | 200 | Passed |
 | }  | SELECT min(id) FROM students WHERE email LIKE '%}%' or first_name LIKE '%}%' or last_name LIKE '%}%' | NULL |   | SELECT email FROM students WHERE id =    | Klíč Response  | Hodnota Response  |  | 200 | Passed |
 | \  | SELECT min(id) FROM students WHERE email LIKE '%\%' or first_name LIKE '%\%' or last_name LIKE '%\%' | NULL |   | SELECT email FROM students WHERE id =    | Klíč Response  | Hodnota Response  |  | 200 | Passed |
