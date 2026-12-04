@@ -28,4 +28,5 @@
 | hodnoty všech atributů jsou unikátní |  |   | Jde přidat | Jde změnit |   | Passed  |
 | pouze hodnota email je unikátní, ostatní jsou duplicitní |  |   | Jde přidat | Jde změnit |   | Passed  |
 | testování zpětného lomítka "\\" |  \\  |   | Je potřeba zadat "\\\\" | Je potřeba zadat "\\\\" |   | Passed  |
+| datový typ u "firstName" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | |   | Passed  |
 
