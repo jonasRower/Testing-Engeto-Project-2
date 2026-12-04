@@ -247,6 +247,7 @@ Smoke testy PUT
 
 ## Vyhodnocení testů
 [Přehled testů](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/prehledTestu.md)
+[Bug Report](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/bugReport.md)
 
 
 ### Navigátor
