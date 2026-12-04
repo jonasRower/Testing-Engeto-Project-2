@@ -633,7 +633,7 @@ Status Code 201
 <br><br>
 
 
-## <a name="untypepost">Testování nevalidních datových typů
+## <a name="untypepost"></a>Testování nevalidních datových typů
 
 Nevalidní datový typ u "firstName"
 ```json
@@ -955,7 +955,7 @@ The request was well-formed but had semantic errors
 Stejný výsledek obdržíme i po zadání např. speciálního znaku.
 <br><br>
 
-## <a name="sizepost">Testování rozsahu hodnot
+## <a name="sizepost"></a>Testování rozsahu hodnot
 
 Testujeme rozsah celočíselných hodnot "numberOfFailedStudies". <br>
 Rozsah hodnot typu Integer je dle [Microsoft Learn](https://learn.microsoft.com/cs-cz/cpp/c-language/range-of-integer-values?view=msvc-170) v rozmezí -2147483648 - 2147483647 pro signed long. <br>
