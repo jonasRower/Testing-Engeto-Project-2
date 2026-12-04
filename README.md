@@ -229,7 +229,7 @@ Pro testy metod GET + POST je postup generování testovacího scénáře stejn�
 [porovnani vysledku POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/porovnaniVysledkuPost.md)
 
 5. Výsledky generovaných testů POST
-[vysledky testu POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/vysledky_Testu_GET.md)
+[vysledky testu POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/vysledky_Testu_POST.md)
 
 ### Smoke testy
 
