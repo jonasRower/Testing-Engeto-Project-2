@@ -12,3 +12,5 @@
 | Prázdná hodnota (NULL) | (NULL) | (NULL)  |    |   |   | Passed  |
 | Nevyplněná hodnota ('') | ('') | ('')  |    |   |   | Passed  |
 | Musí email obsahovat @? | Nemusí | Nemusí  |    |   |   | Passed  |
+| Může email začínat @? | Může | Může  |    |   |   | Passed  |
+| Může email končit @? | Může | Může  |    |   |   | Passed  |
