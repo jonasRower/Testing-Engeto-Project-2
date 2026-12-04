@@ -27,9 +27,9 @@
 | hodnoty všech atributů jsou unikátní |  |   | Jde přidat | Jde změnit |   | Passed  |
 | pouze hodnota email je unikátní, ostatní jsou duplicitní |  |   | Jde přidat | Jde změnit |   | Passed  |
 | testování zpětného lomítka "\\" |  \\  |   | Je potřeba zadat "\\\\" | Je potřeba zadat "\\\\" |   | Passed  |
-| datový typ u "firstName" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | |   | Passed  |
-| datový typ u "lastName" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | |   | Passed  |
-| datový typ u "email" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | |   | Passed  |
+| datový typ u "firstName" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" |   | Passed  |
+| datový typ u "lastName" typu Integer |   |   | "detail": "body -> lastName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" |   | Passed  |
+| datový typ u "email" typu Integer |   |   | "detail": "body -> email: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | "detail": "body -> email: Input should be a valid string",<br>"code": "VALIDATION_ERROR" |   | Passed  |
 | "isEuCitizen" zadat jako 2 a vyšší, nebo -1 a nižší |  |   | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input",<br>"code": "VALIDATION_ERROR" |  |   | Passed  |
 | "isEuCitizen" zadat jako 1 nebo 0  |  |   | Měl by vracet stejnou zprávu, jako když zadám 2 |  |   | Failed  |
 | zadám   "numberOfFailedStudies": 0.0000000000000000000000000000000000000001  |  |   |"detail": "body -> numberOfFailedStudies: Input should be a valid integer, got a number with a fractional part",<br>"code": "VALIDATION_ERROR"|  |   | Passed  |
