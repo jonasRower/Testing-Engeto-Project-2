@@ -11,6 +11,7 @@
 | U atributu email nezapisovat '' | POST | Zapíši do těla requestu:<br> "email":  "" | "" |  Vrátit:<br>"detail": "Student with the same e-mail already exists",<br>"STUDENT_EMAIL_EXISTS" | 201 | 400 |
 | lastName se převádí na velká písmena | POST | "lastName": "abcdefghijklmnopqrstuvwxyz" | ABCDEFGHIJKLMNOPQRSTUVWXYZ |   "lastName": "abcdefghijklmnopqrstuvwxyz" | 201 | 201 |
 | "isEuCitizen" zadat jako 0 | POST | "isEuCitizen": 0 | "isEuCitizen": false | "detail": "body -> email: Input should be a valid string","code": "VALIDATION_ERROR" | 201 | 422 |
+| "isEuCitizen" zadat jako 1 | POST | "isEuCitizen": 0 | "isEuCitizen": true | "detail": "body -> email: Input should be a valid string","code": "VALIDATION_ERROR" | 201 | 422 |
 
 
 
