@@ -2,9 +2,10 @@
 
 ## Obsah
 
-[Testování prázdné hodnoty (NULL)](#ufval)
+[Testování prázdné hodnoty (NULL) ('')](#emptyval)
+[Testování nevyplněné hodnoty ('')](#ufval)
 
-## <a name="emptyVal"></a>Testování prázdné hodnoty (NULL)
+## <a name="emptyval"></a>Testování prázdné hodnoty (NULL)
 
 id záznamu v DBeveru, který budeme testovat, zjistíme následujícím dotazem:
 ```SQL
