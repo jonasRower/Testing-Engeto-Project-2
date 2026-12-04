@@ -14,9 +14,9 @@ ještš chybí False->True
 | Prázdná hodnota (NULL) | (NULL) | (NULL)  |    |   |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md#emptyval) |
 | Nevyplněná hodnota ('') | ('') | ('')  |    | ('')  |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md#ufval)<br>[PUT](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPUT.md#emptput) |
 | Nevyplněná hodnota ('') |      |       | U Atributu lastName se zapisuje jako (Null)   |       |   | Failed | 6 | [POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqresempt)<br>[POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqdbempt)
-| Musí email obsahovat @? | Nemusí | Nemusí  |    |   |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md#emzav)
-| Může email začínat @? | Může | Může  |    |   |   | Passed  |  |
-| Může email končit @? | Může | Může  |    |   |   | Passed  |  |
+| Musí email obsahovat @? | Nemusí | Nemusí  |    |   |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md#emzav) |
+| Může email začínat @? | Může | Může  |    |   |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md#emzavzac) |
+| Může email končit @? | Může | Může  |    |   |   | Passed  |  | 
 | Lze email přidat/změnit na ('') |  |   | Lze, ale neměl by, jelikož se může duplikovat | Lze, ale neměl by, jelikož se může duplikovat |   | Failed  | 7 |
 | Speciální znaky ?;(){}\?:_!/>$ß¤×÷¨+-¸ {tabulátor} {ASCII 32-39} {ASCII 94-96}| V Pořádku | V Pořádku  |  V Pořádku  | V Pořádku  |   | Passed  |  |
 | Speciální znaky {ASCII 9}|   |    |      "detail": "body -> 19: JSON decode error",<br>"code": "VALIDATION_ERROR" |     "detail": "body -> 19: JSON decode error",<br>"code": "VALIDATION_ERROR"  |   | Passed  |  |
