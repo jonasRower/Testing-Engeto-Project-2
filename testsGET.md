@@ -30,11 +30,7 @@ Postman vrací response
     "numberOfFailedStudies": 0
 }
 ```
-# 1.1 [Header](#1.1)   
-# header text here # {anchorName}
 
-# 1.1 Header<a id='1.1'></a>
-### <a name="tith2"></a>This is the Heading
 Data ověříme provedením SQL dotazů:
 
 | Test     | Request  | SQL dotaz  | SQL výsledek  | Status Code  | Výsledek testu  | 
@@ -85,7 +81,7 @@ Data ověříme provedením SQL dotazů:
 | Hodnota sloupce tabulky "number_Of_Failed_Studies"  pro "id" = 116  | GET : https://test-app.engeto.cz/students/116  | SELECT number_Of_Failed_Studies FROM students WHERE id = 116  | 0  | 200 | Passed |
 
 
-## Testování zda email musí obsahovat '@'
+## <a name="emzav"></a>Testování zda email musí obsahovat '@'
 
 id záznamu v DBeveru, který budeme testovat, zjistíme následujícím dotazem:
 ```SQL
@@ -121,7 +117,7 @@ Data ověříme provedením SQL dotazů:
 
 
 
-## Testování zda email může začínat znakem '@'
+## <a name="emzavzac"></a>Testování zda email může začínat znakem '@'
 
 id záznamu v DBeveru, který budeme testovat, zjistíme následujícím dotazem:
 ```SQL
@@ -156,7 +152,7 @@ Data ověříme provedením SQL dotazů:
 | Hodnota sloupce tabulky "email" pro "id" = 64  | GET : https://test-app.engeto.cz/students/64  | SELECT email FROM students where id = 64  | @eda.cz | 200 | Passed |
 
 
-## Testování zda email může končit znakem '@'
+## <a name="emzavkon"></a>Testování zda email může končit znakem '@'
 
 id záznamu v DBeveru, který budeme testovat, zjistíme následujícím dotazem:
 ```SQL
@@ -191,7 +187,7 @@ Data ověříme provedením SQL dotazů:
 | Hodnota sloupce tabulky "email" pro "id" = 121  | GET : https://test-app.engeto.cz/students/121  | SELECT email FROM students where id = 121  | invalid.email@ | 200 | Passed |
 
 
-## Testování speciálních znaků
+## <a name="specchar"></a> Testování speciálních znaků
 
 Pomocí SQL dotazů zjistíme existující záznamy v DB obsahující speciální znaky
 
