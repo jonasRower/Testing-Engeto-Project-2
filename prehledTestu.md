@@ -1,5 +1,7 @@
 # Přehled testů
 
+ještš chybí False->True
+
 | Předmět testování     | DB  | GET  | POST  | PUT  | DELETE  |  Výsledek testu  | 
 | -------- | ------- | --------  | --------  | --------  | --------  | --------  |
 | Rozdílné názvy atributu | id | id  | id  | id  |   | Passed  |
