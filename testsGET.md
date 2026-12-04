@@ -46,6 +46,7 @@ Data ověříme provedením SQL dotazů:
 | Název sloupce tabulky "email"  pro "id" = 20  | GET : https://test-app.engeto.cz/students/20  | SELECT email FROM students WHERE id = 20  | [NULL]  | 200 | Passed |
 | Název sloupce tabulky "is_Eu_Citizen"  pro "id" = 20  | GET : https://test-app.engeto.cz/students/20  | SELECT is_Eu_Citizen FROM students WHERE id = 20  | False  | 200 | Passed |
 | Název sloupce tabulky "number_Of_Failed_Studies"  pro "id" = 20  | GET : https://test-app.engeto.cz/students/39  | SELECT number_Of_Failed_Studies FROM students WHERE id = 20  | 0  | 200 | Passed |
+
 <br><br>
 
 ## <a name="ufval"></a>Testování nevyplněné hodnoty ('')
@@ -84,6 +85,7 @@ Data ověříme provedením SQL dotazů:
 | Hodnota sloupce tabulky "email"  pro "id" = 116  | GET : https://test-app.engeto.cz/students/116  | SELECT email FROM students WHERE id = 116  | '' | 200 | Passed |
 | Hodnota sloupce tabulky "is_Eu_Citizen"  pro "id" = 116  | GET : https://test-app.engeto.cz/students/116  | SELECT is_Eu_Citizen FROM students WHERE id = 116  | True | 200 | Passed |
 | Hodnota sloupce tabulky "number_Of_Failed_Studies"  pro "id" = 116  | GET : https://test-app.engeto.cz/students/116  | SELECT number_Of_Failed_Studies FROM students WHERE id = 116  | 0  | 200 | Passed |
+
 <br><br>
 
 ## <a name="emzav"></a>Testování zda email musí obsahovat '@'
@@ -118,6 +120,7 @@ Data ověříme provedením SQL dotazů:
 | Test     | Request  | SQL dotaz  | SQL výsledek  | Status Code  | Výsledek testu  | 
 | -------- | ------- | --------  | --------  | --------  | --------  |
 | Hodnota sloupce tabulky "email" pro "id" = 35  | GET : https://test-app.engeto.cz/students/35  | SELECT email FROM students where id = 35  | invalid | 200 | Passed |
+
 <br><br>
 
 
@@ -155,6 +158,7 @@ Data ověříme provedením SQL dotazů:
 | Test     | Request  | SQL dotaz  | SQL výsledek  | Status Code  | Výsledek testu  | 
 | -------- | ------- | --------  | --------  | --------  | --------  |
 | Hodnota sloupce tabulky "email" pro "id" = 64  | GET : https://test-app.engeto.cz/students/64  | SELECT email FROM students where id = 64  | @eda.cz | 200 | Passed |
+
 <br><br>
 
 ## <a name="emzavkon"></a>Testování zda email může končit znakem '@'
@@ -190,6 +194,7 @@ Data ověříme provedením SQL dotazů:
 | Test     | Request  | SQL dotaz  | SQL výsledek  | Status Code  | Výsledek testu  | 
 | -------- | ------- | --------  | --------  | --------  | --------  |
 | Hodnota sloupce tabulky "email" pro "id" = 121  | GET : https://test-app.engeto.cz/students/121  | SELECT email FROM students where id = 121  | invalid.email@ | 200 | Passed |
+
 <br><br>
 
 ## <a name="specchar"></a> Testování speciálních znaků
