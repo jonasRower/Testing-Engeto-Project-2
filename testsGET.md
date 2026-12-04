@@ -2,7 +2,7 @@
 
 ## Obsah
 
-[Testování prázdné hodnoty (NULL) ('')](#emptyval)
+[Testování prázdné hodnoty (NULL) ('')](#emptyval)<br>
 [Testování nevyplněné hodnoty ('')](#ufval)
 
 ## <a name="emptyval"></a>Testování prázdné hodnoty (NULL)
