@@ -766,7 +766,7 @@ Status Code:
 The request was well-formed but had semantic errors.
 <br><br>
 
-Nevalidní datový typ u "numberOfFailedStudies = true"
+<a name="numbtput"></a>Nevalidní datový typ u "numberOfFailedStudies = true"
 ```json
 {
   "firstName": "",
@@ -809,7 +809,7 @@ Závěr: záznam by neměl být měněm.
 <br><br>
 
 
-Nevalidní datový typ u "numberOfFailedStudies = false"
+<a name="numbfput"></a>Nevalidní datový typ u "numberOfFailedStudies = false"
 ```json
 {
   "firstName": "",
