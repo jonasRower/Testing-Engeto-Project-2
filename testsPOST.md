@@ -460,7 +460,7 @@ Odezva:
 Status Code: 201
 <br><br>
 
-Přehlasovaná písmena
+<a name="prehlapost"></a>Přehlasovaná písmena
 ```json
 {
   "firstName": " ä, ö, ü Ä, Ö, Ü, ë, ï, ÿ",
