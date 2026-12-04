@@ -29,6 +29,7 @@ Postman vrací response
     "numberOfFailedStudies": 0
 }
 ```
+# 1.1 [Header](#1.1)   
 # header text here # {anchorName}
 Data ověříme provedením SQL dotazů:
 
