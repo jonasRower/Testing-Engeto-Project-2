@@ -569,7 +569,7 @@ Status Code 201
 <br><br>
 
 
-Testování zpětného lomítka "\\". <br>
+<a name="lompost"></a>Testování zpětného lomítka "\\". <br>
 Zpětné lomítko zadané samostatně je vnímáno jako tzv. Escape znak. Aby bylo zapsáno jako lomítko, je potřeba zadat "\\\\"  
 
 
