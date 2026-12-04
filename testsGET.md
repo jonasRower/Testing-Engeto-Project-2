@@ -5,10 +5,10 @@
 [Testování prázdné hodnoty (NULL) ('')](#emptyval)<br>
 [Testování nevyplněné hodnoty ('')](#ufval)<br>
 [Testování zda email musí obsahovat '@'](#emzav)<br>
-emzav
-emzavzac
-emzavkon
-specchar
+[Testování zda email může začínat znakem '@'](#emzavzac)<br>
+[Testování zda email může končit znakem '@'](#emzavkon)<br>
+[Testování speciálních znaků](#specchar)<br>
+<br><br>
 
 ## <a name="emptyval"></a>Testování prázdné hodnoty (NULL)
 
