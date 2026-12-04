@@ -210,7 +210,7 @@ Odezva requestu je následující:
 }
 ```
 Skutečně, všechna písmena základní abecedy se převádí na velká písmena
-
+<br><br>
 
 ## <a name="reqdb"></a>Testování konzistence request / DBeaver - obecné hodnoty
 
@@ -235,6 +235,7 @@ Vyhodnocení testu zobrazíme v tabulce:
 | numberOfFailedStudies  | 0  | 0  | Passed  |
 
 Výsledek testu vychází stejně jako při vyhodnocení testu konzistence request / response.
+<br><br>
 
 ## <a name="reqresempt"></a>Testování konzistence request / response - prázdné hodnoty
 
