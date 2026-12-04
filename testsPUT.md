@@ -1,5 +1,16 @@
 # Testy PUT
 
+## Obsah
+[Úspěšně změněný záznam v DB](#sucput)<br>
+[Opakovaně změněný záznam v DB](#repput)<br>
+[Testování změny hodnoty email, na duplicitní](#duplemput)<br>
+[Testování změny velikosti písmen](#fontput)<br>
+[Testování změny na prázdné hodnoty](#emptput)<br>
+[Testování změny na speciální znaky](#speccharput)<br>
+[Testování nevalidních datových typů](#untypeput)<br>
+[Testování změny rozsahu hodnot](#sizeput)<br>
+<br><br>
+
 ## <a name="sucput"></a>Úspěšně změněný záznam v DB
 
 Metodou PUT změníme data námi vytvořeného záznamu v DB. ID záznamu = 428.
