@@ -178,6 +178,10 @@ DBeaver vrací:
 |  428  |
 |  475  |
 
+DBever vrátil 2 záznamy, tudíž id pro oba záznamy je duplicitní.
+
+
+
 
 ## Testování změny velikosti písmen
 
