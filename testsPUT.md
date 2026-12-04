@@ -950,7 +950,7 @@ Stejný výsledek obdržíme i po zadání např. speciálního znaku.
 
 Testujeme rozsah celočíselných hodnot "numberOfFailedStudies". <br>
 Rozsah hodnot typu Integer je dle [Microsoft Learn](https://learn.microsoft.com/cs-cz/cpp/c-language/range-of-integer-values?view=msvc-170) v rozmezí -2147483648 - 2147483647 pro signed long. <br>
-testujeme tedy hodnotu 2147483648, tedy o 1 větší než maximální rozsah.
+<a name="maxpout"></a>testujeme tedy hodnotu 2147483648, tedy o 1 větší než maximální rozsah.
 
 Metoda PUT, Url:
 https://test-app.engeto.cz/students/428
@@ -978,7 +978,7 @@ Status Code:
 The server has encountered a situation it does not know how to handle.
 <br><br>
 
-Testujeme záporné hodnoty
+<a name="minput"></a>Testujeme záporné hodnoty
 ```json
 {
   "firstName": "",
