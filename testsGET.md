@@ -2,11 +2,9 @@
 
 ## Obsah
 
-[Testování prázdné hodnoty NULL](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md#anchorName)
+[Testování prázdné hodnoty (NULL)](#emptyVal)
 
-
-# header text here {#anchorName}
-## Testování prázdné hodnoty (NULL)
+## Testování prázdné hodnoty (NULL){#emptyVal}
 
 id záznamu v DBeveru, který budeme testovat, zjistíme následujícím dotazem:
 ```SQL
