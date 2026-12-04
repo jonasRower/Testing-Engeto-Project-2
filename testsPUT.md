@@ -583,6 +583,72 @@ Status Code 200
 <br><br>
 
 
+<a name="lomput"></a>Testování zpětného lomítka "\\". <br>
+Zpětné lomítko zadané samostatně je vnímáno jako tzv. Escape znak. Aby bylo zapsáno jako lomítko, je potřeba zadat "\\\\"  
+
+
+```json
+  {
+  "firstName": "\\",
+  "lastName": "\\",
+  "email": "\\",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+  }
+```
+
+Odezva:
+```json
+{
+    "id": 428,
+    "firstName": "\\",
+    "lastName": "\\",
+    "email": "\\",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 200
+<br><br>
+
+Vyhledáme v DBeveru záznam s id = 428
+```SQL
+SELECT * FROM students WHERE id = 428
+```
+
+DBever vrací data:
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 428   |   \    | \    | \  | False   |  0              |
+
+
+Testování znaku "+". <br>
+```json
+{
+  "firstName": "+",
+  "lastName": "+",
+  "email": "+",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+}
+```
+Odezva:
+```json
+{
+    "id": 428,
+    "firstName": "+",
+    "lastName": "+",
+    "email": "+",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 201
+<br><br>
+
+
 ## <a name="untypeput"></a>Testování nevalidních datových typů
 
 <a name="fnameput"></a>Nevalidní datový typ u "firstName"
