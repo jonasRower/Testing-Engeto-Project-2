@@ -1,6 +1,6 @@
 # Bug Report
 
-| Popis chyby   | Metoda | Zapsat do těla requestu | Chybná hodnota | Správná hodnota / očekávané chování  | Aktuální Status Code  | Očekávaný Status Code  |
+| Popis chyby   | Metoda | Zapsat do těla requestu | Chybná hodnota | Aktuální Status Code  | Očekávaný Status Code  | Správná hodnota / očekávané chování  
 | -------- | ------- | --------  | --------  | --------  | --------  | --------  |
 | Jiný atribut v DB, než v Těle Requestu (first_name) | | |  v DB je first_name | v DB by mělo být firstName  |  |  |
 | Jiný atribut v DB, než v Těle Requestu (last_name) |  | |  v DB je last_name | v DB by mělo být lastName  |  |  |
