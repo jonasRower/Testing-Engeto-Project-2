@@ -13,7 +13,7 @@ ještš chybí False->True
 | Rozdílné názvy atributu | number_of_failed_studies | numberOfFailedStudies  | numberOfFailedStudies   | numberOfFailedStudies   |   | Failed  | 4  |
 | Prázdná hodnota (NULL) | (NULL) | (NULL)  |    |   |   | Passed  |  |
 | Nevyplněná hodnota ('') | ('') | ('')  |    | ('')  |   | Passed  |  |
-| Nevyplněná hodnota ('') |      |       | U Atributu lastName se zapisuje jako (Null)   |       |   | Failed |  |
+| Nevyplněná hodnota ('') |      |       | U Atributu lastName se zapisuje jako (Null)   |       |   | Failed | 6 |
 | Musí email obsahovat @? | Nemusí | Nemusí  |    |   |   | Passed  |  |
 | Může email začínat @? | Může | Může  |    |   |   | Passed  |  |
 | Může email končit @? | Může | Může  |    |   |   | Passed  |  |
