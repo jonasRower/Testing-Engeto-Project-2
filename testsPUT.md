@@ -728,7 +728,7 @@ DBever vrací data:
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
 | 428   | ""      | [NULL]    | ""  | true   |  0              |
 
-Závěr: s každým nevalidním vstupem (hodnotou 0 nebo 1) u atributu "isEuCitizen" se mění jeho hodnota, bez ohledu zda se jedná o 1 nebo 0.
+Závěr: s každým nevalidním vstupem (hodnotou 0 nebo 1) u atributu "isEuCitizen" se mění jeho hodnota, bez ohledu zda se jedná o 1 nebo 0. Touto problematikou jsme se zabývali v kapitole "Opakovaně změněný záznam v DB"
 
 
 Nevalidní datový typ u "isEuCitizen = 2"
