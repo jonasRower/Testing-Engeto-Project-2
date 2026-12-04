@@ -918,7 +918,7 @@ Závěr: záznam by neměl být měněm.
 <br><br>
 
 <a name="numbemput"></a>Testujeme "numberOfFailedStudies" na vstup typu String. Prázdný vstup ("")
-
+ 
 ```json
 {
   "firstName": "",
