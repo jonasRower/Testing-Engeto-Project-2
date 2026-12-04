@@ -7,3 +7,4 @@
 | Jiný atribut v DB, než v Těle Requestu (is_eu_citizen) | | v DB je is_eu_citizen | v DB by mělo být isEuCitizen  |  |  |
 | Jiný atribut v DB, než v Těle Requestu (number_of_failed_studies) | | v DB je number_of_failed_studies | v DB by mělo být numberOfFailedStudies  |  |  |
 | Přebytečný atribut v DB (zip_code) | | V DB je atribut zip_code navíc |  Odebrat sloupec zip_code z tabulky 'students' |  |  |
+| U atributu lastName se zapisuje Null | | V DB je atribut zip_code navíc |  Odebrat sloupec zip_code z tabulky 'students' |  |  |
