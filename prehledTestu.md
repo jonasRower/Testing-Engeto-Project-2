@@ -10,7 +10,8 @@
 | Rozdílné názvy atributu | zip_code | {chybí}  | {chybí}   | {chybí}   |   | Failed  |
 | Rozdílné názvy atributu | number_of_failed_studies | numberOfFailedStudies  | numberOfFailedStudies   | numberOfFailedStudies   |   | Failed  |
 | Prázdná hodnota (NULL) | (NULL) | (NULL)  |    |   |   | Passed  |
-| Nevyplněná hodnota ('') | ('') | ('')  |    |   |   | Passed  |
+| Nevyplněná hodnota ('') | ('') | ('')  |    | ('')  |   | Passed  |
+| Nevyplněná hodnota ('') |      |       | Zapisuje se jako (Null)   |       |   | Failed |
 | Musí email obsahovat @? | Nemusí | Nemusí  |    |   |   | Passed  |
 | Může email začínat @? | Může | Může  |    |   |   | Passed  |
 | Může email končit @? | Může | Může  |    |   |   | Passed  |
@@ -21,6 +22,8 @@
 | Atribut numberOfFailedStudies lze zadat jako integer |  |   | Neakceptuje velmi malé hodnoty typu Float (Double)  |  |   | Passed  |
 | Atribut numberOfFailedStudies lze zadat jako Boolean |  |   | Lze zadat True nebo False  |  |   | Failed  |
 | Rozsah numberOfFailedStudies lze zadat (změnit) v rozmezí |  |   | 0 - 2147483647  | 0 - 2147483647  |   | Passed  |
-
-
+| pouze hodnota email je duplicitní, ostatní jsou unikátní |  |   | nejde přidat  |  |   | Passed  |
+| pouze hodnota email je duplicitní, ostatní jsou unikátní |  |   |  | Je možno změnit na duplicitní hodnotu |   | Failed  |
+| hodnoty všech atributů jsou unikátní |  |   | Jde přidat | Jde změnit |   | Passed  |
+| pouze hodnota email je unikátní, ostatní jsou duplicitní|  |   | Jde přidat | Jde změnit |   | Passed  |
 
