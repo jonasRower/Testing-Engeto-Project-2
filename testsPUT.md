@@ -193,7 +193,15 @@ DBeaver vrací:
 
 | email  | pocet_emailu  | 
 | ----- | ----------  | 
-| 475   |     | 
+| [NULL]    |  86   |
+| invalid   |  3   |
+| blekota@mekota.cz  |  3   |
+| Wellington_Mosciski@seznam.cz  |  3   |
+|   |  37   |
+| john@doe.cz |  6   |
+| Humberto91@hotmail.com |  8   |
+
+
 
 
 
