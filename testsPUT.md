@@ -296,6 +296,8 @@ DBeaver vrací:
 Záznam byl změněn úspěšně
 <br><br>
 
+Hodnotu atributu lze tedy změnit na prázdnou hodnotu, tedy i na prázdnou, duplicitní hodnotu 
+
 
 ## Testování změny na speciální znaky
 
