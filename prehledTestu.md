@@ -1,5 +1,7 @@
 # Přehled testů
 
+Tabulka níže uvádí orientační seznam testů. Pravý sloupec obsahuje odkazy na dokumentaci.
+
 ještš chybí False->True
 
 | Předmět testování     | DB  | GET  | POST  | PUT  | DELETE  |  Výsledek testu  | odkaz na bug ID | odkaz na dokumentaci |
