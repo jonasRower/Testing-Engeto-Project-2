@@ -13,7 +13,7 @@ ještš chybí False->True
 | Rozdílné názvy atributu | number_of_failed_studies | numberOfFailedStudies  | numberOfFailedStudies   | numberOfFailedStudies   |   | Failed  | 4  | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist) |
 | Prázdná hodnota (NULL) | (NULL) | (NULL)  |    |   |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqresempt)<br>[GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqdbempt) |
 | Nevyplněná hodnota ('') | ('') | ('')  |    | ('')  |   | Passed  |  |
-| Nevyplněná hodnota ('') |      |       | U Atributu lastName se zapisuje jako (Null)   |       |   | Failed | 6 |
+| Nevyplněná hodnota ('') |      |       | U Atributu lastName se zapisuje jako (Null)   |       |   | Failed | 6 | [POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqresempt)<br>[POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqdbempt)
 | Musí email obsahovat @? | Nemusí | Nemusí  |    |   |   | Passed  |  |
 | Může email začínat @? | Může | Může  |    |   |   | Passed  |  |
 | Může email končit @? | Může | Může  |    |   |   | Passed  |  |
