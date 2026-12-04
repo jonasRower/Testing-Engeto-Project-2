@@ -168,6 +168,15 @@ Status Code : <br>
 Request successful. The server has responded as required
 <br><br>
 
+Zjistíme všechny záznamy mající email = 'jb.jb@sob2.jbRB'
+```SQL
+SELECT id FROM students where email = 'jb.jb@sob2.jbRB'
+```
+DBeaver vrací:
+|  id  | 
+|  ---  |
+|  428  |
+|  475  |
 
 
 ## Testování změny velikosti písmen
@@ -202,12 +211,6 @@ Status Code : <br>
 200 OK
 Request successful. The server has responded as required
 <br><br>
-
-Zjistíme všechny záznamy mající email = 'jb.jb@sob2.jbRB'
-```SQL
-SELECT id FROM students where email = 'jb.jb@sob2.jbRB'
-```
-
 
 Po zadání dotazu v DB.
 ```SQL
