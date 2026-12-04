@@ -589,6 +589,32 @@ DBever vrací data:
 | 567   |   \    | \    | \  | False   |  0              |
 
 
+Testování znaku "+". <br>
+```json
+{
+  "firstName": "+",
+  "lastName": "+",
+  "email": "+",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+}
+```
+Odezva:
+```json
+{
+    "id": 569,
+    "firstName": "+",
+    "lastName": "+",
+    "email": "+",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 201
+<br><br>
+
+
 ## Testování nevalidních datových typů
 
 Nevalidní datový typ u "firstName"
