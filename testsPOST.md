@@ -150,7 +150,7 @@ Níže uvádíme tabulku vyhodnocení testů:
 | jonasR101      | SOBOTAR101    | jb.jb@sob2.jbR | pouze hodnota email je duplicitní, ostatní jsou unikátní | 400 |  Failed  |
 | jonasR201      | SOBOTAR201    | jb.jb@sob2.jbR101 | všechny hodnoty jsou unikátní | 201 |  Passed  |
 | jonasR101      | SOBOTAR101    | jb.jb@sob2.jbR601 |  pouze hodnota email je unikátní, ostatní jsou duplicitní | 201 |  Passed  |
-
+<br><br>
 
 ## <a name="reqres"></a>Testování konzistence request / response - obecné hodnoty
 
