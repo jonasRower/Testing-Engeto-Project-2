@@ -437,6 +437,33 @@ The request was well-formed but had semantic errors.
 <br><br>
 
 
+Testování speciálních znaků. Tělo requestu:
+```json
+{
+  "firstName": "' OR 1=1 --",
+  "lastName": "' OR 1=1 --",
+  "email": "' OR 1=1 --",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 428,
+    "firstName": "' OR 1=1 --",
+    "lastName": "' OR 1=1 --",
+    "email": "' OR 1=1 --",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 200
+<br><br>
+
+
 ## Testování nevalidních datových typů
 
 Nevalidní datový typ u "firstName"
