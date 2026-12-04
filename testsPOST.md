@@ -408,7 +408,7 @@ Odezva:
 Status Code 201
 <br><br>
 
-Testování speciálního znaku ASCII 9 viz zde: [ASCII 9](https://www.ascii-code.com/9)
+<a name="asc9post"></a>Testování speciálního znaku ASCII 9 viz zde: [ASCII 9](https://www.ascii-code.com/9)
 ```json
 {
   "firstName": "	",
@@ -886,7 +886,7 @@ DBever vrací data:
 Záznam byl tedy vytvořen. Neměl by být.
 <br><br>
 
-<a name="numbtpost">Testujeme "numberOfFailedStudies" na vstup boolean (true)
+<a name="numbtpost"></a>Testujeme "numberOfFailedStudies" na vstup boolean (true)
 
 ```json
 {
