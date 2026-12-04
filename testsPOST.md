@@ -662,7 +662,7 @@ The request was well-formed but had semantic errors.
 <br><br>
 
 
-Nevalidní datový typ u "lastName"
+<a name="lnamepost"></a>Nevalidní datový typ u "lastName"
 ```json
 {
   "firstName": "",
@@ -687,7 +687,7 @@ The request was well-formed but had semantic errors.
 <br><br>
 
 
-Nevalidní datový typ u "email"
+<a name="unempost"></a>Nevalidní datový typ u "email"
 ```json
 {
   "firstName": "",
@@ -712,7 +712,7 @@ The request was well-formed but had semantic errors.
 <br><br>
 
 
-Nevalidní datový typ u "isEuCitizen = 0"
+<a name="citiz0post"></a>Nevalidní datový typ u "isEuCitizen = 0"
 ```json
 {
   "firstName": "",
@@ -753,7 +753,7 @@ DBever vrací data:
 Závěr: záznam by neměl být přidán
 
 
-Nevalidní datový typ u "isEuCitizen = 1"
+<a name="citiz0post"></a>Nevalidní datový typ u "isEuCitizen = 1"
 ```json
 {
   "firstName": "",
@@ -795,7 +795,7 @@ Záznam byl tedy vytvořen. Neměl by být.
 
 <br><br>
 
-Nevalidní datový typ u "isEuCitizen = 2"
+<a name="citiz2post"></a>NNevalidní datový typ u "isEuCitizen = 2"
 ```json
 {
   "firstName": "",
@@ -819,7 +819,7 @@ Status Code:
 The request was well-formed but had semantic errors.
 <br><br>
 
-Vstup "numberOfFailedStudies" očekává celočíselnou hodnotu typu Integer, jako vstup. Testujeme zda velice malá hodnota, datového typu Double je akceptovatelná.
+<a name="floatpost">Vstup "numberOfFailedStudies" očekává celočíselnou hodnotu typu Integer, jako vstup. Testujeme zda velice malá hodnota, datového typu Double je akceptovatelná.
 
 ```json
 {
@@ -844,7 +844,7 @@ Status Code:
 The request was well-formed but had semantic errors.
 <br><br>
 
-Testujeme "numberOfFailedStudies" na vstup boolean (false)
+<a name="numbfpost">Testujeme "numberOfFailedStudies" na vstup boolean (false)
 
 ```json
 {
@@ -886,7 +886,7 @@ DBever vrací data:
 Záznam byl tedy vytvořen. Neměl by být.
 <br><br>
 
-Testujeme "numberOfFailedStudies" na vstup boolean (true)
+<a name="numbtpost">Testujeme "numberOfFailedStudies" na vstup boolean (true)
 
 ```json
 {
@@ -929,7 +929,7 @@ Záznam byl tedy vytvořen. Neměl by být.
 <br><br>
 
 
-Testujeme "numberOfFailedStudies" na vstup typu String. Prázdný vstup ("")
+<a name="numbempost">Testujeme "numberOfFailedStudies" na vstup typu String. Prázdný vstup ("")
 
 ```json
 {
