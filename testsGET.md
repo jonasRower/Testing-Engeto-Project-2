@@ -2,7 +2,7 @@
 
 ## Obsah
 
-[Testování prázdné hodnoty (NULL)](#anchorName)
+[Testování prázdné hodnoty (NULL)](#1.1)
 
 ## Testování prázdné hodnoty (NULL)
 
