@@ -27,7 +27,6 @@ ještš chybí False->True
 | Atribut numberOfFailedStudies lze zadat jako integer |  |   | Neakceptuje velmi malé hodnoty typu Float (Double)  |  |   | Passed  |  | [POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#floatpost)  |
 | Atribut numberOfFailedStudies lze zadat jako Boolean |  |   | Lze zadat True nebo False  |  |   | Failed  | 9 , 10 | [POST true](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#numbtpost) [POST false](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#numbfpost)<br>[PUT true](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPUT.md#numbtput)  [PUT false](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPUT.md#numbfput) |
 | Rozsah numberOfFailedStudies lze zadat (změnit) v rozmezí |  |   | 0 - 2147483647  | 0 - 2147483647  |   | Passed  |  |
-| pouze hodnota email je duplicitní, ostatní jsou unikátní |  |   | nejde přidat  |  |   | Passed  |  |
 | pouze hodnota email je duplicitní, ostatní jsou unikátní |  |   |  | Je možno změnit na duplicitní hodnotu |   | Failed  |  |
 | hodnoty všech atributů jsou unikátní |  |   | Jde přidat | Jde změnit |   | Passed  |  |
 | pouze hodnota email je unikátní, ostatní jsou duplicitní |  |   | Jde přidat | Jde změnit |   | Passed  |  |
