@@ -917,6 +917,34 @@ DBever vrací data:
 Závěr: záznam by neměl být měněm.
 <br><br>
 
+<a name="numbemput"></a>Testujeme "numberOfFailedStudies" na vstup typu String. Prázdný vstup ("")
+
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": ""
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "body -> numberOfFailedStudies: Input should be a valid integer, unable to parse string as an integer",
+    "code": "VALIDATION_ERROR"
+}
+```
+
+Status Code:
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
+The request was well-formed but had semantic errors
+<br><br>
+
+Stejný výsledek obdržíme i po zadání např. speciálního znaku.
+<br><br>
+
 
 ## <a name="sizeput"></a>Testování změny rozsahu hodnot
 
