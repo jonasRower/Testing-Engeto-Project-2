@@ -2,7 +2,7 @@
 
 ## Obsah
 
-[Testování prázdné hodnoty NULL](#Testování prázdné hodnoty (NULL))
+[Testování prázdné hodnoty NULL](#Testování zda email může začínat znakem '@')
 
 
 ## Testování prázdné hodnoty (NULL)
