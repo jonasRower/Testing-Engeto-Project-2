@@ -423,7 +423,7 @@ Status Code 200
 <br><br>
 
 
-Testování změny na znak ASCII 9: [ASCII 9](https://www.ascii-code.com/9)
+<a name="asc9put"></a>Testování změny na znak ASCII 9: [ASCII 9](https://www.ascii-code.com/9)
 ```json
 {
   "firstName": "	",
