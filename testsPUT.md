@@ -585,7 +585,7 @@ Status Code 200
 
 ## <a name="untypeput"></a>Testování nevalidních datových typů
 
-Nevalidní datový typ u "firstName"
+<a name="fnameput"></a>Nevalidní datový typ u "firstName"
 ```json
 {
   "firstName": 0,
@@ -610,7 +610,7 @@ The request was well-formed but had semantic errors.
 <br><br>
 
 
-Nevalidní datový typ u "lastName"
+<a name="lnameput"></a>Nevalidní datový typ u "lastName"
 ```json
 {
   "firstName": "",
@@ -635,7 +635,7 @@ The request was well-formed but had semantic errors.
 <br><br>
 
 
-Nevalidní datový typ u "email"
+<a name="unemput">Nevalidní datový typ u "email"
 ```json
 {
   "firstName": "",
@@ -660,7 +660,7 @@ The request was well-formed but had semantic errors.
 <br><br>
 
 
-Nevalidní datový typ u "isEuCitizen = 0"
+<a name="citiz0put"></a>Nevalidní datový typ u "isEuCitizen = 0"
 ```json
 {
   "firstName": "",
@@ -742,7 +742,7 @@ DBever vrací data:
 Závěr: s každým nevalidním vstupem (hodnotou 0 nebo 1) u atributu "isEuCitizen" se mění jeho hodnota, bez ohledu zda se jedná o 1 nebo 0. Touto problematikou jsme se zabývali v kapitole "Opakovaně změněný záznam v DB"
 
 
-Nevalidní datový typ u "isEuCitizen = 2"
+<a name="citiz2put"></a>Nevalidní datový typ u "isEuCitizen = 2"
 ```json
 {
   "firstName": "",
