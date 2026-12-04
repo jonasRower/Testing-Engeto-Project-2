@@ -108,8 +108,66 @@ V tabulce níže porovnáme výsledky obou testů:
 | is_eu_citizen    | False  | True  | Failed |
 | number_of_failed_studies    | 1  | 1  | Passed |
 
-Se změnou záznamu, v případě, se mění "is_eu_citizen" na False -> při dalším testu na, True -> při dalším testu na False -> True -> False -> ...
+Se změnou záznamu, v případě, se mění "is_eu_citizen" na False -> při dalším testu na True -> při dalším testu na False -> True -> False -> ...
 <br><br>
+
+## Testování změny hodnoty email, na duplicitní
+
+Změníme hodnotu email u id = 475 na hodnotu email rovnu id = 428
+
+Ověříme data v DB u id = 475.
+```SQL
+SELECT * FROM students WHERE id = 475
+```
+DBeaver vrací:
+
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 475   | abcdefghijklmnopqrstuvwxyz      | ABCDEFGHIJKLMNOPQRSTUVWXYZ    | jb.jb@sob2.abc   | True   |  0   |
+
+Zjistíme hodnotu email u id = 428
+
+```SQL
+SELECT * FROM students WHERE id = 428
+```
+|  email  | 
+|  ---------------  |
+|  jb.jb@sob2.jbRB  |
+
+Přepíšeme hodnotu email pro id = 475. <br>
+Metoda PUT, Url: <br>
+https://test-app.engeto.cz/students/475
+
+<br>
+Tělo requestu:
+
+```json
+{
+    "firstName": "abcdefghijklmnopqrstuvwxyz",
+    "lastName": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "email": "jb.jb@sob2.jbRB",
+    "isEuCitizen": true,
+    "numberOfFailedStudies": 0
+}
+```
+
+Postman vypíše odezvu:
+
+```json
+{
+    "id": 475,
+    "firstName": "abcdefghijklmnopqrstuvwxyz",
+    "lastName": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "email": "jb.jb@sob2.jbRB",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+Status Code : <br>
+200 OK
+Request successful. The server has responded as required
+<br><br>
+
 
 
 ## Testování změny velikosti písmen
@@ -144,6 +202,12 @@ Status Code : <br>
 200 OK
 Request successful. The server has responded as required
 <br><br>
+
+Zjistíme všechny záznamy mající email = 'jb.jb@sob2.jbRB'
+```SQL
+SELECT id FROM students where email = 'jb.jb@sob2.jbRB'
+```
+
 
 Po zadání dotazu v DB.
 ```SQL
