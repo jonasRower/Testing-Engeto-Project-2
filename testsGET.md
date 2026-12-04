@@ -4,6 +4,10 @@
 
 [Testování prázdné hodnoty (NULL) ('')](#emptyval)<br>
 [Testování nevyplněné hodnoty ('')](#ufval)
+emzav
+emzavzac
+emzavkon
+specchar
 
 ## <a name="emptyval"></a>Testování prázdné hodnoty (NULL)
 
