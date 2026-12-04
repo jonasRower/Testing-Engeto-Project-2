@@ -201,7 +201,7 @@ Pomocí SQL dotazů zjistíme existující záznamy v DB obsahující speciáln�
 | /  | SELECT min(id) FROM students WHERE email LIKE '%/%' or first_name LIKE '%/%' or last_name LIKE '%/%' | 200 | GET : https://test-app.engeto.cz/students/200  | firstname  | ?:_!/(  | SELECT first_name FROM students WHERE id = 200 | ?:_!/( | 200 | Passed |1
 | *  | SELECT min(id) FROM students WHERE email LIKE '%*%' or first_name LIKE '%*%' or last_name LIKE '%*%' | 148 | GET : https://test-app.engeto.cz/students/148  | email  | *>$ß¤×÷¨¸*>$ß¤×÷¨¸@seznam.  | SELECT email FROM students WHERE id = 148 | *>$ß¤×÷¨¸*>$ß¤×÷¨¸@seznam. | 200 | Passed |
 | -  | SELECT min(id) FROM students WHERE email LIKE '%-%' or first_name LIKE '%-%' or last_name LIKE '%-%' | 41 | GET : https://test-app.engeto.cz/students/41  | firstName  | ' OR 1=1 --  | SELECT first_Name FROM students WHERE id = 41   | ' OR 1=1 -- | 200 | Passed |
-| +  | SELECT min(id) FROM students WHERE email LIKE '%+%' or first_name LIKE '%+%' or last_name LIKE '%+%' | NULL |   | SELECT email FROM students WHERE id =    | Klíč Response  | Hodnota Response  |  | 200 | Passed |
+| +  | SELECT min(id) FROM students WHERE email LIKE '%+%' or first_name LIKE '%+%' or last_name LIKE '%+%' | 569 | GET : https://test-app.engeto.cz/students/569  | firstName  | +  | SELECT first_Name FROM students WHERE id = 569   | + | 200 | Passed |
 
 <details>
 
