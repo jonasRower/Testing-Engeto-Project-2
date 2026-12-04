@@ -2,9 +2,9 @@
 
 ## Obsah
 
-[Testování prázdné hodnoty (NULL)](#tith)
+[Testování prázdné hodnoty (NULL)](#emptyVal)
 
-## Testování prázdné hodnoty (NULL)
+## <a name="emptyVal"></a>Testování prázdné hodnoty (NULL)
 
 id záznamu v DBeveru, který budeme testovat, zjistíme následujícím dotazem:
 ```SQL
