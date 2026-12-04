@@ -250,10 +250,12 @@ Odezva:
 | ----------  | ---------  | ----------------  | --------------  |
 | firstName  | ""  | ""  | Passed  |
 | lastName  | ""  | null  | Failed  |
-| email  | ""  | ""  | Passed  |
+| email  | ""  | ""  | Failed  |
 | isEuCitizen  | false  | false  | Passed  |
 | numberOfFailedStudies  | 0  | 0  | Passed  |
 
+Atribut email nelze zapisovat jako prázdnou hodnotu. Jelikož pak prázdná hodnota emailu může být hodnotou duplicitní.
+<br><br>
 
 ## Testování konzistence request / DBeaver - prázdné hodnoty
 
@@ -273,12 +275,13 @@ Vyhodnocení testu zobrazíme v tabulce:
 | ----------  | ---------  | ----------------  | --------------  |
 | firstName  | ""  | ""  | Passed  |
 | lastName  | ""  | [NULL]  | Failed  |
-| email  | ""  | ""  | Passed  |
+| email  | ""  | ""  | Failed  |
 | isEuCitizen  | false  | false  | Passed  |
 | numberOfFailedStudies  | 0  | 0  | Passed  |
 
-Výsledek testu vychází stejně jako při vyhodnocení testu konzistence request / response.
-
+Výsledek testu vychází stejně jako při vyhodnocení testu konzistence request / response. <br>
+Atribut email nelze zapisovat jako prázdnou hodnotu. Jelikož pak prázdná hodnota emailu může být hodnotou duplicitní.
+<br><br>
 
 
 ## Testování speciálních znaků
