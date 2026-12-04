@@ -840,3 +840,101 @@ DBever vrací data:
 Závěr: záznam by neměl být měněm.
 <br><br>
 
+
+## Testování změny rozsahu hodnot
+
+Testujeme rozsah celočíselných hodnot "numberOfFailedStudies". <br>
+Rozsah hodnot typu Integer je dle [Microsoft Learn](https://learn.microsoft.com/cs-cz/cpp/c-language/range-of-integer-values?view=msvc-170) v rozmezí -2147483648 - 2147483647 pro signed long. <br>
+testujeme tedy hodnotu 2147483648, tedy o 1 větší než maximální rozsah.
+
+Metoda PUT, Url:
+https://test-app.engeto.cz/students/428
+
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 2147483648
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "Internal server error",
+    "code": "INTERNAL_SERVER_ERROR"
+}
+```
+
+Status Code:
+500 Internal Server Error <br>
+The server has encountered a situation it does not know how to handle.
+<br><br>
+
+Testujeme záporné hodnoty
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": -1
+}
+```
+
+Odezva:
+```json
+{
+    "detail": "body -> numberOfFailedStudies: Input should be greater than or equal to 0",
+    "code": "VALIDATION_ERROR"
+}
+```
+
+Status Code:
+422 Unprocessable Entity (WebDAV) (RFC 4918) <br>
+The request was well-formed but had semantic errors.
+<br><br>
+
+Testujeme předpokládanou maximální kladnou hodnotu v rámci rozmezí signed long
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 2147483647
+}
+```
+
+Odezva:
+```json
+{
+    "id": 527,
+    "firstName": "",
+    "lastName": null,
+    "email": "",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 2147483647
+}
+```
+
+Ověříme zda záznam je zapsán do DB
+```SQL
+SELECT * FROM students WHERE id = 527
+```
+
+DBever vrací data:
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 526   | ""      | [NULL]    | ""  | false   |  2,147,483,647              |
+
+Záznam byl tedy úspěšně změněn.
+<br><br>
+
+
+Rozsah hodnot je tedy v rozmezí 0 - 2147483647   ( 2 147 483 647 )
+
+
+
