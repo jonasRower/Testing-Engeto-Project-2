@@ -2,7 +2,7 @@
 
 ## Obsah
 
-[Testování prázdné hodnoty (NULL)](#unFillVal)
+[Testování prázdné hodnoty (NULL)](#tith3)
 
 ## <a name="emptyVal"></a>Testování prázdné hodnoty (NULL)
 
@@ -46,7 +46,7 @@ Data ověříme provedením SQL dotazů:
 | Název sloupce tabulky "number_Of_Failed_Studies"  pro "id" = 20  | GET : https://test-app.engeto.cz/students/39  | SELECT number_Of_Failed_Studies FROM students WHERE id = 20  | 0  | 200 | Passed |
 
 
-## <a name="unFillVal"></a>Testování nevyplněné hodnoty ('')
+## <a name="tith3"></a>Testování nevyplněné hodnoty ('')
 
 id záznamu v DBeveru, který budeme testovat, zjistíme následujícím dotazem:
 ```SQL
