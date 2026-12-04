@@ -549,6 +549,46 @@ Status Code 201
 <br><br>
 
 
+Testování zpětného lomítka "\". <br>
+Zpětné lomítko zadané samostatně je vnímáno jako tzv. Escape znak. Aby bylo zapsáno jako lomítko, je potřeba zadat "\\"  
+
+
+```json
+  {
+  "firstName": "\\",
+  "lastName": "\\",
+  "email": "\\",
+  "isEuCitizen": false,
+  "numberOfFailedStudies": 0
+  }
+```
+
+Odezva:
+```json
+{
+    "id": 567,
+    "firstName": "\\",
+    "lastName": "\\",
+    "email": "\\",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 201
+<br><br>
+
+Vyhledáme v DBeveru záznam s id = 567
+```SQL
+SELECT * FROM students WHERE id = 567
+```
+
+DBever vrací data:
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 567   |   \    | \    | \  | False   |  0              |
+
+
 ## Testování nevalidních datových typů
 
 Nevalidní datový typ u "firstName"
