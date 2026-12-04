@@ -844,7 +844,7 @@ Status Code:
 The request was well-formed but had semantic errors.
 <br><br>
 
-<a name="numbfpost">Testujeme "numberOfFailedStudies" na vstup boolean (false)
+<a name="numbfpost"></a>Testujeme "numberOfFailedStudies" na vstup boolean (false)
 
 ```json
 {
