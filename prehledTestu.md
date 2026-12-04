@@ -14,7 +14,7 @@ ještš chybí False->True
 | Prázdná hodnota (NULL) | (NULL) | (NULL)  |    |   |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md#emptyval) |
 | Nevyplněná hodnota ('') | ('') | ('')  |    | ('')  |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md#ufval)<br>[PUT](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPUT.md#emptput) |
 | Nevyplněná hodnota ('') |      |       | U Atributu lastName se zapisuje jako (Null)   |       |   | Failed | 6 | [POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqresempt)<br>[POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqdbempt)
-| Musí email obsahovat @? | Nemusí | Nemusí  |    |   |   | Passed  |  |
+| Musí email obsahovat @? | Nemusí | Nemusí  |    |   |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md#emzav)
 | Může email začínat @? | Může | Může  |    |   |   | Passed  |  |
 | Může email končit @? | Může | Může  |    |   |   | Passed  |  |
 | Lze email přidat/změnit na ('') |  |   | Lze, ale neměl by, jelikož se může duplikovat | Lze, ale neměl by, jelikož se může duplikovat |   | Failed  | 7 |
