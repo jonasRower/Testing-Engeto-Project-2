@@ -1,6 +1,12 @@
 # Existence dat v DBeveru
 
-## Existence názvů sloupců tabulky students v DBeaver
+## Obsah
+
+[Existence názvů sloupců tabulky students v DBeaver](#exist)<br>
+[Existence dat v jednotlivých záznamech v tabulce students v DBeaveru](#existdata)<br>
+<br><br>
+
+## <a name="exist"></a>Existence názvů sloupců tabulky students v DBeaver
 
 Request
 GET : https://test-app.engeto.cz/students/39
@@ -31,7 +37,7 @@ Očekávám názvy sloupců tabulky students v DBeaveru shodné s názvy klíč�
 
 <br><br>
 
-## Existence dat v jednotlivých záznamech v tabulce students v DBeaveru
+## <a name="existdata"></a>Existence dat v jednotlivých záznamech v tabulce students v DBeaveru
 
 Počet záznamů zjistíme SQL dotazem
 ```SQL
