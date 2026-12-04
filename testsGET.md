@@ -1,5 +1,10 @@
 # Testy GET
 
+## Obsah
+
+[Testování prázdné hodnoty NULL](#Testování prázdné hodnoty (NULL))
+
+
 ## Testování prázdné hodnoty (NULL)
 
 id záznamu v DBeveru, který budeme testovat, zjistíme následujícím dotazem:
