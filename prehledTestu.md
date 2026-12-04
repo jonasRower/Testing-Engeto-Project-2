@@ -25,7 +25,7 @@ ještš chybí False->True
 | Konzistence dat | V Pořádku | V Pořádku  |  |  V Pořádku |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/README.md#gen)<br>[PUT](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPUT.md#fontput)
 | Konzistence dat |  |   | lastName převádí na velká písmena   |  |   | Failed  | 8 | [POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqres)<br>[DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqdb) |
 | Atribut numberOfFailedStudies lze zadat jako integer |  |   | Neakceptuje velmi malé hodnoty typu Float (Double)  |  |   | Passed  |  | [POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#floatpost)  |
-| Atribut numberOfFailedStudies lze zadat jako Boolean |  |   | Lze zadat True nebo False  |  |   | Failed  | 9 , 10 |
+| Atribut numberOfFailedStudies lze zadat jako Boolean |  |   | Lze zadat True nebo False  |  |   | Failed  | 9 , 10 | [POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#numbtpost)<br>[PUT](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPUT.md#numbtput) |
 | Rozsah numberOfFailedStudies lze zadat (změnit) v rozmezí |  |   | 0 - 2147483647  | 0 - 2147483647  |   | Passed  |  |
 | pouze hodnota email je duplicitní, ostatní jsou unikátní |  |   | nejde přidat  |  |   | Passed  |  |
 | pouze hodnota email je duplicitní, ostatní jsou unikátní |  |   |  | Je možno změnit na duplicitní hodnotu |   | Failed  |  |
