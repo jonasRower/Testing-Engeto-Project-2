@@ -299,7 +299,7 @@ Atribut email nelze zapisovat jako prázdnou hodnotu. Jelikož pak prázdná hod
 <br><br>
 
 
-## <a name="speccharpost">Testování speciálních znaků
+## <a name="speccharpost"></a>Testování speciálních znaků
 
 Testování závorek. Tělo requestu:
 ```json
