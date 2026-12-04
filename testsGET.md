@@ -3,7 +3,8 @@
 ## Obsah
 
 [Testování prázdné hodnoty (NULL) ('')](#emptyval)<br>
-[Testování nevyplněné hodnoty ('')](#ufval)
+[Testování nevyplněné hodnoty ('')](#ufval)<br>
+[Testování zda email musí obsahovat '@'](#emzav)<br>
 emzav
 emzavzac
 emzavkon
