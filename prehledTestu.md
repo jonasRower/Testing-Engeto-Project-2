@@ -19,7 +19,6 @@
 | Speciální znaky {ASCII 9}|   |    |      "detail": "body -> 19: JSON decode error",<br>"code": "VALIDATION_ERROR" |     "detail": "body -> 19: JSON decode error",<br>"code": "VALIDATION_ERROR"  |   | Passed  |
 | Přehlasovaná písmena " ä, ö, ü Ä, Ö, Ü, ë, ï, ÿ" | V Pořádku | V Pořádku | V Pořádku   | V Pořádku  |   | Passed  |
 | Konzistence dat | V Pořádku | V Pořádku  | lastName převádí na velká písmena   |  V Pořádku |   | Failed  |
-| Nevalidní datové typy |  |   | "isEuCitizen" je možné zadat jako 1 nebo 0  |  |   | Failed  |
 | Atribut numberOfFailedStudies lze zadat jako integer |  |   | Neakceptuje velmi malé hodnoty typu Float (Double)  |  |   | Passed  |
 | Atribut numberOfFailedStudies lze zadat jako Boolean |  |   | Lze zadat True nebo False  |  |   | Failed  |
 | Rozsah numberOfFailedStudies lze zadat (změnit) v rozmezí |  |   | 0 - 2147483647  | 0 - 2147483647  |   | Passed  |
@@ -31,4 +30,6 @@
 | datový typ u "firstName" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | |   | Passed  |
 | datový typ u "lastName" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | |   | Passed  |
 | datový typ u "email" typu Integer |   |   | "detail": "body -> firstName: Input should be a valid string",<br>"code": "VALIDATION_ERROR" | |   | Passed  |
+| "isEuCitizen" zadat jako 2 a vyšší  |  |   | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input",<br>"code": "VALIDATION_ERROR" |  |   | Failed  |
+| "isEuCitizen" zadat jako 1 nebo 0  |  |   | Měl by stejnou zprávu, jako když zadám 2 |  |   | Failed  |
 
