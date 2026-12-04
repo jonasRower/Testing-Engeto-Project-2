@@ -2,7 +2,7 @@
 
 ## Obsah
 
-[Testování prázdné hodnoty (NULL)](#emptyVal)
+[Testování prázdné hodnoty (NULL)](#anchorName)
 
 ## Testování prázdné hodnoty (NULL)
 
@@ -29,7 +29,7 @@ Postman vrací response
     "numberOfFailedStudies": 0
 }
 ```
-
+# header text here {#anchorName}
 Data ověříme provedením SQL dotazů:
 
 | Test     | Request  | SQL dotaz  | SQL výsledek  | Status Code  | Výsledek testu  | 
