@@ -29,7 +29,7 @@ Postman vrací response
     "numberOfFailedStudies": 0
 }
 ```
-# header text here  {anchorName}
+# header text here # {anchorName}
 Data ověříme provedením SQL dotazů:
 
 | Test     | Request  | SQL dotaz  | SQL výsledek  | Status Code  | Výsledek testu  | 
