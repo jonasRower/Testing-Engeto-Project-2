@@ -15,7 +15,10 @@
 | Musí email obsahovat @? | Nemusí | Nemusí  |    |   |   | Passed  |
 | Může email začínat @? | Může | Může  |    |   |   | Passed  |
 | Může email končit @? | Může | Může  |    |   |   | Passed  |
-| Speciální znaky ?;(){}\?:_!/>$ß¤×÷¨+-¸ {tabulátor} {ASCII 9} {ASCII 32-39} {ASCII 94-96}| V Pořádku | V Pořádku  |  V Pořádku  | V Pořádku  |   | Passed  |
+| Speciální znaky ?;(){}\?:_!/>$ß¤×÷¨+-¸ {tabulátor} {ASCII 32-39} {ASCII 94-96}| V Pořádku | V Pořádku  |  V Pořádku  | V Pořádku  |   | Passed  |
+| Speciální znaky {ASCII 9}|   |    |      "detail": "body -> 19: JSON decode error",
+    "code": "VALIDATION_ERROR" |     "detail": "body -> 19: JSON decode error",
+    "code": "VALIDATION_ERROR"  |   | Passed  |
 | Přehlasovaná písmena " ä, ö, ü Ä, Ö, Ü, ë, ï, ÿ" | V Pořádku | V Pořádku | V Pořádku   | V Pořádku  |   | Passed  |
 | Konzistence dat | V Pořádku | V Pořádku  | lastName převádí na velká písmena   |  V Pořádku |   | Failed  |
 | Nevalidní datové tepy |  |   | "isEuCitizen" je možné zadat jako 1 nebo 0  |  |   | Failed  |
