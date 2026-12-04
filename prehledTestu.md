@@ -15,3 +15,4 @@
 | Může email začínat @? | Může | Může  |    |   |   | Passed  |
 | Může email končit @? | Může | Může  |    |   |   | Passed  |
 | Speciální znaky ?;(){}\?:_!/>$ß¤×÷¨+-¸ {tabulátor} {ASCII 9} {ASCII 32-39} {ASCII 94-96}| V Pořádku | V Pořádku  |  V Pořádku  | V Pořádku  |   | Passed  |
+| Přehlasovaná písmena " ä, ö, ü Ä, Ö, Ü, ë, ï, ÿ" | V Pořádku | V Pořádku | V Pořádku   | V Pořádku  |   | Passed  |
