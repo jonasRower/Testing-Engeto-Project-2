@@ -637,7 +637,7 @@ Status Code 201
 
 ## <a name="untypepost"></a>Testování nevalidních datových typů
 
-Nevalidní datový typ u "firstName"
+<a name="fnamepost"></a>Nevalidní datový typ u "firstName"
 ```json
 {
   "firstName": 0,
