@@ -203,7 +203,7 @@ Schema:
 
 
 
-### Generované sady testů
+### <a name="gen"></a>Generované sady testů
 
 Pro testy metod GET + POST je postup generování testovacího scénáře stejný: <br>
 
