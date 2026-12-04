@@ -1,4 +1,11 @@
 # Přehled testů
 
-| Předmět testování     | DB  | GET  | POST  | PUT  | DELETE  | 
-| -------- | ------- | --------  | --------  | --------  | --------  |
+| Předmět testování     | DB  | GET  | POST  | PUT  | DELETE  |  Výsledek testu  | 
+| -------- | ------- | --------  | --------  | --------  | --------  | --------  |
+| Rozdílné názvy atributu | id | id  | id  | id  |   | Passed  |
+| Rozdílné názvy atributu | first_name | firstName  | firstName  | firstName  |   | Failed  |
+| Rozdílné názvy atributu | last_name | lastName  | lastName  | lastName  |   | Failed  |
+| Rozdílné názvy atributu | email | email  | email  | email  |   | Passed  |
+| Rozdílné názvy atributu | is_eu_citizen | isEuCitizen  | isEuCitizen  | isEuCitizen  |   | Failed  |
+| Rozdílné názvy atributu | zip_code | {chybí}  | {chybí}   | {chybí}   |   | Failed  |
+| Rozdílné názvy atributu | number_of_failed_studies | numberOfFailedStudies  | numberOfFailedStudies   | numberOfFailedStudies   |   | Failed  |
