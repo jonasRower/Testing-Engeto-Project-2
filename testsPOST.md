@@ -1,17 +1,17 @@
 # Testy POST
 
 ## Obsah
-[Úspěšně přidaný záznam do DB](#suc)
-[Neúspěšně (opakovaně) přidaný záznam do DB](#unsuc)
-[Testování duplicitně přidané hodnoty email](#duplem)
-[Testování konzistence request / response - obecné hodnoty](#reqres)
-[Testování konzistence request / DBeaver - obecné hodnoty](#reqdb)
-[Testování konzistence request / response - prázdné hodnoty](#reqresempt)
-[Testování konzistence request / DBeaver - prázdné hodnoty](#reqdbempt)
-[Testování speciálních znaků](#speccharpost)
-[Testování nevalidních datových typů](#untypepost)
-[Testování rozsahu hodnot](#sizepost)
-
+[Úspěšně přidaný záznam do DB](#suc)<br>
+[Neúspěšně (opakovaně) přidaný záznam do DB](#unsuc)<br>
+[Testování duplicitně přidané hodnoty email](#duplem)<br>
+[Testování konzistence request / response - obecné hodnoty](#reqres)<br>
+[Testování konzistence request / DBeaver - obecné hodnoty](#reqdb)<br>
+[Testování konzistence request / response - prázdné hodnoty](#reqresempt)<br>
+[Testování konzistence request / DBeaver - prázdné hodnoty](#reqdbempt)<br>
+[Testování speciálních znaků](#speccharpost)<br>
+[Testování nevalidních datových typů](#untypepost)<br>
+[Testování rozsahu hodnot](#sizepost)<br>
+<br><br>
 
 
 
