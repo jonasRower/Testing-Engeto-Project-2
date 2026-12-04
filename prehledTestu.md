@@ -19,7 +19,7 @@ ještš chybí False->True
 | Může email končit @? | Může | Může  |    |   |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md#emzavkon) |
 | Nelze přidat duplicitní email |  |   | Nelze, email nesmí být duplicitní |  |   | Passed  |  | [POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#duplem) |
 | Lze email změnit na ('') |  |   |  | Lze, ale neměl by, jelikož se může duplikovat |   | Failed  | 7 | [PUT](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPUT.md#duplemput) |
-| Speciální znaky ?;(){}\?:_!/>$ß¤×÷¨+-¸ {tabulátor} {ASCII 32-39} {ASCII 94-96}| V Pořádku | V Pořádku  |  V Pořádku  | V Pořádku  |   | Passed  |  |
+| Speciální znaky ?;(){}\?:_!/>$ß¤×÷¨+-¸ {tabulátor} {ASCII 32-39} {ASCII 94-96}| V Pořádku | V Pořádku  |  V Pořádku  | V Pořádku  |   | Passed  |  | [GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md#specchar)<br>[POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#speccharpost)<br>[PUT](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPUT.md#speccharput) |
 | Speciální znaky {ASCII 9}|   |    |      "detail": "body -> 19: JSON decode error",<br>"code": "VALIDATION_ERROR" |     "detail": "body -> 19: JSON decode error",<br>"code": "VALIDATION_ERROR"  |   | Passed  |  |
 | Přehlasovaná písmena " ä, ö, ü Ä, Ö, Ü, ë, ï, ÿ" | V Pořádku | V Pořádku | V Pořádku   | V Pořádku  |   | Passed  |  |
 | Konzistence dat | V Pořádku | V Pořádku  | lastName převádí na velká písmena   |  V Pořádku |   | Failed  | 8 |
