@@ -9,8 +9,8 @@ ještš chybí False->True
 | Rozdílné názvy atributu | last_name | lastName  | lastName  | lastName  |   | Failed  | 2  |
 | Rozdílné názvy atributu | email | email  | email  | email  |   | Passed  |  |
 | Rozdílné názvy atributu | is_eu_citizen | isEuCitizen  | isEuCitizen  | isEuCitizen  |   | Failed  | 3 |
-| Rozdílné názvy atributu | zip_code | {chybí}  | {chybí}   | {chybí}   |   | Failed  |  |
-| Rozdílné názvy atributu | number_of_failed_studies | numberOfFailedStudies  | numberOfFailedStudies   | numberOfFailedStudies   |   | Failed  |  |
+| Rozdílné názvy atributu | zip_code | {chybí}  | {chybí}   | {chybí}   |   | Failed  | 5  |
+| Rozdílné názvy atributu | number_of_failed_studies | numberOfFailedStudies  | numberOfFailedStudies   | numberOfFailedStudies   |   | Failed  | 4  |
 | Prázdná hodnota (NULL) | (NULL) | (NULL)  |    |   |   | Passed  |  |
 | Nevyplněná hodnota ('') | ('') | ('')  |    | ('')  |   | Passed  |  |
 | Nevyplněná hodnota ('') |      |       | U Atributu lastName se zapisuje jako (Null)   |       |   | Failed |  |
