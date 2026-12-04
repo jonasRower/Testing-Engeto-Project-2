@@ -21,7 +21,7 @@ Platí, že: <br>
 4. metoda DELETE smaže data o studentovi
 <br><br>
 
-## <a name="DOC"></a>Podrobná dokumentace
+## <a name="doc"></a>Podrobná dokumentace
 
 <details>
 
