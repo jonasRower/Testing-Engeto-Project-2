@@ -31,6 +31,8 @@ Postman vrací response
 ```
 # 1.1 [Header](#1.1)   
 # header text here # {anchorName}
+
+# 1.1 Header<a id='1.1'></a>
 Data ověříme provedením SQL dotazů:
 
 | Test     | Request  | SQL dotaz  | SQL výsledek  | Status Code  | Výsledek testu  | 
