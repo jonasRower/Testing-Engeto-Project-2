@@ -1,6 +1,6 @@
 # Testy PUT
 
-## Úspěšně změněný záznam v DB
+## <a name="sucput"></a>Úspěšně změněný záznam v DB
 
 Metodou PUT změníme data námi vytvořeného záznamu v DB. ID záznamu = 428.
 
@@ -51,7 +51,7 @@ DBeaver vrací:
 Záznam byl změněn úspěšně
 <br><br>
 
-## Opakovaně změněný záznam v DB
+## <a name="repput"></a>Opakovaně změněný záznam v DB
 
 Zadáme request stejný, jako v příkladě výše, url:
 
@@ -111,7 +111,7 @@ V tabulce níže porovnáme výsledky obou testů:
 Se změnou záznamu, v případě, se mění "is_eu_citizen" na False -> při dalším testu na True -> při dalším testu na False -> True -> False -> ...
 <br><br>
 
-## Testování změny hodnoty email, na duplicitní
+## <a name="duplemput"></a>Testování změny hodnoty email, na duplicitní
 
 Změníme hodnotu email u id = 475 na hodnotu email rovnu id = 428
 
@@ -205,7 +205,7 @@ DBeaver vrací:
 
 
 
-## Testování změny velikosti písmen
+## <a name="fontput"></a>Testování změny velikosti písmen
 
 V Metodě POST byl nalezen defekt, kde se písmena u atributu "lastName" měnila na velká. Test provedeme i zde. <br>
 
@@ -245,7 +245,7 @@ SELECT * FROM students WHERE id = 428
 DB vrací data celého záznamu malými písmeny.
 
 
-## Testování změny na prázdné hodnoty
+##  <a name="emptput"></a>Testování změny na prázdné hodnoty
 
 Změníme data námi vytvořeného záznamu v DB. ID záznamu = 428.
 
@@ -299,7 +299,7 @@ Záznam byl změněn úspěšně
 Hodnotu atributu lze tedy změnit na prázdnou hodnotu, tedy i na prázdnou, duplicitní hodnotu 
 
 
-## Testování změny na speciální znaky
+## <a name="speccharput"></a>Testování změny na speciální znaky
 
 Url Requestu je:
 https://test-app.engeto.cz/students/428
@@ -572,7 +572,7 @@ Status Code 200
 <br><br>
 
 
-## Testování nevalidních datových typů
+## <a name="untypeput"></a>Testování nevalidních datových typů
 
 Nevalidní datový typ u "firstName"
 ```json
@@ -841,7 +841,7 @@ Závěr: záznam by neměl být měněm.
 <br><br>
 
 
-## Testování změny rozsahu hodnot
+## <a name="sizeput"></a>Testování změny rozsahu hodnot
 
 Testujeme rozsah celočíselných hodnot "numberOfFailedStudies". <br>
 Rozsah hodnot typu Integer je dle [Microsoft Learn](https://learn.microsoft.com/cs-cz/cpp/c-language/range-of-integer-values?view=msvc-170) v rozmezí -2147483648 - 2147483647 pro signed long. <br>
