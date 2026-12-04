@@ -2,7 +2,7 @@
 
 ## Obsah
 
-[Testování prázdné hodnoty (NULL)](#unfillVal)
+[Testování prázdné hodnoty (NULL)](#tith)
 
 ## <a name="emptyVal"></a>Testování prázdné hodnoty (NULL)
 
