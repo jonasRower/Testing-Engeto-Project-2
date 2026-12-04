@@ -685,7 +685,7 @@ SELECT * FROM students WHERE id = 428
 DBever vrací data:
 | id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
-| 516   | ""      | [NULL]    | ""  | false   |  0              |
+| 428   | ""      | [NULL]    | ""  | false   |  0              |
 
 Závěr: záznam by neměl být měněm.
 <br><br>
