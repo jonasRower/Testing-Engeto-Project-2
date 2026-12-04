@@ -929,7 +929,7 @@ Záznam byl tedy vytvořen. Neměl by být.
 <br><br>
 
 
-<a name="numbempost">Testujeme "numberOfFailedStudies" na vstup typu String. Prázdný vstup ("")
+<a name="numbempost"></a>Testujeme "numberOfFailedStudies" na vstup typu String. Prázdný vstup ("")
 
 ```json
 {
