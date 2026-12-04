@@ -1,6 +1,21 @@
 # Testy POST
 
-## Úspěšně přidaný záznam do DB
+## Obsah
+[Úspěšně přidaný záznam do DB](#suc)
+[Neúspěšně (opakovaně) přidaný záznam do DB](#unsuc)
+[Testování duplicitně přidané hodnoty email](#duplem)
+[Testování konzistence request / response - obecné hodnoty](#reqres)
+[Testování konzistence request / DBeaver - obecné hodnoty](#reqdb)
+[Testování konzistence request / response - prázdné hodnoty](#reqresempt)
+[Testování konzistence request / DBeaver - prázdné hodnoty](#reqdbempt)
+[Testování speciálních znaků](#speccharpost)
+[Testování nevalidních datových typů](#untypepost)
+[Testování rozsahu hodnot](#sizepost)
+
+
+
+
+## <a name="suc"></a>Úspěšně přidaný záznam do DB
 
 Úspěšně přidaný záznam, znamená, že pomocí metody POST se zapíší data do DB.
 
@@ -47,7 +62,7 @@ DBeaver vrací:
 Záznam byl přidán úspěšně
 <br><br>
 
-## Neúspěšně (opakovaně) přidaný záznam do DB
+## <a name="unsuc"></a>Neúspěšně (opakovaně) přidaný záznam do DB
 
 Opakujeme request znovu, Tělo requestu je stejné:
 
@@ -77,7 +92,7 @@ Exportováním dat z DBeveru před a po testu a porovnáním, se můžeme přesv
 Manuál je zde: [export z DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/export_DB.md)
 <br><br>
 
-## Testování duplicitně přidané hodnoty email
+## <a name="duplem"></a>Testování duplicitně přidané hodnoty email
 
 Vyhledáme první námi zadaný záznam s first_name = 'jonasR' v DBeaveru
 ```SQL
@@ -137,7 +152,7 @@ Níže uvádíme tabulku vyhodnocení testů:
 | jonasR101      | SOBOTAR101    | jb.jb@sob2.jbR601 |  pouze hodnota email je unikátní, ostatní jsou duplicitní | 201 |  Passed  |
 
 
-## Testování konzistence request / response - obecné hodnoty
+## <a name="reqres"></a>Testování konzistence request / response - obecné hodnoty
 
 V Postmanu vložíme request s tělem:
 ```json
@@ -197,7 +212,7 @@ Odezva requestu je následující:
 Skutečně, všechna písmena základní abecedy se převádí na velká písmena
 
 
-## Testování konzistence request / DBeaver - obecné hodnoty
+## <a name="reqdb"></a>Testování konzistence request / DBeaver - obecné hodnoty
 
 Vyhledáme v DBeveru záznam s id = 474
 ```SQL
@@ -221,7 +236,7 @@ Vyhodnocení testu zobrazíme v tabulce:
 
 Výsledek testu vychází stejně jako při vyhodnocení testu konzistence request / response.
 
-## Testování konzistence request / response - prázdné hodnoty
+## <a name="reqresempt"></a>Testování konzistence request / response - prázdné hodnoty
 
 V Postmanu vložíme request s tělem:
 ```json
@@ -257,7 +272,7 @@ Odezva:
 Atribut email nelze zapisovat jako prázdnou hodnotu. Jelikož pak prázdná hodnota emailu může být hodnotou duplicitní.
 <br><br>
 
-## Testování konzistence request / DBeaver - prázdné hodnoty
+## <a name="reqdbempt"></a>Testování konzistence request / DBeaver - prázdné hodnoty
 
 Vyhledáme v DBeveru záznam s id = 513
 ```SQL
@@ -284,7 +299,7 @@ Atribut email nelze zapisovat jako prázdnou hodnotu. Jelikož pak prázdná hod
 <br><br>
 
 
-## Testování speciálních znaků
+## <a name="speccharpost">Testování speciálních znaků
 
 Testování závorek. Tělo requestu:
 ```json
@@ -618,7 +633,7 @@ Status Code 201
 <br><br>
 
 
-## Testování nevalidních datových typů
+## <a name="untypepost">Testování nevalidních datových typů
 
 Nevalidní datový typ u "firstName"
 ```json
@@ -940,7 +955,7 @@ The request was well-formed but had semantic errors
 Stejný výsledek obdržíme i po zadání např. speciálního znaku.
 <br><br>
 
-## Testování rozsahu hodnot
+## <a name="sizepost">Testování rozsahu hodnot
 
 Testujeme rozsah celočíselných hodnot "numberOfFailedStudies". <br>
 Rozsah hodnot typu Integer je dle [Microsoft Learn](https://learn.microsoft.com/cs-cz/cpp/c-language/range-of-integer-values?view=msvc-170) v rozmezí -2147483648 - 2147483647 pro signed long. <br>
