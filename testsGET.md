@@ -2,7 +2,7 @@
 
 ## Obsah
 
-[Testování prázdné hodnoty NULL](#Testování zda email může začínat znakem '@')
+[Testování prázdné hodnoty NULL](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsGET.md#Testování zda email může začínat znakem '@')
 
 
 ## Testování prázdné hodnoty (NULL)
