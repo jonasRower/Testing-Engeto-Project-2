@@ -819,7 +819,7 @@ Status Code:
 The request was well-formed but had semantic errors.
 <br><br>
 
-<a name="floatpost">Vstup "numberOfFailedStudies" očekává celočíselnou hodnotu typu Integer, jako vstup. Testujeme zda velice malá hodnota, datového typu Double je akceptovatelná.
+<a name="floatpost"><a/>Vstup "numberOfFailedStudies" očekává celočíselnou hodnotu typu Integer, jako vstup. Testujeme zda velice malá hodnota, datového typu Double je akceptovatelná.
 
 ```json
 {
