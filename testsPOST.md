@@ -753,7 +753,7 @@ DBever vrací data:
 Závěr: záznam by neměl být přidán
 
 
-<a name="citiz0post"></a>Nevalidní datový typ u "isEuCitizen = 1"
+<a name="citiz1post"></a>Nevalidní datový typ u "isEuCitizen = 1"
 ```json
 {
   "firstName": "",
