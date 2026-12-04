@@ -26,5 +26,6 @@
 | pouze hodnota email je duplicitní, ostatní jsou unikátní |  |   | nejde přidat  |  |   | Passed  |
 | pouze hodnota email je duplicitní, ostatní jsou unikátní |  |   |  | Je možno změnit na duplicitní hodnotu |   | Failed  |
 | hodnoty všech atributů jsou unikátní |  |   | Jde přidat | Jde změnit |   | Passed  |
-| pouze hodnota email je unikátní, ostatní jsou duplicitní|  |   | Jde přidat | Jde změnit |   | Passed  |
+| pouze hodnota email je unikátní, ostatní jsou duplicitní |  |   | Jde přidat | Jde změnit |   | Passed  |
+| testování zpětného lomítka "\\" |  |   | Je potřeba zadat "\\\\" | Je potřeba zadat "\\\\" |   | Passed  |
 
