@@ -178,8 +178,22 @@ DBeaver vrací:
 |  428  |
 |  475  |
 
-DBever vrátil 2 záznamy, tudíž id pro oba záznamy je duplicitní.
+DBever vrátil 2 záznamy, tudíž id pro oba záznamy je duplicitní. <br><br>
 
+Dotazem níže se můžeme přesvědčit o existenci duplicitních hodnot atributu email. Dokonce nalezneme v DB i záznamy pro více než 2 duplicitní hodnoty, pomocí dotazu:
+```SQL
+SELECT * FROM (
+   SELECT email, COUNT(*) as pocet_emailu
+   FROM students
+   GROUP BY email
+) z_q WHERE pocet_emailu > 2
+```
+
+DBeaver vrací:
+
+| email  | pocet_emailu  | 
+| ----- | ----------  | 
+| 475   |     | 
 
 
 
