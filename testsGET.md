@@ -2,7 +2,7 @@
 
 ## Obsah
 
-[Testování prázdné hodnoty (NULL)](#1.1)
+[Testování prázdné hodnoty (NULL)](#tith)
 
 ## Testování prázdné hodnoty (NULL)
 
