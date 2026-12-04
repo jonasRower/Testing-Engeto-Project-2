@@ -11,3 +11,4 @@
 | Rozdílné názvy atributu | number_of_failed_studies | numberOfFailedStudies  | numberOfFailedStudies   | numberOfFailedStudies   |   | Failed  |
 | Prázdná hodnota (NULL) | (NULL) | (NULL)  |    |   |   | Passed  |
 | Nevyplněná hodnota ('') | ('') | ('')  |    |   |   | Passed  |
+| Musí email obsahovat @? | Nemusí | Nemusí  |    |   |   | Passed  |
