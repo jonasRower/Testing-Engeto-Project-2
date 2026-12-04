@@ -2,9 +2,9 @@
 
 ještš chybí False->True
 
-| Předmět testování     | DB  | GET  | POST  | PUT  | DELETE  |  Výsledek testu  | odkaz na bug ID |
-| -------- | ------- | --------  | --------  | --------  | --------  | --------  | --------  |
-| Rozdílné názvy atributu | id | id  | id  | id  |   | Passed  |  |
+| Předmět testování     | DB  | GET  | POST  | PUT  | DELETE  |  Výsledek testu  | odkaz na bug ID | odkaz na dokumentaci |
+| -------- | ------- | --------  | --------  | --------  | --------  | --------  | --------  | --------  |
+| Rozdílné názvy atributu | id | id  | id  | id  |   | Passed  |  | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/edit/main/dataDBever.md#exist) |
 | Rozdílné názvy atributu | first_name | firstName  | firstName  | firstName  |   | Failed  | 1  |
 | Rozdílné názvy atributu | last_name | lastName  | lastName  | lastName  |   | Failed  | 2  |
 | Rozdílné názvy atributu | email | email  | email  | email  |   | Passed  |  |
