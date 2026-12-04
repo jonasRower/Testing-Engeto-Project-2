@@ -19,9 +19,9 @@ Platí, že: <br>
 2. metoda POST založí záznam o studentovi
 3. metoda PUT upraví záznam o studentovi
 4. metoda DELETE smaže data o studentovi
+<br><br>
 
-
-## Podrobná dokumentace
+## <a name="DOC"></a>Podrobná dokumentace
 
 <details>
 
