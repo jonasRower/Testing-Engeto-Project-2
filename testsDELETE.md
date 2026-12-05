@@ -19,7 +19,7 @@ Request successful. The server has responded as required.
 Prověříme záznam v DBeveru:
 
 ```SQL
-SELECT * FROM students WHERE id = 428
+SELECT * FROM students WHERE id = 476
 ```
 DBeaver vrací:
 
