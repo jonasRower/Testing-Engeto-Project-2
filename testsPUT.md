@@ -805,7 +805,7 @@ DBever vrací data:
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
 | 428   | ""      | [NULL]    | ""  | true   |  0              |
 
-Závěr: s každým nevalidním vstupem (hodnotou 0 nebo 1) u atributu "isEuCitizen" se mění jeho hodnota, bez ohledu zda se jedná o 1 nebo 0. Touto problematikou jsme se zabývali v kapitole "Opakovaně změněný záznam v DB"
+Závěr: s každým nevalidním vstupem (hodnotou 0 nebo 1) u atributu "isEuCitizen" se mění jeho hodnota, bez ohledu zda se jedná o 1 nebo 0. Touto problematikou jsme se zabývali v kapitole [Opakovaně změněný záznam v DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPUT.md#repput)
 <br><br>
 
 <a name="citiz1put"></a>Nevalidní datový typ u "isEuCitizen = 1"
