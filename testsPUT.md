@@ -806,7 +806,48 @@ DBever vrací data:
 | 428   | ""      | [NULL]    | ""  | true   |  0              |
 
 Závěr: s každým nevalidním vstupem (hodnotou 0 nebo 1) u atributu "isEuCitizen" se mění jeho hodnota, bez ohledu zda se jedná o 1 nebo 0. Touto problematikou jsme se zabývali v kapitole "Opakovaně změněný záznam v DB"
+<br><br>
 
+<a name="citiz1put"></a>Nevalidní datový typ u "isEuCitizen = 1"
+```json
+{
+  "firstName": "",
+  "lastName":  "",
+  "email":  "",
+  "isEuCitizen": 1,
+  "numberOfFailedStudies": 0
+}
+```
+
+Odezva:
+```json
+{
+    "id": 428,
+    "firstName": "",
+    "lastName": null,
+    "email": "",
+    "isEuCitizen": true,
+    "numberOfFailedStudies": 0
+}
+```
+
+Status Code 201
+<br><br>
+
+Očekávám však Status Code, jako u předchozích requestů, tedy 422. Ověříme zda záznam, byl skutečně změněm:
+
+Vyhledáme v DBeveru záznam s id = 428
+```SQL
+SELECT * FROM students WHERE id = 428
+```
+
+DBever vrací data:
+| id    | first_name  | last_name  | email  | is_eu_citizen  |  number_of_failed_studies  |  
+| ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
+| 428   | ""      | [NULL]    | ""  | true   |  0              |
+
+Závěr: záznam by neměl být měněm.
+<br><br>
 
 <a name="citiz2put"></a>Nevalidní datový typ u "isEuCitizen = 2"
 ```json
