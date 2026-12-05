@@ -245,6 +245,9 @@ Smoke testy POST
 Smoke testy PUT
 [smoke PUT](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPUT.md)
 
+Smoke testy DELETE
+[smoke DELETE](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsDELETE.md)
+
 ## Vyhodnocení testů
 
 Přehled testů: 
