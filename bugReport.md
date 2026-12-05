@@ -3,10 +3,10 @@
 | Bug ID | Odkaz na doc | Popis chyby   | Metoda | Zapsat do těla requestu | Chybná hodnota | Aktuální Status Code  | Očekávaný Status Code  | Správná hodnota / očekávané chování  
 | --------| -------- | ------- | --------  | --------  | --------  | --------  | --------  | --------  |
 | 1 | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist)   | Jiný atribut v DB, než v Těle Requestu (first_name) | | |  v DB je first_name |  |  | v DB by mělo být firstName  | 
-| 2 |    | Jiný atribut v DB, než v Těle Requestu (last_name) |  | |  v DB je last_name |  |  | v DB by mělo být lastName  | 
-| 3 |    | Jiný atribut v DB, než v Těle Requestu (is_eu_citizen) | | |  v DB je is_eu_citizen |  |  | v DB by mělo být isEuCitizen  |
-| 4 |    | Jiný atribut v DB, než v Těle Requestu (number_of_failed_studies) | | |  v DB je number_of_failed_studies |  |  | v DB by mělo být numberOfFailedStudies  |
-| 5 |    | Přebytečný atribut v DB (zip_code) | | |  V DB je atribut zip_code navíc |  |  | Odebrat sloupec zip_code z tabulky 'students' |
+| 2 | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist)    | Jiný atribut v DB, než v Těle Requestu (last_name) |  | |  v DB je last_name |  |  | v DB by mělo být lastName  | 
+| 3 | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist)    | Jiný atribut v DB, než v Těle Requestu (is_eu_citizen) | | |  v DB je is_eu_citizen |  |  | v DB by mělo být isEuCitizen  |
+| 4 | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist)    | Jiný atribut v DB, než v Těle Requestu (number_of_failed_studies) | | |  v DB je number_of_failed_studies |  |  | v DB by mělo být numberOfFailedStudies  |
+| 5 | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist)    | Přebytečný atribut v DB (zip_code) | | |  V DB je atribut zip_code navíc |  |  | Odebrat sloupec zip_code z tabulky 'students' |
 | 6 |    | U atributu lastName se zapisuje Null | POST | "lastName":  "" | NULL | 201 | 201 |  Měla by být prázdná hodnota ("") |
 | 7 |    | U atributu email nezapisovat '' | POST | "email":  "" | "" | 201 | 400 |  Vrátit:<br>"detail": "Student with the same e-mail already exists",<br>"STUDENT_EMAIL_EXISTS" |
 | 8     || lastName se převádí na velká písmena | POST | "lastName": "abcdefghijklmnopqrstuvwxyz" | ABCDEFGHIJKLMNOPQRSTUVWXYZ | 201 | 201 | "lastName": "abcdefghijklmnopqrstuvwxyz" |
