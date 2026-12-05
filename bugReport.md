@@ -8,7 +8,7 @@
 | 4 | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist)    | Jiný atribut v DB, než v Těle Requestu (number_of_failed_studies) | | |  v DB je number_of_failed_studies |  |  | v DB by mělo být numberOfFailedStudies  |
 | 5 | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist)    | Přebytečný atribut v DB (zip_code) | | |  V DB je atribut zip_code navíc |  |  | Odebrat sloupec zip_code z tabulky 'students' |
 | 6 | [POST](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPOST.md#reqresempt)  | U atributu lastName se zapisuje Null | POST | "lastName":  "" | NULL | 201 | 201 |  Měla by být prázdná hodnota ("") |
-| 7 |    | U atributu email nezapisovat '' | POST | "email":  "" | "" | 201 | 400 |  Vrátit:<br>"detail": "Student with the same e-mail already exists",<br>"STUDENT_EMAIL_EXISTS" |
+| 7 |    | U atributu email nedovolit zapsat prázdnou hodnotu '' | POST | "email":  "" | "" | 200 | 422 |	"detail": "body -> email: Input should be a non-empty string.", "code": "VALIDATION_ERROR" | |
 | 8     || lastName se převádí na velká písmena | POST | "lastName": "abcdefghijklmnopqrstuvwxyz" | ABCDEFGHIJKLMNOPQRSTUVWXYZ | 201 | 201 | "lastName": "abcdefghijklmnopqrstuvwxyz" |
 | 9 |    | "isEuCitizen" zadat jako 0 | POST | "isEuCitizen": 0 | "isEuCitizen": false | 201 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input","code": "VALIDATION_ERROR"  |
 | 10 |    | "isEuCitizen" zadat jako 1 | POST | "isEuCitizen": 1 | "isEuCitizen": true | 201 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input","code": "VALIDATION_ERROR" |
