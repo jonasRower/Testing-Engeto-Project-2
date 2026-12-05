@@ -17,6 +17,8 @@
 | 13 | lze "email" změnit na prázdnou hodnotu (") | PUT |  "email":  "" | "email":  "" | 200 | 422 | 	"detail": "body -> email: Input should be a non-empty string.", "code": "VALIDATION_ERROR" |
 | 13 | opakovaně změněný záznam mění hodnotu "isEuCitizen" | PUT | "isEuCitizen": "false" | "isEuCitizen": "true" | 200 | 200 | 	"isEuCitizen": "false" |
 | 14 | opakovaně změněný záznam mění hodnotu "isEuCitizen" | PUT | "isEuCitizen": "true" | "isEuCitizen": "false" | 200 | 200 | 	"isEuCitizen": "true" |
+| 16 | "isEuCitizen" zadat jako 0 | PUT | "isEuCitizen": 0 | "isEuCitizen": false | 201 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input","code": "VALIDATION_ERROR"  |
+| 17 | "isEuCitizen" zadat jako 1 | PUT | "isEuCitizen": 1 | "isEuCitizen": true | 201 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input","code": "VALIDATION_ERROR" |
 
 
 
