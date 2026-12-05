@@ -12,6 +12,7 @@
 | 8 | lastName se převádí na velká písmena | POST | "lastName": "abcdefghijklmnopqrstuvwxyz" | ABCDEFGHIJKLMNOPQRSTUVWXYZ | 201 | 201 | "lastName": "abcdefghijklmnopqrstuvwxyz" |
 | 9 | "isEuCitizen" zadat jako 0 | POST | "isEuCitizen": 0 | "isEuCitizen": false | 201 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input",","code": "VALIDATION_ERROR"  |
 | 10 | "isEuCitizen" zadat jako 1 | POST | "isEuCitizen": 1 | "isEuCitizen": true | 201 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input",","code": "VALIDATION_ERROR" |
+| 10 | "numberOfFailedStudies" zadat jako false | POST | "numberOfFailedStudies": false | "numberOfFailedStudies": 0 | 201 | 422 | 	"detail": "body -> numberOfFailedStudies: Input should be a valid integer.", "code": "VALIDATION_ERROR" |
 
 
 
