@@ -21,6 +21,7 @@
 | 17 | [PUT](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPUT.md#citiz1put) | "isEuCitizen" zadat jako 1 | PUT | "isEuCitizen": 1 | "isEuCitizen": true | 200 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input","code": "VALIDATION_ERROR" |
 | 18 | [PUT](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPUT.md#numbfput) | "numberOfFailedStudies" zadat jako false | PUT | "numberOfFailedStudies": false | "numberOfFailedStudies": 0 | 200 | 422 | 	"detail": "body -> numberOfFailedStudies: Input should be a valid integer.", "code": "VALIDATION_ERROR" |
 | 19 | [PUT](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsPUT.md#numbtput) | "numberOfFailedStudies" zadat jako true | PUT | "numberOfFailedStudies": true | "numberOfFailedStudies": 0 | 200 | 422 | 	"detail": "body -> numberOfFailedStudies: Input should be a valid integer.", "code": "VALIDATION_ERROR" |
+| 20 | [DELETE](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/testsDELETE.md) | Záznam není odebrán | DELETE |  | Odebrat záznam z DB | 200 | 200 | 	Odebrat záznam z DB|
 
 
 
