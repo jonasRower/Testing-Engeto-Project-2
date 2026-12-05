@@ -2,8 +2,6 @@
 
 Tabulka níže uvádí orientační seznam testů. Pravý sloupec obsahuje odkazy na dokumentaci.
 
-ještš chybí False->True
-
 | Předmět testování     | DB  | GET  | POST  | PUT  | DELETE  |  Výsledek testu  | odkaz na bug ID | odkaz na dokumentaci |
 | -------- | ------- | --------  | --------  | --------  | --------  | --------  | --------  | --------  |
 | Rozdílné názvy atributu | id | id  | id  | id  |   | Passed  |  | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist) |
