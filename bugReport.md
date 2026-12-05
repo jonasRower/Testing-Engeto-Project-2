@@ -2,7 +2,7 @@
 
 | Bug ID | Odkaz na doc | Popis chyby   | Metoda | Zapsat do těla requestu | Chybná hodnota | Aktuální Status Code  | Očekávaný Status Code  | Správná hodnota / očekávané chování  
 | --------| -------- | ------- | --------  | --------  | --------  | --------  | --------  | --------  |
-| 1 |    | Jiný atribut v DB, než v Těle Requestu (first_name) | | |  v DB je first_name |  |  | v DB by mělo být firstName  | 
+| 1 | [DB](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/dataDBever.md#exist)   | Jiný atribut v DB, než v Těle Requestu (first_name) | | |  v DB je first_name |  |  | v DB by mělo být firstName  | 
 | 2 |    | Jiný atribut v DB, než v Těle Requestu (last_name) |  | |  v DB je last_name |  |  | v DB by mělo být lastName  | 
 | 3 |    | Jiný atribut v DB, než v Těle Requestu (is_eu_citizen) | | |  v DB je is_eu_citizen |  |  | v DB by mělo být isEuCitizen  |
 | 4 |    | Jiný atribut v DB, než v Těle Requestu (number_of_failed_studies) | | |  v DB je number_of_failed_studies |  |  | v DB by mělo být numberOfFailedStudies  |
