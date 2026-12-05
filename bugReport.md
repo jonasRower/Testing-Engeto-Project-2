@@ -1,26 +1,26 @@
 # Bug Report
 
-| Bug ID| Popis chyby   | Metoda | Zapsat do těla requestu | Chybná hodnota | Aktuální Status Code  | Očekávaný Status Code  | Správná hodnota / očekávané chování  
-| --------| -------- | ------- | --------  | --------  | --------  | --------  | --------  |
-| 1 | Jiný atribut v DB, než v Těle Requestu (first_name) | | |  v DB je first_name |  |  | v DB by mělo být firstName  | 
-| 2 | Jiný atribut v DB, než v Těle Requestu (last_name) |  | |  v DB je last_name |  |  | v DB by mělo být lastName  | 
-| 3 | Jiný atribut v DB, než v Těle Requestu (is_eu_citizen) | | |  v DB je is_eu_citizen |  |  | v DB by mělo být isEuCitizen  |
-| 4 | Jiný atribut v DB, než v Těle Requestu (number_of_failed_studies) | | |  v DB je number_of_failed_studies |  |  | v DB by mělo být numberOfFailedStudies  |
-| 5 | Přebytečný atribut v DB (zip_code) | | |  V DB je atribut zip_code navíc |  |  | Odebrat sloupec zip_code z tabulky 'students' |
-| 6 | U atributu lastName se zapisuje Null | POST | "lastName":  "" | NULL | 201 | 201 |  Měla by být prázdná hodnota ("") |
-| 7 | U atributu email nezapisovat '' | POST | "email":  "" | "" | 201 | 400 |  Vrátit:<br>"detail": "Student with the same e-mail already exists",<br>"STUDENT_EMAIL_EXISTS" |
-| 8 | lastName se převádí na velká písmena | POST | "lastName": "abcdefghijklmnopqrstuvwxyz" | ABCDEFGHIJKLMNOPQRSTUVWXYZ | 201 | 201 | "lastName": "abcdefghijklmnopqrstuvwxyz" |
-| 9 | "isEuCitizen" zadat jako 0 | POST | "isEuCitizen": 0 | "isEuCitizen": false | 201 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input","code": "VALIDATION_ERROR"  |
-| 10 | "isEuCitizen" zadat jako 1 | POST | "isEuCitizen": 1 | "isEuCitizen": true | 201 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input","code": "VALIDATION_ERROR" |
-| 11 | "numberOfFailedStudies" zadat jako false | POST | "numberOfFailedStudies": false | "numberOfFailedStudies": 0 | 201 | 422 | 	"detail": "body -> numberOfFailedStudies: Input should be a valid integer.", "code": "VALIDATION_ERROR" |
-| 12 | "numberOfFailedStudies" zadat jako true | POST | "numberOfFailedStudies": true | "numberOfFailedStudies": 0 | 201 | 422 | 	"detail": "body -> numberOfFailedStudies: Input should be a valid integer.", "code": "VALIDATION_ERROR" |
-| 13 | lze "email" změnit na prázdnou hodnotu (") | PUT |  "email":  "" | "email":  "" | 200 | 422 | 	"detail": "body -> email: Input should be a non-empty string.", "code": "VALIDATION_ERROR" |
-| 13 | opakovaně změněný záznam mění hodnotu "isEuCitizen" | PUT | "isEuCitizen": "false" | "isEuCitizen": "true" | 200 | 200 | 	"isEuCitizen": "false" |
-| 14 | opakovaně změněný záznam mění hodnotu "isEuCitizen" | PUT | "isEuCitizen": "true" | "isEuCitizen": "false" | 200 | 200 | 	"isEuCitizen": "true" |
-| 16 | "isEuCitizen" zadat jako 0 | PUT | "isEuCitizen": 0 | "isEuCitizen": false | 200 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input","code": "VALIDATION_ERROR"  |
-| 17 | "isEuCitizen" zadat jako 1 | PUT | "isEuCitizen": 1 | "isEuCitizen": true | 200 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input","code": "VALIDATION_ERROR" |
-| 18 | "numberOfFailedStudies" zadat jako false | PUT | "numberOfFailedStudies": false | "numberOfFailedStudies": 0 | 200 | 422 | 	"detail": "body -> numberOfFailedStudies: Input should be a valid integer.", "code": "VALIDATION_ERROR" |
-| 19 | "numberOfFailedStudies" zadat jako true | PUT | "numberOfFailedStudies": true | "numberOfFailedStudies": 0 | 200 | 422 | 	"detail": "body -> numberOfFailedStudies: Input should be a valid integer.", "code": "VALIDATION_ERROR" |
+| Bug ID | Odkaz na doc | Popis chyby   | Metoda | Zapsat do těla requestu | Chybná hodnota | Aktuální Status Code  | Očekávaný Status Code  | Správná hodnota / očekávané chování  
+| --------| -------- | ------- | --------  | --------  | --------  | --------  | --------  | --------  |
+| 1 |    | Jiný atribut v DB, než v Těle Requestu (first_name) | | |  v DB je first_name |  |  | v DB by mělo být firstName  | 
+| 2 |    | Jiný atribut v DB, než v Těle Requestu (last_name) |  | |  v DB je last_name |  |  | v DB by mělo být lastName  | 
+| 3 |    | Jiný atribut v DB, než v Těle Requestu (is_eu_citizen) | | |  v DB je is_eu_citizen |  |  | v DB by mělo být isEuCitizen  |
+| 4 |    | Jiný atribut v DB, než v Těle Requestu (number_of_failed_studies) | | |  v DB je number_of_failed_studies |  |  | v DB by mělo být numberOfFailedStudies  |
+| 5 |    | Přebytečný atribut v DB (zip_code) | | |  V DB je atribut zip_code navíc |  |  | Odebrat sloupec zip_code z tabulky 'students' |
+| 6 |    | U atributu lastName se zapisuje Null | POST | "lastName":  "" | NULL | 201 | 201 |  Měla by být prázdná hodnota ("") |
+| 7 |    | U atributu email nezapisovat '' | POST | "email":  "" | "" | 201 | 400 |  Vrátit:<br>"detail": "Student with the same e-mail already exists",<br>"STUDENT_EMAIL_EXISTS" |
+| 8     || lastName se převádí na velká písmena | POST | "lastName": "abcdefghijklmnopqrstuvwxyz" | ABCDEFGHIJKLMNOPQRSTUVWXYZ | 201 | 201 | "lastName": "abcdefghijklmnopqrstuvwxyz" |
+| 9 |    | "isEuCitizen" zadat jako 0 | POST | "isEuCitizen": 0 | "isEuCitizen": false | 201 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input","code": "VALIDATION_ERROR"  |
+| 10 |    | "isEuCitizen" zadat jako 1 | POST | "isEuCitizen": 1 | "isEuCitizen": true | 201 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input","code": "VALIDATION_ERROR" |
+| 11 |    | "numberOfFailedStudies" zadat jako false | POST | "numberOfFailedStudies": false | "numberOfFailedStudies": 0 | 201 | 422 | 	"detail": "body -> numberOfFailedStudies: Input should be a valid integer.", "code": "VALIDATION_ERROR" |
+| 12 |    | "numberOfFailedStudies" zadat jako true | POST | "numberOfFailedStudies": true | "numberOfFailedStudies": 0 | 201 | 422 | 	"detail": "body -> numberOfFailedStudies: Input should be a valid integer.", "code": "VALIDATION_ERROR" |
+| 13 |    | lze "email" změnit na prázdnou hodnotu (") | PUT |  "email":  "" | "email":  "" | 200 | 422 | 	"detail": "body -> email: Input should be a non-empty string.", "code": "VALIDATION_ERROR" |
+| 13 |    | opakovaně změněný záznam mění hodnotu "isEuCitizen" | PUT | "isEuCitizen": "false" | "isEuCitizen": "true" | 200 | 200 | 	"isEuCitizen": "false" |
+| 14 |    | opakovaně změněný záznam mění hodnotu "isEuCitizen" | PUT | "isEuCitizen": "true" | "isEuCitizen": "false" | 200 | 200 | 	"isEuCitizen": "true" |
+| 16 |    | "isEuCitizen" zadat jako 0 | PUT | "isEuCitizen": 0 | "isEuCitizen": false | 200 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input","code": "VALIDATION_ERROR"  |
+| 17 |    | "isEuCitizen" zadat jako 1 | PUT | "isEuCitizen": 1 | "isEuCitizen": true | 200 | 422 | "detail": "body -> isEuCitizen: Input should be a valid boolean, unable to interpret input","code": "VALIDATION_ERROR" |
+| 18 |    | "numberOfFailedStudies" zadat jako false | PUT | "numberOfFailedStudies": false | "numberOfFailedStudies": 0 | 200 | 422 | 	"detail": "body -> numberOfFailedStudies: Input should be a valid integer.", "code": "VALIDATION_ERROR" |
+| 19 |    | "numberOfFailedStudies" zadat jako true | PUT | "numberOfFailedStudies": true | "numberOfFailedStudies": 0 | 200 | 422 | 	"detail": "body -> numberOfFailedStudies: Input should be a valid integer.", "code": "VALIDATION_ERROR" |
 
 
 
