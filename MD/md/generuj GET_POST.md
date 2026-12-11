@@ -13,7 +13,7 @@ Otevřeme stažený soubor.<br>
 <br>
 Vyplníme hodnoty do buněk A2 a A5
 
-![infoVBA](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/infoVBA.png)
+![infoVBA](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/infoVBA.png)
 
 </details>
 
@@ -23,10 +23,10 @@ Vyplníme hodnoty do buněk A2 a A5
 <summary>list "request"</summary>
 
 List request vyplníme podle vzoru viz obrázek níže:
-![VBArequest](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/request.png) <br>
+![VBArequest](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/request.png) <br>
  <br>
 kde jsme barevně zarámovali vstupní hodnoty. Stejnou barvou jsou zarámované hodnoty v Postmanu
-![reqestColPost](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/requestColorPostman.png)
+![reqestColPost](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/requestColorPostman.png)
 
 </details>
 
@@ -37,10 +37,10 @@ kde jsme barevně zarámovali vstupní hodnoty. Stejnou barvou jsou zarámované
  
 ### Vyplnění sloupců A , B , C
 Vyplníme list POST - body dle vzoru níže:
-![postBodyVBA](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/POST-bodyVBA.png)
+![postBodyVBA](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/POST-bodyVBA.png)
 
 Kde sloupce B a C odpovídají tělu requestu v Postmanu. Sloupec A odpovídá atributům z DB.
-![bodyPostman](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/postManBodyVzor.png) <br>
+![bodyPostman](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/postManBodyVzor.png) <br>
 
 <br><br>
 ### Vytvoření sady jedinečných hodnot
