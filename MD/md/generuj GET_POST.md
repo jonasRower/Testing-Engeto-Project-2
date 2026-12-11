@@ -26,7 +26,7 @@ List request vyplníme podle vzoru viz obrázek níže:
 ![VBArequest](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/request.png) <br>
  <br>
 kde jsme barevně zarámovali vstupní hodnoty. Stejnou barvou jsou zarámované hodnoty v Postmanu
-![reqestColPost](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/requestColorPostman.png)
+![reqestColPost](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/requestColorPostman.png)
 
 </details>
 
@@ -40,7 +40,7 @@ Vyplníme list POST - body dle vzoru níže:
 ![postBodyVBA](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/POST-bodyVBA.png)
 
 Kde sloupce B a C odpovídají tělu requestu v Postmanu. Sloupec A odpovídá atributům z DB.
-![bodyPostman](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/postManBodyVzor.png) <br>
+![bodyPostman](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/postManBodyVzor.png) <br>
 
 <br><br>
 ### Vytvoření sady jedinečných hodnot
@@ -58,7 +58,7 @@ Adresu nadřazené složky můžeme překopírovat pomocí Ctrl+C a Ctrl+V z pr�
  ![slozkaButt](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/slozkaButtt.png) <br>
 
 Jedná se o adresu složky umístěné v buňce F2
-![nadrSlozka](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/nadrazenSlozka.png)
+![nadrSlozka](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/nadrazenSlozka.png)
  
 </details>
 
@@ -68,10 +68,10 @@ Jedná se o adresu složky umístěné v buňce F2
 Po stisku tlačítka "Vytvor unikatni testovaci data" se záznamy všech těchto tabulek, uloženými na adrese výše, porovnají s hodnotami ve sloupci C.
 Nalezne-li program shodná data ve sloupci C s daty vyexportovanými z DB, pak se zeptá uživatele, zda hodnotu smí přečíslovat. Po stisku na tlačítko "Ano" se hodnota přečísluje.
  
-![precisluj](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/unikatniDataTest.png)
+![precisluj](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/unikatniDataTest.png)
 <br>
 Potvrdili jsme "Ano" a duplicitní hodnoty se přečíslovali, viz obr níže, sloupec C.
-![precisl](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/hodnZmenene.png)
+![precisl](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/hodnZmenene.png)
 
 </details>
 </details>
@@ -79,10 +79,10 @@ Potvrdili jsme "Ano" a duplicitní hodnoty se přečíslovali, viz obr níže, s
 <br><br>
 ### Kombinatorika jedinečných hodnot
 Stisknutím tlačítka "Kombinuj requesty POST" se vytvoří kombinace jednotlivých requestů metody POST. Všechny vytvořené kombinace jsou vygenerovány na list "kombinatorika"
-![kombinatorika](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/kombinatorika.png) <br>
+![kombinatorika](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/kombinatorika.png) <br>
 
 Po vygenerování a nahrání jsonu do Postmanu, může request metody POST vypadat následovně:
-![postmanPost](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/postmanPOST.png)
+![postmanPost](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/postmanPOST.png)
 
 <details>
 <summary>Logika generovaných kombinací.</summary>
@@ -159,10 +159,10 @@ A daných sloupců je celkem 6, pak se jedná o 2^6 kombinací. Tj. 64 kombinac�
 
 ### Vygenerování jsonu do Postmanu
 Stiskem tlačítka "Generuj requesty do jsonu" vygenerujeme json.
-![genJson](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/genJson.png)
+![genJson](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/genJson.png)
 
 Umístění generovaného souboru v počítači nalezneme na adrese, kterou jsme zadali na list "request" do buňky F2
-![nadrSlozka](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/nadrazenSlozka.png)
+![nadrSlozka](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/nadrazenSlozka.png)
 
 Soubor jsme vygenerovali s názvem GET_POST.json
-![getPostJson](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/MD/png/ResponsesPostman.png)
+![getPostJson](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/ResponsesPostman.png)
