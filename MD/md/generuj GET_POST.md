@@ -82,7 +82,7 @@ Stisknutím tlačítka "Kombinuj requesty POST" se vytvoří kombinace jednotliv
 ![kombinatorika](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/kombinatorika.png) <br>
 
 Po vygenerování a nahrání jsonu do Postmanu, může request metody POST vypadat následovně:
-![postmanPost](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/postmanPOST.png)
+![postmanPost](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/png/postmanPOST.png)
 
 <details>
 <summary>Logika generovaných kombinací.</summary>
