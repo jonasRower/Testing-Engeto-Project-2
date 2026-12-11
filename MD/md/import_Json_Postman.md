@@ -1,7 +1,7 @@
 ## Importování requestů do Postmanu
 
 Máme připravený soubor zde: <br>
-[GET_POST.json](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/Requests%20Postman/GET_POST.json)
+[GET_POST.json](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/Requests%20Postman/GET_POST.json)
 <br><br>
 
 Daný soubor importujeme do Postmanu pomocí kliknutí na ikonu, viz. obr. níže. <br>
