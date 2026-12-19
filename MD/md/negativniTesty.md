@@ -2,7 +2,7 @@
 
 # Negativní testy - GET
 
-## Testování nevyplněného Tokenu.
+## Testování nevyplněného Tokenu:
 
 Nevyplníme Bearer token <br>
 url: https://test-app.engeto.cz/students/1 <br>
@@ -19,3 +19,10 @@ Pro testovanou metodu GET, vrací:
 Status Code: 403
 
 Měl by vracet status Code 401 - Unauthorized
+
+
+## Testování špatně zadané url:
+
+Vyplníme Bearer token.<br>
+Vyplníme url, chybně:
+url: https://test-app.engeto.cz/students <br>
