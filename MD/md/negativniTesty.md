@@ -224,17 +224,12 @@ Tělo requestu:
 Pro testovanou metodu PUT, vrací:
 ```json
 {
-    "detail": "Chyba, nelze najit studenta",
+    "detail": "Chyba, nelze zmenit data neexistujuceho studenta",
     "code": "NOT_FOUND"
 }
 ```
 
-Status Code: <br>
-500 Internal Server Error
-The server has encountered a situation it does not know how to handle. <br><br>
-
-Měl by však vracet Status Code:<br>
-404 Not Found<br><br>
+Status Code: 404 <br>
 
 ## Testování nevyplněného Tokenu:
 
