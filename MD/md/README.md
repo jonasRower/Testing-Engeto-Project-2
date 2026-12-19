@@ -253,9 +253,6 @@ Smoke testy DELETE
 Přehled testů: 
 [Přehled testů](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/prehledTestu.md)
 
-Bug report:
-[Bug Report](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/bugReport.md)
-
 
 ### Navigátor
 [data](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/data.md)
