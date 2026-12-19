@@ -300,17 +300,13 @@ Tělo requestu:
 Postman vrací:
 ```json
 {
-    "id": 748,
-    "firstName": null,
-    "lastName": null,
-    "email": null,
-    "isEuCitizen": false,
-    "numberOfFailedStudies": 0
+    "detail": "body: Value error, At least one field must be provided for update",
+    "code": "VALIDATION_ERROR"
 }
 ```
-Status Code: 201 <br>
+Status Code: 422 <br>
 
-Nedefinované atrinuty v těle requestu, tedy nemají na požadavek vliv. <br><br>
+Zde je rozdílné chování oproti metodě POST
 
 
 
