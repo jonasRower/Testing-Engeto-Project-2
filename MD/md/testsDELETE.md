@@ -1,5 +1,6 @@
 # Testy DELETE
 
+## Odebrání záznamu
 Smažeme záznam id = 476
 
 metoda DELETE<br>
@@ -28,4 +29,25 @@ DBeaver vrací:
 | 476   | (){}      | (){}    | (){}  | False   |  0                         |
 
 Záznam odebrán nebyl
+
+
+## Testování neexistujícího záznamu:
+
+url: https://test-app.engeto.cz/students/750 <br>
+metoda: DELETE<br>
+
+Pro testovanou metodu DELETE, vrací:
+```json
+{
+    "detail": "Chyba, nelze najit studenta",
+    "code": "NOT_FOUND"
+}
+```
+
+Status Code: <br>
+500 Internal Server Error
+The server has encountered a situation it does not know how to handle. <br><br>
+
+Měl by však vracet Status Code:<br>
+404 Not Found<br><br>
 
