@@ -21,7 +21,7 @@
 | 18 | PUT | "isEuCitizen" lze zadat jako false, avšak datový typ je integer. |  [# 18 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/18.md) |
 | 19 | PUT | "isEuCitizen" lze zadat jako true, avšak datový typ je integer. |  [# 19 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/19.md) |
 | 24 | PUT | Chybný Status Code při neautorizaci. |  [# 24 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/24.md) |
-| 29 | PUT | Chybný Status Code při neautorizaci. |  [# 29 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/29.md) |
+| 29 | PUT | Hodnota mimo rozsah. |  [# 29 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/29.md) |
 | 25 | DELETE | Chybný Status Code při neautorizaci. |  [# 25 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/25.md) |
 | 27 | DELETE | Chybný Status Code neexistujícího záznamu. |  [# 27 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/27.md) |
 | 28 | DELETE | Nelze odebrat záznam. |  [# 28 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/28.md) |
