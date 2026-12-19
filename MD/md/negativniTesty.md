@@ -40,3 +40,28 @@ Status Code:<br>
 Use of the request method is not allowed on the resource.
 <br><br>
 
+
+## Testování chybně zadaného těla requestu:
+
+Zadané tělo requestu v metodě GET nemá vliv na její funkci
+
+
+# Negativní testy - POST
+
+## Testování nevyplněného Tokenu:
+
+Nevyplníme Bearer token <br>
+url: https://test-app.engeto.cz/students/ <br>
+
+Tělo requestu:
+```json
+{
+        "firstName": "abcdefghijklmnopqrstuvwxyz",
+        "lastName": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "email": "mujmail",
+        "isEuCitizen": true,
+        "numberOfFailedStudies": 0
+}
+```
+
+
