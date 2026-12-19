@@ -23,4 +23,6 @@
 | 23 | POST | Chybný Status Code při neautorizaci. |  [# 23 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/23.md) |
 | 24 | PUT | Chybný Status Code při neautorizaci. |  [# 24 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/24.md) |
 | 25 | DELETE | Chybný Status Code při neautorizaci. |  [# 25 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/25.md) |
+| 26 | GET | Chybný Status Code neexistujícího záznamu. |  [# 26 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/26.md) |
+| 27 | DELETE | Chybný Status Code neexistujícího záznamu. |  [# 27 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/27.md) |
 
