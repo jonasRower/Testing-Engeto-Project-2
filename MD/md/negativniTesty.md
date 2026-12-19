@@ -256,5 +256,34 @@ Postman vrací:
 Status Code: 422 <br><br>
 
 
+## Testování ne všech zadaných atributů requestu:
+
+Vyplníme Bearer token.<br><br>
+url: https://test-app.engeto.cz/students/428 <br>
+metoda: PUT<br>
+
+Tělo requestu:
+```json
+{
+    "lastName": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+}
+```
+
+Postman vrací:
+```json
+{
+    "id": 428,
+    "firstName": "",
+    "lastName": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "email": "",
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+Status Code: 200 <br><br>
+
+Je otázkou, zda neošetřit tuto situaci, když ne všchny atributry budou zadané<br><br>
+
+
 
 
