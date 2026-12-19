@@ -28,7 +28,7 @@ DBeaver vrací:
 | ----- | ----------  | ---------  | -----  | -------------  |  ------------------------  |
 | 476   | (){}      | (){}    | (){}  | False   |  0                         |
 
-Záznam odebrán nebyl
+Záznam odebrán nebyl.<br><br>
 
 
 ## Testování neexistujícího záznamu:
