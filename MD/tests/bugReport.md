@@ -12,6 +12,7 @@
 | 10 | POST | Nevalidní datový typ u "isEuCitizen" = 1. |  [# 10 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/10.md) |
 | 11 | POST | Při zadání "numberOfFailedStudies" = false, vrátit status code 422. |  [# 11 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/11.md) |
 | 12 | POST | Při zadání "numberOfFailedStudies" = true, vrátit status code 422. |  [# 12 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/12.md) |
+| 23 | POST | Chybný Status Code při neautorizaci. |  [# 23 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/23.md) |
 | 4 | PUT | Lze změnit hodnotu "email" na hodnotu existující. Neměla by být. |  [# 4 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/4.md) | 
 | 13 | PUT | Prázdná hodnota "email" = "" by měla být považována za hodnotu duplicitní. |  [# 13 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/13.md) |
 | 14 | PUT | Opakovaně změněný záznam mění hodnotu "isEuCitizen". |  [# 14 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/14.md) |
@@ -19,7 +20,6 @@
 | 17 | PUT | "isEuCitizen" lze zadat jako 1, avšak datový typ je boolean. |  [# 17 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/17.md) |
 | 18 | PUT | "isEuCitizen" lze zadat jako false, avšak datový typ je integer. |  [# 18 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/18.md) |
 | 19 | PUT | "isEuCitizen" lze zadat jako true, avšak datový typ je integer. |  [# 19 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/19.md) |
-| 23 | POST | Chybný Status Code při neautorizaci. |  [# 23 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/23.md) |
 | 24 | PUT | Chybný Status Code při neautorizaci. |  [# 24 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/24.md) |
 | 25 | DELETE | Chybný Status Code při neautorizaci. |  [# 25 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/25.md) |
 | 27 | DELETE | Chybný Status Code neexistujícího záznamu. |  [# 27 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/27.md) |
