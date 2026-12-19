@@ -108,4 +108,27 @@ Use of the request method is not allowed on the resource.
 <br><br>
 
 
+## Testování chybně zadaného těla requestu:
 
+Vyplníme Bearer token.<br><br>
+url: https://test-app.engeto.cz/students <br>
+
+Tělo requestu:
+```json
+{
+
+}
+```
+
+Postman vrací:
+```json
+{
+    "id": 748,
+    "firstName": null,
+    "lastName": null,
+    "email": null,
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+Status Code: 201 <br>
