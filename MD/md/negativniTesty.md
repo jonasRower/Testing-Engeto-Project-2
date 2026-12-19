@@ -26,3 +26,17 @@ Měl by vracet status Code 401 - Unauthorized
 Vyplníme Bearer token.<br><br>
 Vyplníme url, chybně: <br>
 url: https://test-app.engeto.cz/students <br>
+
+Postman vrací:
+```json
+{
+    "detail": "Method Not Allowed",
+    "code": "UNEXPECTED_ERROR"
+}
+```
+
+Status Code:<br>
+405 - Method Not Allowed<br>
+Use of the request method is not allowed on the resource.
+<br><br>
+
