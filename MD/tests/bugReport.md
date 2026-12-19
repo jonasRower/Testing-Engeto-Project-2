@@ -8,3 +8,4 @@
 | 7 | POST | U atributu "email" nedovolit zapsat prázdnou hodnotu "". |  [# 7 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/7.md) |
 | 8 | POST | "lastName" se převádí na velká písmena. |  [# 8 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/8.md) |
 | 9 | POST | Nevalidní datový typ u "isEuCitizen" = 0. |  [# 9 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/9.md) |
+| 10 | POST | Nevalidní datový typ u "isEuCitizen" = 1. |  [# 10 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/10.md) |
