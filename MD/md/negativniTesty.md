@@ -43,7 +43,7 @@ Use of the request method is not allowed on the resource.
 
 ## Testování chybně zadaného těla requestu:
 
-Zadané tělo requestu v metodě GET nemá vliv na její funkci
+Zadané tělo requestu v metodě GET nemá vliv na její funkci. <br><br>
 
 
 # Negativní testy - POST
