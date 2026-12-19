@@ -18,7 +18,7 @@ Pro testovanou metodu GET, vrací:
 
 Status Code: 403
 
-Měl by vracet status Code 401 - Unauthorized
+Měl by vracet status Code 401 - Unauthorized <br><br>
 
 
 ## Testování špatně zadané url:
