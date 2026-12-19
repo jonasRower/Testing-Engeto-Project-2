@@ -24,5 +24,5 @@ Měl by vracet status Code 401 - Unauthorized
 ## Testování špatně zadané url:
 
 Vyplníme Bearer token.<br>
-Vyplníme url, chybně:
+Vyplníme url, chybně: <br>
 url: https://test-app.engeto.cz/students <br>
