@@ -1,5 +1,20 @@
 # Negativní testy
 
+Zjistíme nejvyšší id záznamu dotazem do DBeveru
+```SQL
+{
+    SELECT MAX(id) FROM students
+}
+```
+
+DBever vrací:
+| max     |  
+| -------- |
+| 746 |
+
+Tudíž pro následné testování, id již neexistujícího záznamu bude 747. <br><br>
+
+
 # Negativní testy - GET
 
 ## Testování nevyplněného Tokenu:
