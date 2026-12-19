@@ -170,7 +170,7 @@ Nevyplníme Bearer token <br>
 url: https://test-app.engeto.cz/students/1 <br>
 
 
-Pro testovanou metodu GET, vrací:
+Pro testovanou metodu PUT, vrací:
 ```json
 {
     "detail": "Not authenticated",
