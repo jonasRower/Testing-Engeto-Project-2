@@ -375,7 +375,7 @@ Zde je rozdílné chování oproti metodě POST<br><br>
 ## Testování neexistujícího záznamu:
 
 url: https://test-app.engeto.cz/students/750 <br>
-metoda: GET<br>
+metoda: DELETE<br>
 
 Pro testovanou metodu DELETE, vrací:
 ```json
