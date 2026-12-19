@@ -2,7 +2,6 @@
 
 | Bug ID | Metoda   | Název chyby | Odkaz | 
 |:--------:|:-------:|:--------  |:--------:| 
-| 4 | PUT | Lze změnit hodnotu "email" na hodnotu existující. Neměla by být. |  [# 4 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/4.md) | 
 | 5 | POST | Nemělo by být možné zadat "numberOfFailedStudies" jako string |  [# 5 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/5.md) | 
 | 6 | POST | Prázdná hodnota "lastName" |  [# 6 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/6.md) | 
 | 7 | POST | U atributu "email" nedovolit zapsat prázdnou hodnotu "". |  [# 7 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/7.md) |
@@ -11,6 +10,7 @@
 | 10 | POST | Nevalidní datový typ u "isEuCitizen" = 1. |  [# 10 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/10.md) |
 | 11 | POST | Při zadání "numberOfFailedStudies" = false, vrátit status code 422. |  [# 11 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/11.md) |
 | 12 | POST | Při zadání "numberOfFailedStudies" = true, vrátit status code 422. |  [# 12 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/12.md) |
+| 4 | PUT | Lze změnit hodnotu "email" na hodnotu existující. Neměla by být. |  [# 4 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/4.md) | 
 | 13 | PUT | Prázdná hodnota "email" = "" by měla být považována za hodnotu duplicitní. |  [# 13 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/13.md) |
 | 14 | PUT | Opakovaně změněný záznam mění hodnotu "isEuCitizen". |  [# 14 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/14.md) |
 | 16 | PUT | "isEuCitizen" lze zadat jako 0, avšak datový typ je boolean. |  [# 16 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/16.md) |
