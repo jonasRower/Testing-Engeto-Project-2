@@ -162,3 +162,25 @@ Status Code: 201 <br>
 Nedefinované atrinuty v těle requestu, tedy nemají na požadavek vliv. <br><br>
 
 
+# Negativní testy - PUT
+
+## Testování nevyplněného Tokenu:
+
+Nevyplníme Bearer token <br>
+url: https://test-app.engeto.cz/students/1 <br>
+
+
+Pro testovanou metodu GET, vrací:
+```json
+{
+    "detail": "Not authenticated",
+    "code": "FORBIDDEN"
+}
+```
+
+Status Code: 403
+
+Měl by vracet status Code 401 - Unauthorized <br><br>
+
+
+
