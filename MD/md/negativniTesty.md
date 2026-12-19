@@ -10,9 +10,9 @@ Zjistíme nejvyšší id záznamu dotazem do DBeveru
 DBever vrací:
 | max     |  
 | -------- |
-| 746 |
+| 749 |
 
-Tudíž pro následné testování, id již neexistujícího záznamu bude 747. <br><br>
+Tudíž pro následné testování, id již neexistujícího záznamu bude 750. <br><br>
 
 
 # Negativní testy - GET
