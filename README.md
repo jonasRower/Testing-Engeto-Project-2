@@ -2,7 +2,7 @@
 
 ## Výsledky testování<br>
 [Bug report](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/bugReport.md)
-<br><br>
+<br><br><br><br>
 
 Přehled testování:
 - Existenci dat v DBeveru ověřujeme zde:
@@ -19,7 +19,7 @@ Přehled testování:
 
 - Smoke testy DELETE
 [smoke DELETE](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/testsDELETE.md)
-<br><br>
+<br><br><br><br>
 
 ##  Dokumentace projektu + automatizace :
 [All documents](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/README.md)
