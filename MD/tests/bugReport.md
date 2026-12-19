@@ -13,6 +13,7 @@
 | 11 | POST | Při zadání "numberOfFailedStudies" = false, vrátit status code 422. |  [# 11 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/11.md) |
 | 12 | POST | Při zadání "numberOfFailedStudies" = true, vrátit status code 422. |  [# 12 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/12.md) |
 | 23 | POST | Chybný Status Code při neautorizaci. |  [# 23 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/23.md) |
+| 30 | POST | Hodnota mimo rozsah. |  [# 30 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/30.md) |
 | 4 | PUT | Lze změnit hodnotu "email" na hodnotu existující. Neměla by být. |  [# 4 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/4.md) | 
 | 13 | PUT | Prázdná hodnota "email" = "" by měla být považována za hodnotu duplicitní. |  [# 13 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/13.md) |
 | 14 | PUT | Opakovaně změněný záznam mění hodnotu "isEuCitizen". |  [# 14 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/14.md) |
