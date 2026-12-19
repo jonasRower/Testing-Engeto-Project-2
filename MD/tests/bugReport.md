@@ -17,8 +17,6 @@
 | 17 | PUT | "isEuCitizen" lze zadat jako 1, avšak datový typ je boolean. |  [# 17 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/17.md) |
 | 18 | PUT | "isEuCitizen" lze zadat jako false, avšak datový typ je integer. |  [# 18 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/18.md) |
 | 19 | PUT | "isEuCitizen" lze zadat jako true, avšak datový typ je integer. |  [# 19 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/19.md) |
-| 20 | GET | Chybný Status Code u neexistujícího záznamu. |  [# 20 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/20.md) |
-| 21 | DELETE | Chybný Status Code u neexistujícího záznamu. |  [# 21 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/21.md) |
 | 22 | GET | Chybný Status Code při neautorizaci. |  [# 22 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/22.md) |
 | 23 | POST | Chybný Status Code při neautorizaci. |  [# 23 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/23.md) |
 | 24 | PUT | Chybný Status Code při neautorizaci. |  [# 24 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/24.md) |
