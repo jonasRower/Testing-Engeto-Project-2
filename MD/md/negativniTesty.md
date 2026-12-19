@@ -306,7 +306,7 @@ Postman vrací:
 ```
 Status Code: 422 <br>
 
-Zde je rozdílné chování oproti metodě POST
+Zde je rozdílné chování oproti metodě POST<br><br>
 
 
 # Negativní testy - DELETE
