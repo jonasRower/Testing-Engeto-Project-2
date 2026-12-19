@@ -4,7 +4,9 @@
 
 ## Testování nevyplněného Tokenu.
 
-Nevyplníme Bearer token
+Nevyplníme Bearer token <br>
+url: https://test-app.engeto.cz/students/ <br>
+
 
 Pro testovanou metodu GET, vrací:
 ```json
