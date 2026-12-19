@@ -64,4 +64,16 @@ Tělo requestu:
 }
 ```
 
+Pro testovanou metodu POST, vrací:
+```json
+{
+    "detail": "Not authenticated",
+    "code": "FORBIDDEN"
+}
+```
+
+Status Code: 403
+
+Měl by vracet status Code 401 - Unauthorized
+
 
