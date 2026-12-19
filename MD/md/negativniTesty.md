@@ -1,10 +1,12 @@
 # Negativní testy
 
+# Negativní testy - GET
+
 ## Testování nevyplněného Tokenu.
 
 Nevyplníme Bearer token
 
-Pro všechny testované metody GET, POST, PUT, DELETE, vrací:
+Pro testovanou metodu GET, vrací:
 ```json
 {
     "detail": "Not authenticated",
