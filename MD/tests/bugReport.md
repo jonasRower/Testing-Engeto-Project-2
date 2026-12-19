@@ -19,4 +19,5 @@
 | 19 | PUT | "isEuCitizen" lze zadat jako true, avšak datový typ je integer. |  [# 19 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/19.md) |
 | 20 | GET | Chybný Status Code u neexistujícího záznamu. |  [# 20 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/20.md) |
 | 21 | DELETE | Chybný Status Code u neexistujícího záznamu. |  [# 21 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/21.md) |
+| 22 | DELETE | Špatný Status Code při neautorizaci. |  [# 22 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/22.md) |
 
