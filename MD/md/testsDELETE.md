@@ -33,7 +33,7 @@ Záznam odebrán nebyl.<br><br>
 
 ## Testování neexistujícího záznamu:
 
-url: https://test-app.engeto.cz/students/750 <br>
+url: https://test-app.engeto.cz/students/0 <br>
 metoda: DELETE<br>
 
 Pro testovanou metodu DELETE, vrací:
