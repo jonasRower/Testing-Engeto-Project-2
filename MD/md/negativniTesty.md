@@ -336,7 +336,7 @@ Měl by vracet status Code 401 - Unauthorized <br><br>
 Vyplníme Bearer token.<br><br>
 Vyplníme url, chybně: <br>
 url: https://test-app.engeto.cz/students <br>
-metoda: GET<br>
+metoda: DELETE<br>
 
 Postman vrací:
 ```json
