@@ -205,6 +205,37 @@ Nedefinované atrinuty v těle requestu, tedy nemají na požadavek vliv. <br><b
 
 # Negativní testy - PUT
 
+## Testování neexistujícího záznamu:
+
+url: https://test-app.engeto.cz/students/750 <br>
+metoda: GET<br>
+
+Tělo requestu:
+```json
+{
+        "firstName": "abcdefghijklmnopqrstuvwxyz",
+        "lastName": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "email": "mujmail",
+        "isEuCitizen": true,
+        "numberOfFailedStudies": 0
+}
+```
+
+Pro testovanou metodu PUT, vrací:
+```json
+{
+    "detail": "Chyba, nelze najit studenta",
+    "code": "NOT_FOUND"
+}
+```
+
+Status Code: <br>
+500 Internal Server Error
+The server has encountered a situation it does not know how to handle. <br><br>
+
+Měl by však vracet Status Code:<br>
+404 Not Found<br><br>
+
 ## Testování nevyplněného Tokenu:
 
 Nevyplníme Bearer token <br>
