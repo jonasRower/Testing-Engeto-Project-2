@@ -17,6 +17,26 @@ Tudíž pro následné testování, id již neexistujícího záznamu bude 750. 
 
 # Negativní testy - GET
 
+## Testování neexistujícího záznamu:
+
+url: https://test-app.engeto.cz/students/750 <br>
+metoda: GET<br>
+
+Pro testovanou metodu GET, vrací:
+```json
+{
+    "detail": "Chyba, nelze najit studenta",
+    "code": "NOT_FOUND"
+}
+```
+
+Status Code: <br>
+500 Internal Server Error
+The server has encountered a situation it does not know how to handle. <br><br>
+
+Měl by však vracet Status Code:<br>
+404 Not Found<br><br>
+
 ## Testování nevyplněného Tokenu:
 
 Nevyplníme Bearer token <br>
