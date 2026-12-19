@@ -4,7 +4,7 @@
 [bug report](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/bugReport.md)
 <br><br>
 
-Přehled testování<br>
+Přehled testování:
 - Existenci dat v DBeveru ověřujeme zde:
 [databáze](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/dataDBever.md)
 
