@@ -15,4 +15,5 @@
 | 14 | PUT | Opakovaně změněný záznam mění hodnotu "isEuCitizen". |  [# 14 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/14.md) |
 | 16 | PUT |"isEuCitizen" lze zadat jako 0, avšak datový typ je boolean. |  [# 16 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/16.md) |
 | 17 | PUT |"isEuCitizen" lze zadat jako 1, avšak datový typ je boolean. |  [# 17 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/17.md) |
+| 18 | PUT |"isEuCitizen" lze zadat jako 1, avšak datový typ je boolean. |  [# 18 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/18.md) |
 
