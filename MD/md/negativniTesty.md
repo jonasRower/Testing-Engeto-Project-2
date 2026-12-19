@@ -6,6 +6,7 @@
 
 Nevyplníme Bearer token <br>
 url: https://test-app.engeto.cz/students/1 <br>
+metoda: GET<br>
 
 
 Pro testovanou metodu GET, vrací:
@@ -26,6 +27,7 @@ Měl by vracet status Code 401 - Unauthorized <br><br>
 Vyplníme Bearer token.<br><br>
 Vyplníme url, chybně: <br>
 url: https://test-app.engeto.cz/students <br>
+metoda: GET<br>
 
 Postman vrací:
 ```json
@@ -52,6 +54,7 @@ Zadané tělo requestu v metodě GET nemá vliv na její funkci. <br><br>
 
 Nevyplníme Bearer token <br>
 url: https://test-app.engeto.cz/students/ <br>
+metoda: POST<br>
 
 Tělo requestu:
 ```json
@@ -82,6 +85,7 @@ Měl by vracet status Code 401 - Unauthorized <br><br>
 Vyplníme Bearer token.<br><br>
 Vyplníme url, chybně: <br>
 url: https://test-app.engeto.cz/students/428 <br>
+metoda: POST<br>
 
 Tělo requestu:
 ```json
@@ -112,6 +116,7 @@ Use of the request method is not allowed on the resource.
 
 Vyplníme Bearer token.<br><br>
 url: https://test-app.engeto.cz/students <br>
+metoda: POST<br>
 
 Tělo requestu:
 ```json
@@ -138,6 +143,7 @@ Status Code: 201 <br><br>
 
 Vyplníme Bearer token.<br><br>
 url: https://test-app.engeto.cz/students <br>
+metoda: POST<br>
 
 Tělo requestu:
 ```json
@@ -168,6 +174,7 @@ Nedefinované atrinuty v těle requestu, tedy nemají na požadavek vliv. <br><b
 
 Nevyplníme Bearer token <br>
 url: https://test-app.engeto.cz/students/428 <br>
+metoda: PUT<br>
 
 Tělo requestu:
 ```json
