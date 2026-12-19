@@ -13,7 +13,7 @@
 | 12 | POST | Při zadání "numberOfFailedStudies" = true, vrátit status code 422. |  [# 12 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/12.md) |
 | 13 | PUT | Prázdná hodnota "email" = "" by měla být považována za hodnotu duplicitní. |  [# 13 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/13.md) |
 | 14 | PUT | Opakovaně změněný záznam mění hodnotu "isEuCitizen". |  [# 14 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/14.md) |
-| 16 | PUT |"isEuCitizen" lze zadat jako 0, avšak datový typ je boolean. |  [# 16 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/16.md) |
-| 17 | PUT |"isEuCitizen" lze zadat jako 1, avšak datový typ je boolean. |  [# 17 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/17.md) |
-| 18 | PUT |"isEuCitizen" lze zadat jako 1, avšak datový typ je boolean. |  [# 18 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/18.md) |
+| 16 | PUT | "isEuCitizen" lze zadat jako 0, avšak datový typ je boolean. |  [# 16 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/16.md) |
+| 17 | PUT | "isEuCitizen" lze zadat jako 1, avšak datový typ je boolean. |  [# 17 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/17.md) |
+| 18 | PUT | "isEuCitizen" lze zadat jako false, avšak datový typ je integer. |  [# 18 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/18.md) |
 
