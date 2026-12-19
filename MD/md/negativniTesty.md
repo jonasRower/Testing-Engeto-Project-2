@@ -167,7 +167,18 @@ Nedefinované atrinuty v těle requestu, tedy nemají na požadavek vliv. <br><b
 ## Testování nevyplněného Tokenu:
 
 Nevyplníme Bearer token <br>
-url: https://test-app.engeto.cz/students/1 <br>
+url: https://test-app.engeto.cz/students/428 <br>
+
+Tělo requestu:
+```json
+{
+        "firstName": "abcdefghijklmnopqrstuvwxyz",
+        "lastName": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "email": "mujmail",
+        "isEuCitizen": true,
+        "numberOfFailedStudies": 0
+}
+```
 
 
 Pro testovanou metodu PUT, vrací:
