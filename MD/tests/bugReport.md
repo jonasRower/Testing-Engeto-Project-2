@@ -16,4 +16,5 @@
 | 16 | PUT | "isEuCitizen" lze zadat jako 0, avšak datový typ je boolean. |  [# 16 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/16.md) |
 | 17 | PUT | "isEuCitizen" lze zadat jako 1, avšak datový typ je boolean. |  [# 17 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/17.md) |
 | 18 | PUT | "isEuCitizen" lze zadat jako false, avšak datový typ je integer. |  [# 18 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/18.md) |
+| 19 | PUT | "isEuCitizen" lze zadat jako true, avšak datový typ je integer. |  [# 19 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/19.md) |
 
