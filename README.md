@@ -19,9 +19,10 @@ Přehled testování:
 
 - Smoke testy DELETE
 [smoke DELETE](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/testsDELETE.md)
+<br><br>
 
-Dokumentace projektu + automatizace
-https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/README.md
+##  Dokumentace projektu + automatizace :
+[All documents](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/README.md)
 
 
 
