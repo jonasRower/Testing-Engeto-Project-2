@@ -280,9 +280,37 @@ Postman vrací:
     "numberOfFailedStudies": 0
 }
 ```
-Status Code: 200 <br><br>
+Status Code: 200 <br>
 
 Je otázkou, zda neošetřit tuto situaci, když ne všchny atributry budou zadané<br><br>
+
+## Testování chybně zadaného těla requestu:
+
+Vyplníme Bearer token.<br><br>
+url: https://test-app.engeto.cz/students <br>
+metoda: PUT<br>
+
+Tělo requestu:
+```json
+{
+    "klic": "hodnota"
+}
+```
+
+Postman vrací:
+```json
+{
+    "id": 748,
+    "firstName": null,
+    "lastName": null,
+    "email": null,
+    "isEuCitizen": false,
+    "numberOfFailedStudies": 0
+}
+```
+Status Code: 201 <br>
+
+Nedefinované atrinuty v těle requestu, tedy nemají na požadavek vliv. <br><br>
 
 
 
