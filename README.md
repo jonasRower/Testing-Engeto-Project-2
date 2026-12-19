@@ -8,6 +8,9 @@
 - Existenci dat v DBeveru ověřujeme zde:
 [databáze](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/dataDBever.md)
 
+- Negativní testy
+[Negativní testy](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/negativniTesty.md)
+
 - Smoke testy GET
 [smoke GET](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/testsGET.md)
 
