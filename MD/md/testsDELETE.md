@@ -51,3 +51,7 @@ The server has encountered a situation it does not know how to handle. <br><br>
 Měl by však vracet Status Code:<br>
 404 Not Found<br><br>
 
+
+## Opakované smazání:
+
+Vzhledem k chybě [bug 28](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/28.md) nelze testovat, nicméně, druhé volání by mělo vracet Status Code : 404 - Not Found
