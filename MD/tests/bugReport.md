@@ -2,6 +2,8 @@
 
 | Bug ID | Metoda   | Název chyby | Odkaz | 
 |:--------:|:-------:|:--------  |:--------:| 
+| 22 | GET | Chybný Status Code při neautorizaci. |  [# 22 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/22.md) |
+| 26 | GET | Chybný Status Code neexistujícího záznamu. |  [# 26 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/26.md) |
 | 5 | POST | Nemělo by být možné zadat "numberOfFailedStudies" jako string |  [# 5 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/5.md) | 
 | 6 | POST | Prázdná hodnota "lastName" |  [# 6 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/6.md) | 
 | 7 | POST | U atributu "email" nedovolit zapsat prázdnou hodnotu "". |  [# 7 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/7.md) |
@@ -17,10 +19,8 @@
 | 17 | PUT | "isEuCitizen" lze zadat jako 1, avšak datový typ je boolean. |  [# 17 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/17.md) |
 | 18 | PUT | "isEuCitizen" lze zadat jako false, avšak datový typ je integer. |  [# 18 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/18.md) |
 | 19 | PUT | "isEuCitizen" lze zadat jako true, avšak datový typ je integer. |  [# 19 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/19.md) |
-| 22 | GET | Chybný Status Code při neautorizaci. |  [# 22 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/22.md) |
 | 23 | POST | Chybný Status Code při neautorizaci. |  [# 23 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/23.md) |
 | 24 | PUT | Chybný Status Code při neautorizaci. |  [# 24 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/24.md) |
 | 25 | DELETE | Chybný Status Code při neautorizaci. |  [# 25 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/25.md) |
-| 26 | GET | Chybný Status Code neexistujícího záznamu. |  [# 26 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/26.md) |
 | 27 | DELETE | Chybný Status Code neexistujícího záznamu. |  [# 27 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/27.md) |
 | 28 | DELETE | Nelze odebrat záznam. |  [# 28 #](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/scenarios/28.md) |
