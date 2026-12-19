@@ -233,5 +233,28 @@ Use of the request method is not allowed on the resource.
 <br><br>
 
 
+## Testování prázdného těla requestu:
+
+Vyplníme Bearer token.<br><br>
+url: https://test-app.engeto.cz/students/428 <br>
+metoda: PUT<br>
+
+Tělo requestu:
+```json
+{
+
+}
+```
+
+Postman vrací:
+```json
+{
+    "detail": "body: Value error, At least one field must be provided for update",
+    "code": "VALIDATION_ERROR"
+}
+```
+Status Code: 422 <br><br>
+
+
 
 
