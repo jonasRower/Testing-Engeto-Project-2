@@ -309,5 +309,53 @@ Status Code: 422 <br>
 Zde je rozdílné chování oproti metodě POST
 
 
+# Negativní testy - DELETE
+
+## Testování nevyplněného Tokenu:
+
+Nevyplníme Bearer token <br>
+url: https://test-app.engeto.cz/students/1 <br>
+metoda: DELETE<br>
+
+
+Pro testovanou metodu DELETE, vrací:
+```json
+{
+    "detail": "Not authenticated",
+    "code": "FORBIDDEN"
+}
+```
+
+Status Code: 403
+
+Měl by vracet status Code 401 - Unauthorized <br><br>
+
+
+## Testování špatně zadané url:
+
+Vyplníme Bearer token.<br><br>
+Vyplníme url, chybně: <br>
+url: https://test-app.engeto.cz/students <br>
+metoda: GET<br>
+
+Postman vrací:
+```json
+{
+    "detail": "Method Not Allowed",
+    "code": "UNEXPECTED_ERROR"
+}
+```
+
+Status Code:<br>
+405 - Method Not Allowed<br>
+Use of the request method is not allowed on the resource.
+<br><br>
+
+
+## Testování chybně zadaného těla requestu:
+
+Zadané tělo requestu v metodě GET nemá vliv na její funkci. <br><br>
+
+
 
 
