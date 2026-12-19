@@ -194,4 +194,37 @@ Status Code: 403
 Měl by vracet status Code 401 - Unauthorized <br><br>
 
 
+## Testování špatně zadané url:
+
+Vyplníme Bearer token.<br><br>
+Vyplníme url, chybně: <br>
+url: https://test-app.engeto.cz/students/428 <br>
+metoda: PUT<br>
+
+Tělo requestu:
+```json
+{
+        "firstName": "abcdefghijklmnopqrstuvwxyz",
+        "lastName": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "email": "mujmail",
+        "isEuCitizen": true,
+        "numberOfFailedStudies": 0
+}
+```
+
+Postman vrací:
+```json
+{
+    "detail": "Method Not Allowed",
+    "code": "UNEXPECTED_ERROR"
+}
+```
+
+Status Code:<br>
+405 - Method Not Allowed<br>
+Use of the request method is not allowed on the resource.
+<br><br>
+
+
+
 
