@@ -14,7 +14,7 @@ Platí, že: <br>
 
 ## Výsledky testování :
 [Bug report](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/tests/bugReport.md)
-<br><br><br><br>
+<br><br><br>
 
 ##  Dokumentace projektu + automatizace :
 [All documents](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/README.md)
