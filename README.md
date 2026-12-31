@@ -18,9 +18,9 @@ Platí, že: <br>
 
 ##  Dokumentace projektu + automatizace :
 [All documents](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/README.md)
+<br><br><br><br>
 
-
-## Přehled testování :
+## Smoke testy :
 - Existenci dat v DBeveru ověřujeme zde:
 [databáze](https://github.com/jonasRower/Testing-Engeto-Project-2/blob/main/MD/md/dataDBever.md)
 
